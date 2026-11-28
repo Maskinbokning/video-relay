@@ -20,6 +20,6 @@ inp.dispatchEvent(new Event('input', {bubbles: true}));
 ```
 
    - **YouTube Studio:** open `.../videos/upload?d=ud`. The page already has an `input[type=file]`. The fetch was verified on 2026-11-28 and returned the full 9.5 MB file.
-   - **Facebook and Instagram:** first open the step that shows "Lägg till video" or "Välj från dator" without clicking it, then find the `input[type=file]` (accept contains `video`). If injection does not start the upload, fall back to asking the user to pick the file.
+   - **Facebook and Instagram: does NOT work** (tested 2026-11-28). Meta's security rules block the fetch from GitHub. Don't try. Ask the user right away to pick the file there, giving them the file name and path.
 4. Once all platforms are published, run `git rm` on the file, commit and push, so the repository stays empty.
 5. If something fails, for example a 404 caused by a short GitHub delay (wait 10 s and retry once), or the push being refused: fall back to asking the user to pick the file themselves.
