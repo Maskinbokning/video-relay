@@ -38,3 +38,32 @@ Platforms per channel (the user's decision, 2026-11-29):
 - ibt (Impossible But True): YouTube + Facebook. NOT Instagram.
 - malik: YouTube only
 - truescale (Tiny): YouTube only
+
+## WORKFLOW FROM 2026-11-30: PRODUCE THE DAY BEFORE, PUBLISH IN THE MORNING (the user's decision, 2026-11-29)
+The user wants ALL videos to be finished before 08:00, so that only the uploads Claude cannot do on its own are left once the computer is started. The computer is switched off at night.
+
+**PRODUCTION** happens in the afternoon or evening while the computer is on. The video made is for TOMORROW. DO NOT publish anything.
+1. Make the video(s) following the channel's own rules.
+2. Put each file in `ready/<TOMORROW>/<kanal>/<n>_<slug>.mp4`, where `<n>` is 1, 2 and so on.
+3. Next to the files, add `ready/<TOMORROW>/<kanal>/meta.json`. It is a list with one object per video, using these keys:
+   - `file`
+   - `youtube_channel_id`
+   - `youtube_title`
+   - `youtube_description`
+   - `altered_content`: "YES" or "NO"
+   - `facebook_page`: the page name, or null
+   - `facebook_caption`
+   - `facebook_ai_label`: true or false
+   - `instagram_account`: null if not used
+   - `instagram_caption`
+   - `first_comment`
+4. Commit and push, then send the video to the user with SendUserFile.
+5. Write `ready/<TOMORROW>/<kanal>/KLAR` last. It marks the production as complete.
+
+**PUBLISHING** is done by the scheduled task "Morgonpublicering" at 08:07, or by the watchdog later.
+- It publishes everything under `ready/<TODAY>/`.
+- YouTube goes through the relay, following 3b: wait for the checks, then verify "Offentlig".
+- Facebook and Instagram: the file is placed in Downloads, then the user picks it.
+- Afterwards it writes `status/<TODAY>/<kanal>.txt` and deletes `ready/<TODAY>/<kanal>/`.
+
+Channels and platforms: stick (2 videos/day), zig (2/day), ibt (1), malik (1), truescale (1). Platforms per channel are listed above.
