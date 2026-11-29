@@ -21,5 +21,10 @@ inp.dispatchEvent(new Event('input', {bubbles: true}));
 
    - **YouTube Studio:** open `.../videos/upload?d=ud`. The page already has an `input[type=file]`. The fetch was verified on 2026-11-28 and returned the full 9.5 MB file.
    - **Facebook and Instagram: does NOT work** (tested 2026-11-28). Meta's security rules block the fetch from GitHub. Don't try. Ask the user right away to pick the file there, giving them the file name and path.
+3b. **YouTube: wait before clicking Publish (lesson from 2026-11-29).** If you click #done-button while the upload or the checks are still running, the video stays as a private **draft (Utkast)** and is NOT published. So:
+   - Fill in title and description, then wait until the dialog shows "Uppladdningen är klar" AND "Kontrollerna har slutförts". Poll in short calls of at most 30 s each.
+   - Don't navigate the Studio tab away while the upload is still running, or the upload is interrupted.
+   - Then go #next-button x3 → PUBLIC → #done-button.
+   - **Always verify afterwards** in the content list (studio.../videos/short or /videos/upload) that the row says "Offentlig" + "Publicerad". If it says "Utkast": "Redigera utkast" → #next-button x3 → PUBLIC → #done-button, and check again.
 4. Once all platforms are published, run `git rm` on the file, commit and push, so the repository stays empty.
 5. If something fails, for example a 404 caused by a short GitHub delay (wait 10 s and retry once), or the push being refused: fall back to asking the user to pick the file themselves.
