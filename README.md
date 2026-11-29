@@ -30,7 +30,7 @@ inp.dispatchEvent(new Event('input', {bubbles: true}));
 5. If something fails, for example a 404 caused by a short GitHub delay (wait 10 s and retry once), or the push being refused: fall back to asking the user to pick the file themselves.
 
 ## SLUTSTEG FÖR ALLA DAGLIGA KÖRNINGAR (obligatoriskt, från 2026-11-29)
-When everything for the day is published AND checked in the list (YouTube "Offentlig", plus Facebook/Instagram where they apply), create the file `status/ÅÅÅÅ-MM-DD/<kanal>.txt` in this repo, with `<kanal>` = zig, stick, ibt, malik or truescale. Write one line per platform with the link, then commit and push. The watchdog task reads these files: a channel without a file for today counts as NOT done and gets restarted automatically. Never create the file before everything really is published.
+When everything for the day is published AND checked in the list (YouTube "Offentlig", plus Facebook/Instagram where they apply), create the file `status/ÅÅÅÅ-MM-DD/<kanal>.txt` in this repo, with `<kanal>` = zig, stick, ibt, malik, truescale or angry. Write one line per platform with the link, then commit and push. The watchdog task reads these files: a channel without a file for today counts as NOT done and gets restarted automatically. Never create the file before everything really is published.
 
 Platforms per channel (the user's decision, 2026-11-29):
 - stick: YouTube + Facebook + Instagram. Instagram is paused while the account is locked by Instagram.
@@ -38,6 +38,7 @@ Platforms per channel (the user's decision, 2026-11-29):
 - ibt (Impossible But True): YouTube + Facebook. NOT Instagram.
 - malik: YouTube only
 - truescale (Tiny): YouTube only
+- angry (Angry Stickman, channel UCFzyocZVawAgl7ke1IkmOCw, authuser=1): YouTube only. Category Komedi, not for kids, altered content NO. Upload the thumbnail from meta.json, then post first_comment AS the channel (youtube.com/channel_switcher?authuser=1 → Angry Stickman) and pin it. Production guide + code: tools/angry/GUIDE.md (tools/ stays in the repo).
 
 ## WORKFLOW FROM 2026-11-30: PRODUCE THE DAY BEFORE, PUBLISH IN THE MORNING (the user's decision, 2026-11-29)
 The user wants ALL videos to be finished before 08:00, so that only the uploads Claude cannot do on its own are left once the computer is started. The computer is switched off at night.
@@ -66,4 +67,4 @@ The user wants ALL videos to be finished before 08:00, so that only the uploads 
 - Facebook and Instagram: the file is placed in Downloads, then the user picks it.
 - Afterwards it writes `status/<TODAY>/<kanal>.txt` and deletes `ready/<TODAY>/<kanal>/`.
 
-Channels and platforms: stick (2 videos/day), zig (2/day), ibt (1), malik (1), truescale (1). Platforms per channel are listed above.
+Channels and platforms: stick (2 videos/day), zig (2/day), ibt (1), malik (1), truescale (1), angry (1). Platforms per channel are listed above.
