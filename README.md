@@ -28,3 +28,13 @@ inp.dispatchEvent(new Event('input', {bubbles: true}));
    - **Always verify afterwards** in the content list (studio.../videos/short or /videos/upload) that the row says "Offentlig" + "Publicerad". If it says "Utkast": "Redigera utkast" → #next-button x3 → PUBLIC → #done-button, and check again.
 4. Once all platforms are published, run `git rm` on the file, commit and push, so the repository stays empty.
 5. If something fails, for example a 404 caused by a short GitHub delay (wait 10 s and retry once), or the push being refused: fall back to asking the user to pick the file themselves.
+
+## SLUTSTEG FÖR ALLA DAGLIGA KÖRNINGAR (obligatoriskt, från 2026-11-29)
+When everything for the day is published AND checked in the list (YouTube "Offentlig", plus Facebook/Instagram where they apply), create the file `status/ÅÅÅÅ-MM-DD/<kanal>.txt` in this repo, with `<kanal>` = zig, stick, ibt, malik or truescale. Write one line per platform with the link, then commit and push. The watchdog task reads these files: a channel without a file for today counts as NOT done and gets restarted automatically. Never create the file before everything really is published.
+
+Platforms per channel (the user's decision, 2026-11-29):
+- stick: YouTube + Facebook + Instagram. Instagram is paused while the account is locked by Instagram.
+- zig: YouTube + Facebook
+- ibt (Impossible But True): YouTube + Facebook. NOT Instagram.
+- malik: YouTube only
+- truescale (Tiny): YouTube only
