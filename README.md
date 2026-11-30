@@ -35,7 +35,7 @@ When everything for the day is published AND checked in the list (YouTube "Offen
 Platforms per channel (the user's decision, 2026-11-29):
 - stick: YouTube + Facebook + Instagram. Instagram is paused while the account is locked by Instagram.
 - zig: YouTube + Facebook
-- ibt (Impossible But True): YouTube + Facebook. NOT Instagram.
+- ibt (Impossible But True): YouTube + Facebook + Instagram (@impossiblebuttruehq). Instagram added by the user 2026-11-30.
 - malik: YouTube only
 - truescale (Tiny): YouTube only
 - angry (Angry Stickman, channel UCFzyocZVawAgl7ke1IkmOCw, authuser=1): YouTube only. Category Komedi, not for kids, altered content NO. Upload the thumbnail from meta.json, then post first_comment AS the channel (youtube.com/channel_switcher?authuser=1 → Angry Stickman) and pin it. Production guide + code: tools/angry/GUIDE.md (tools/ stays in the repo).
