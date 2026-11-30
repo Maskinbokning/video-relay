@@ -13,6 +13,15 @@ cd /home/claude/facts && curl -L -o r.tgz https://github.com/rhasspy/piper/relea
 ```
 Font: /usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf.
 
+## GROWTH LOOP – do this FIRST every run (the user's instruction, 2026-11-30)
+Goal: more subscribers. Each run, before making anything:
+1. Check the past 7 days in YouTube Studio (built-in browser, authuser=1). For every Short, open studio.youtube.com/video/<id>/analytics/tab-overview/period-default?authuser=1 and note views, watch time (hours → average seconds watched and % of length), "Stannade kvar och tittade" %, likes and new subscribers. The ids are in logg.json; add any that are missing.
+2. Rank the episodes and update tools/angry/resultat.md: one row per episode, then a short list of what works and what doesn't, plus what the winners have in common (length, the type of hook in second 0, topic, pace, explosion, twist, title, thumbnail).
+3. Back what works. If the next calendar day looks like a loser, swap it with a later calendar day or a Story-pool idea that resembles the winners. Note the swap in logg.json and never repeat an episode. Use the best-performing episode's script as the template, and match the winners' title and thumbnail style.
+4. Always open with an exciting start: the absurd thing is visible AND happening in frame 0, with no calm intro. Render 0.0 / 0.3 / 0.6 / 1.0 and ask yourself honestly whether frame 0 would stop the scroll. If it wouldn't, redo the opening.
+5. Make at least ONE concrete improvement over the previous episode based on the stats, and write it in logg.json ("improvement").
+6. In the final report: the week's best and worst episode with numbers, what you backed or improved and why.
+
 ## Character rules (NEVER redesign)
 - fuse.py = flame + STATES (calm, annoyed, angry, furious, shocked, exhausted). perf.py = char2() rig + face2() parametric face (brows bL/bR, eyes eo/scl/pr/lx/ly, mouth mo/mw/mc/mt/teeth/tongue/lick, vein).
 - White round head, black stick body, round fists, chunky feet, flame on a short fuse at the top centre. Flame never covers the face. No accessories.
