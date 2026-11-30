@@ -1,0 +1,30 @@
+# Veckoanalys – vad fungerar (uppdaterad 2026-11-30)
+
+Läs denna INNAN du skriver ett nytt avsnitt. "Stannade" = andel i Shorts-flödet som stannade kvar och tittade (YouTube Studio → video → Engagemang → "Vad tittarna gjorde"). Riktmärke: över 60 % = YouTube sprider videon, under 40 % = den dör.
+
+## Vinnarna (gör MER av detta)
+| Kanal | Video | Visningar | Stannade | Snittvisning / längd |
+|---|---|---|---|---|
+| Stick | When the rain only falls on YOU… (Part 1) | 21 770 | 79 % | 0:21 / 0:22 |
+| Stick | When your shadow starts doing its OWN thing… (Part 1) | 14 836 | 83 % | 0:24 / 0:23 (folk tittar om) |
+| ZIG | When you push a PULL door in front of your crush | 4 174 | 67 % | 0:17 / 0:20 |
+| Stick | When the vending machine EATS your coin… | 1 480 | 61 % | 0:17 / 0:22 |
+| Angry | When Your Ice Cream Falls… (14 s) | 1 029 på 5 h | 57 % | 0:21 / 0:14 (150 %, tittar om) |
+
+## Förlorarna (sluta med detta)
+| Kanal | Video | Stannade | Format |
+|---|---|---|---|
+| ZIG | ONE remote. Who gets it? | 21 % | flash-forward + "10 SECONDS EARLIER" + frågetitel |
+| ZIG | Both at 1%. Only ONE outlet. | 31 % | samma |
+| ZIG | Who gets the LAST slice? | 33 % | samma |
+| Stick | Why is my TOASTER shooting at me?! | 36 % | samma |
+| TRUE SCALE | Tiny01–04 | 37 % | rymd/fakta, 40–47 s |
+| Angry | When The Wi-Fi Stops Working (26 s) | 41 % | för lång |
+
+## Slutsatser
+1. VINNANDE RECEPT (stickman-kanalerna): titel "When ___…" som beskriver en igenkännbar ELLER absurd-magisk situation. Bildruta 0 visar SITUATIONEN direkt och lugnt läsbart (ett regnmoln över bara Stick, skuggan som rör sig själv) – inte kaos. Tittaren fattar skämtet på 1 sekund och vill se hur det slutar.
+2. Flash-forward-kaos + "10 SECONDS EARLIER…" + frågetitel ("Who gets…?", "Why is my…?") SÄNKTE andelen som stannar från 41–83 % till 21–36 %. Används inte längre.
+3. Absurd-magisk premiss (vädret, skuggan, en sak som lever sitt eget liv) slår vardagskonflikter (pizza, laddare, fjärrkontroll) stort.
+4. Kort och loopbar vinner: 14–23 s, slutet leder tillbaka till början så att folk tittar om (snittvisning över 100 %).
+5. Part 1 drar 10–20× mer än Part 2. Part 2 behövs för följare men Part 1 är det som sprids.
+6. Kanaler med mänsklig/AI-berättarröst och fakta (TRUE SCALE, Impossible But True, Malik) når nästan ingen i Shorts-flödet ännu. Satsa i första hand på Stick, ZIG och Angry.
