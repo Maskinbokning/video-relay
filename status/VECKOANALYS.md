@@ -9,7 +9,8 @@ Läs denna INNAN du skriver ett nytt avsnitt. "Stannade" = andel i Shorts-flöde
 | Stick | When your shadow starts doing its OWN thing… (Part 1) | 14 836 | 83 % | 0:24 / 0:23 (folk tittar om) |
 | ZIG | When you push a PULL door in front of your crush | 4 174 | 67 % | 0:17 / 0:20 |
 | Stick | When the vending machine EATS your coin… | 1 480 | 61 % | 0:17 / 0:22 |
-| Angry | When Your Ice Cream Falls… (14 s) | 1 029 på 5 h | 57 % | 0:21 / 0:14 (150 %, tittar om) |
+| Angry | When Your Ice Cream Falls… (14 s) | 1 502 på 48 h | 58 % | ~0:10 / 0:14 (snittet sjönk när visningarna växte) |
+| Angry | When The Ceiling Drips On You… (13 s) | 1 242 på 3,5 h | 53 % | ~0:08 / 0:13 |
 
 ## Förlorarna (sluta med detta)
 | Kanal | Video | Stannade | Format |
@@ -28,3 +29,7 @@ Läs denna INNAN du skriver ett nytt avsnitt. "Stannade" = andel i Shorts-flöde
 4. Kort och loopbar vinner: 14–23 s, slutet leder tillbaka till början så att folk tittar om (snittvisning över 100 %).
 5. Part 1 drar 10–20× mer än Part 2. Part 2 behövs för följare men Part 1 är det som sprids.
 6. Kanaler med mänsklig/AI-berättarröst och fakta (TRUE SCALE, Impossible But True, Malik) når nästan ingen i Shorts-flödet ännu. Satsa i första hand på Stick, ZIG och Angry.
+
+## Tillägg 2026-12-01 (Angry Stickman)
+- Ep02 slutade växa vid ~1 500 visningar efter ett dygn; ep03 nådde 1 242 på 3,5 h (snabbare start men lite lägre andel som stannar, 53 % mot 58 %).
+- Alla tre Angry-avsnitten har 0 gilla-markeringar och 0 nya prenumeranter. Visningar finns, men tittarna engagerar sig inte. Nästa steg: en äkta loop (testas i ep04) och en fråga i fästa kommentaren som ber om gilla och idéer.
