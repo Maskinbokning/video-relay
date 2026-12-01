@@ -8,3 +8,9 @@
 Works: ~13–15 s, problem already happening in frame 0, explosion before 8 s, a physical gag on THE FUSE himself at the end.
 Doesn't work: long setup, inserts and walking around, 25 s length.
 Ep03 (2026-12-01): built on the ep02 template, 13.4 s, drop already falling in frame 0, explosion at 7 s, the whole ceiling falls on him as the twist.
+
+| 2026-12-01 13:46 | 02 | When Your Ice Cream Falls | 13 s | 1 502 (48 h) | ~9.8 s (~74 %) | 58.1 % | growth stopped after ~1 500; 0 likes, 0 subs |
+| 2026-12-01 13:45 | 03 | When The Ceiling Drips On You | 13.4 s | 1 242 (3.5 h) | ~7.8 s (~58 %) | 53.4 % | good start, slightly weaker than ep02; 0 likes |
+
+Ep04 (2026-12-02): Paper Jam, 13.2 s, PAPER JAM display + tugging in frame 0, explosion at 6.4 s, twist = printer spits 18 pages at him then jams again -> last shot = first shot (true loop). Watch whether the loop lifts avg-watched over 100 %.
+Note: all three episodes have 0 likes and 0 new subscribers; maybe the next one should end on a question/pinned comment that asks for likes ("Like if a printer has done this to you").

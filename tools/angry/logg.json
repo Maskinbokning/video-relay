@@ -25,10 +25,21 @@
       "day": 3,
       "date": "2026-12-01",
       "title": "When The Ceiling Drips On You",
-      "youtube": null,
+      "youtube": "https://youtube.com/shorts/Os2uk4HFzSo",
       "code": "ep03/",
-      "status": "ready, publishes 2026-12-01 08:07"
+      "status": "published 2026-12-01"
+    },
+    {
+      "n": 4,
+      "day": 4,
+      "date": "2026-12-02",
+      "title": "When The Printer Jams",
+      "youtube": null,
+      "code": "ep04/",
+      "status": "ready, publishes 2026-12-02 08:07",
+      "length_s": 13.2,
+      "improvement": "Loop ending: last shot is the same as frame 0 (paper jams again, he grabs and tugs), only 4 short lines, character bigger in frame (zoom 2.85), PAPER JAM sign + warning triangle readable in frame 0."
     }
   ],
-  "next_day_in_calendar": 4
+  "next_day_in_calendar": 5
 }
