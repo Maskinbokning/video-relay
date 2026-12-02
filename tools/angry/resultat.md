@@ -14,3 +14,10 @@ Ep03 (2026-12-01): built on the ep02 template, 13.4 s, drop already falling in f
 
 Ep04 (2026-12-02): Paper Jam, 13.2 s, PAPER JAM display + tugging in frame 0, explosion at 6.4 s, twist = printer spits 18 pages at him then jams again -> last shot = first shot (true loop). Watch whether the loop lifts avg-watched over 100 %.
 Note: all three episodes have 0 likes and 0 new subscribers; maybe the next one should end on a question/pinned comment that asks for likes ("Like if a printer has done this to you").
+
+| 2026-12-02 13:47 | 04 | When The Printer Jams | 13.2 s | 523 (5.5 h) | ~5.7 s (~43 %) | 27.6 % | LOSER: machine + small display text in frame 0, needs reading; 0 likes |
+| 2026-12-02 13:47 | 03 | When The Ceiling Drips On You | 13.4 s | 1 298 (~30 h) | – | (53 %) | growth stopped like ep02 |
+| 2026-12-02 13:47 | 02 | When Your Ice Cream Falls | 13 s | 1 545 | – | (58 %) | |
+
+Lesson 2026-12-02: tech/machine/screen topics (Wi-Fi 41 %, printer 28 %) lose; physical mishaps that hit HIS body (ice cream 58 %, drip 53 %) win. The "true loop" didn't save ep04, the topic/hook did the damage. Frame 0 must be understood with zero reading.
+Ep05 (2026-12-03): Toy Brick (swapped in from day 12), 12.3 s, foot crunching a brick in frame 0, 3 crunches before 3 s, twist = sits on a brick -> ceiling BONK -> falls back onto the first brick (loop).

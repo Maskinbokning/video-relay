@@ -33,3 +33,8 @@ Läs denna INNAN du skriver ett nytt avsnitt. "Stannade" = andel i Shorts-flöde
 ## Tillägg 2026-12-01 (Angry Stickman)
 - Ep02 slutade växa vid ~1 500 visningar efter ett dygn; ep03 nådde 1 242 på 3,5 h (snabbare start men lite lägre andel som stannar, 53 % mot 58 %).
 - Alla tre Angry-avsnitten har 0 gilla-markeringar och 0 nya prenumeranter. Visningar finns, men tittarna engagerar sig inte. Nästa steg: en äkta loop (testas i ep04) och en fråga i fästa kommentaren som ber om gilla och idéer.
+
+## Tillägg 2026-12-02 (Angry Stickman)
+- Ep04 "When The Printer Jams" (13 s, äkta loop): 523 visningar på 5,5 h men bara 27,6 % stannade – sämst hittills. Maskin/skärm-ämnen förlorar (Wi-Fi 41 %, skrivare 28 %), fysiska olyckor som drabbar hans kropp vinner (glass 58 %, dropp 53 %). Loopen räddade inte ett svagt ämne.
+- Regel: bildruta 0 ska gå att förstå utan att läsa något (ingen display-text som "PAPER JAM"). Välj kroppsliga/fysiska vardagsolyckor framför teknik.
+- Ep05 bytte därför kalenderdag 5 (Slow Walkers) mot dag 12 "Stepping on a Toy Brick".

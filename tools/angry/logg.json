@@ -34,12 +34,28 @@
       "day": 4,
       "date": "2026-12-02",
       "title": "When The Printer Jams",
-      "youtube": null,
+      "youtube": "https://youtube.com/shorts/fq9iSyunG6A",
       "code": "ep04/",
-      "status": "ready, publishes 2026-12-02 08:07",
+      "status": "published 2026-12-02",
       "length_s": 13.2,
       "improvement": "Loop ending: last shot is the same as frame 0 (paper jams again, he grabs and tugs), only 4 short lines, character bigger in frame (zoom 2.85), PAPER JAM sign + warning triangle readable in frame 0."
+    },
+    {
+      "n": 5,
+      "day": 5,
+      "date": "2026-12-03",
+      "title": "When You Step On A Toy Brick",
+      "youtube": null,
+      "code": "ep05/",
+      "status": "ready, publishes 2026-12-03 08:07",
+      "length_s": 12.3,
+      "swap": "calendar day 5 (Slow Walkers on the Sidewalk) swapped with day 12 (Stepping on a Toy Brick): ep04 printer got only 27.6% stayed, so back the physical-mishap type (ice cream 58%, drip 53%). Day 12 slot now = Slow Walkers.",
+      "improvement": "No text/screen needed to get frame 0: foot already crunching a big red brick with impact burst + CRUNCH!, arms flung up. Clear pain visuals (tears, throbbing foot). 3 crunch escalations before 3 s, explosion 6.4 s. Twist: sits down on a brick, rockets into the ceiling (BONK), falls foot-first back onto the first brick = true loop with falling whistle into the crunch. Pinned comment asks for a like."
     }
   ],
-  "next_day_in_calendar": 5
+  "next_day_in_calendar": 6,
+  "calendar_swaps": {
+    "5": "Stepping on a Toy Brick (from day 12)",
+    "12": "Slow Walkers on the Sidewalk (from day 5)"
+  }
 }
