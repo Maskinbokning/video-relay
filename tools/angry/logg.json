@@ -45,17 +45,31 @@
       "day": 5,
       "date": "2026-12-03",
       "title": "When You Step On A Toy Brick",
-      "youtube": null,
+      "youtube": "https://youtube.com/shorts/Dot80l_18Zw",
       "code": "ep05/",
-      "status": "ready, publishes 2026-12-03 08:07",
+      "status": "published 2026-12-03",
       "length_s": 12.3,
       "swap": "calendar day 5 (Slow Walkers on the Sidewalk) swapped with day 12 (Stepping on a Toy Brick): ep04 printer got only 27.6% stayed, so back the physical-mishap type (ice cream 58%, drip 53%). Day 12 slot now = Slow Walkers.",
       "improvement": "No text/screen needed to get frame 0: foot already crunching a big red brick with impact burst + CRUNCH!, arms flung up. Clear pain visuals (tears, throbbing foot). 3 crunch escalations before 3 s, explosion 6.4 s. Twist: sits down on a brick, rockets into the ceiling (BONK), falls foot-first back onto the first brick = true loop with falling whistle into the crunch. Pinned comment asks for a like."
+    },
+    {
+      "n": 6,
+      "day": 6,
+      "date": "2026-12-04",
+      "title": "When The Elevator Doors Close On You",
+      "youtube": null,
+      "code": "ep06/",
+      "status": "ready, publishes 2026-12-04 08:07",
+      "length_s": 12.3,
+      "swap": "calendar day 6 (Meet Milo: The Calm Roommate) swapped with day 16 (The Elevator Closes in His Face): ep05 toy brick got 1 401 views/5 h and 55 % stayed, so keep backing physical mishaps that hit HIS body; a new-character intro is risky. Day 16 slot now = Meet Milo.",
+      "improvement": "Wider frame 0 (zoom 1.9): the whole elevator (doors, lit up-arrow) is readable with zero text while he is squeezed between the doors with BONK. 3 slams before 3 s, explosion at 5.6 s (earlier than ep05's 6.4 s). Twist: the doors 'ding' politely, creep in, he side-eyes them, they back off, he relaxes smiling -> SLAM = frame 0 (true loop). Voice gen script saved as gen.sh."
     }
   ],
-  "next_day_in_calendar": 6,
+  "next_day_in_calendar": 7,
   "calendar_swaps": {
     "5": "Stepping on a Toy Brick (from day 12)",
-    "12": "Slow Walkers on the Sidewalk (from day 5)"
+    "12": "Slow Walkers on the Sidewalk (from day 5)",
+    "6": "The Elevator Closes in His Face (from day 16)",
+    "16": "Meet Milo: The Calm Roommate (from day 6)"
   }
 }

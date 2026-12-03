@@ -38,3 +38,7 @@ Läs denna INNAN du skriver ett nytt avsnitt. "Stannade" = andel i Shorts-flöde
 - Ep04 "When The Printer Jams" (13 s, äkta loop): 523 visningar på 5,5 h men bara 27,6 % stannade – sämst hittills. Maskin/skärm-ämnen förlorar (Wi-Fi 41 %, skrivare 28 %), fysiska olyckor som drabbar hans kropp vinner (glass 58 %, dropp 53 %). Loopen räddade inte ett svagt ämne.
 - Regel: bildruta 0 ska gå att förstå utan att läsa något (ingen display-text som "PAPER JAM"). Välj kroppsliga/fysiska vardagsolyckor framför teknik.
 - Ep05 bytte därför kalenderdag 5 (Slow Walkers) mot dag 12 "Stepping on a Toy Brick".
+
+## Tillägg 2026-12-03 (Angry Stickman)
+- Ep05 "Toy Brick" (12,3 s): 1 401 visningar på 5 h – snabbaste starten hittills – och 55,2 % stannade. Fysiska olyckor på hans kropp vinner igen (glass 58 %, tegel 55 %, dropp 53 % mot skrivare 28 %). Fortfarande 0 gilla och 0 prenumeranter.
+- Ep06 bytte därför kalenderdag 6 (Meet Milo, ny figur) mot dag 16 "Elevator closes in his face". Milo/Gremlin-introduktioner skjuts upp tills kanalen har följare.

@@ -21,3 +21,7 @@ Note: all three episodes have 0 likes and 0 new subscribers; maybe the next one 
 
 Lesson 2026-12-02: tech/machine/screen topics (Wi-Fi 41 %, printer 28 %) lose; physical mishaps that hit HIS body (ice cream 58 %, drip 53 %) win. The "true loop" didn't save ep04, the topic/hook did the damage. Frame 0 must be understood with zero reading.
 Ep05 (2026-12-03): Toy Brick (swapped in from day 12), 12.3 s, foot crunching a brick in frame 0, 3 crunches before 3 s, twist = sits on a brick -> ceiling BONK -> falls back onto the first brick (loop).
+
+| 2026-12-03 13:45 | 05 | When You Step On A Toy Brick | 12.3 s | 1 401 (5 h) | ~6.4 s (~52 %) | 55.2 % | fastest start so far; 0 likes, 0 subs. Physical mishap confirmed again |
+| 2026-12-03 13:45 | 04 | When The Printer Jams | 13.2 s | 1 067 (~30 h) | – | (27.6 %) | caught up slowly |
+Ep06 (2026-12-04): Elevator doors (swapped in from day 16), 12.3 s, squeezed between doors in frame 0, explosion 5.6 s, loop twist: polite ding, doors tease, then slam = frame 0.
