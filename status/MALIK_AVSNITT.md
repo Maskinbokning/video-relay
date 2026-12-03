@@ -5,3 +5,5 @@
 - Ep. 4 "The Signature" – Kincaid erbjuder $50,000 för att Malik ska skylla på Dre; Malik river checken (lojalitet mot pengar, mutor).
 Förbrukade premisser: hittade pengar, lämna tillbaka pengar, muta för att svika Dre, bröllop/invändning i kyrkan.
 - Ep. 5 "The Objection" – Malik kör brudlimousin; brudgummen: "Just drive. Don't talk to her." Bruden viskar en fråga; Malik reser sig i kyrkan och invänder (ett löfte/en förarens ord, bröllop). Hook: "Why did the driver object?"
+- Ep. 8 "One Punch From The Belt…" (publ. 2026-12-03) – boxning: Malik kan vinna titeln med ett sista slag mot den nedslagna gamle mästaren men ser något i hans öga och avstår. Öppning: ringen, mästaren i golvet.
+- Ep. 9 "Kincaid's Mother" (klar, publiceras 2026-12-04) – Malik drar undan en gammal kvinna från en rusande sportbil; den rike föraren skriker "Do you know who my father is?" – kvinnan visar sig ha uppfostrat honom. Öppning: räddningen framför bilen.
