@@ -25,3 +25,7 @@ Ep05 (2026-12-03): Toy Brick (swapped in from day 12), 12.3 s, foot crunching a 
 | 2026-12-03 13:45 | 05 | When You Step On A Toy Brick | 12.3 s | 1 401 (5 h) | ~6.4 s (~52 %) | 55.2 % | fastest start so far; 0 likes, 0 subs. Physical mishap confirmed again |
 | 2026-12-03 13:45 | 04 | When The Printer Jams | 13.2 s | 1 067 (~30 h) | – | (27.6 %) | caught up slowly |
 Ep06 (2026-12-04): Elevator doors (swapped in from day 16), 12.3 s, squeezed between doors in frame 0, explosion 5.6 s, loop twist: polite ding, doors tease, then slam = frame 0.
+
+| 2026-12-04 13:45 | 06 | When The Elevator Doors Close On You | 12.3 s | 1 257 (5.5 h) | ~6.9 s (~56 %) | 52.3 % | fastest start yet (1 257 vs ep05 1 401 at 5 h ≈ same); 0 likes, 0 subs |
+| 2026-12-04 13:45 | 05 | When You Step On A Toy Brick | 12.3 s | 1 441 (29 h) | ~6.5 s | 55.4 % | stalled ~1.4–1.5k like ep02/03 |
+Ep07 (2026-12-05): Mosquito (swapped in from day 23), 12.4 s, SLAP on his own face in frame 0, bite bumps pile up, explosion 5.56 s, twist: mosquito zapped by calm flame, new mosquito lands -> SLAP = frame 0 (loop).

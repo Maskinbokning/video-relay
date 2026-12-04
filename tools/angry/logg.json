@@ -57,19 +57,33 @@
       "day": 6,
       "date": "2026-12-04",
       "title": "When The Elevator Doors Close On You",
-      "youtube": null,
+      "youtube": "https://youtube.com/shorts/ju-v6mNAcbs",
       "code": "ep06/",
-      "status": "ready, publishes 2026-12-04 08:07",
+      "status": "published 2026-12-04",
       "length_s": 12.3,
       "swap": "calendar day 6 (Meet Milo: The Calm Roommate) swapped with day 16 (The Elevator Closes in His Face): ep05 toy brick got 1 401 views/5 h and 55 % stayed, so keep backing physical mishaps that hit HIS body; a new-character intro is risky. Day 16 slot now = Meet Milo.",
       "improvement": "Wider frame 0 (zoom 1.9): the whole elevator (doors, lit up-arrow) is readable with zero text while he is squeezed between the doors with BONK. 3 slams before 3 s, explosion at 5.6 s (earlier than ep05's 6.4 s). Twist: the doors 'ding' politely, creep in, he side-eyes them, they back off, he relaxes smiling -> SLAM = frame 0 (true loop). Voice gen script saved as gen.sh."
+    },
+    {
+      "n": 7,
+      "day": 7,
+      "date": "2026-12-05",
+      "title": "When A Mosquito Won't Leave You Alone",
+      "youtube": null,
+      "code": "ep07/",
+      "status": "ready, publishes 2026-12-05 08:07",
+      "length_s": 12.4,
+      "swap": "calendar day 7 (Loading Bar Stuck at 99%) swapped with day 23 (The Mosquito at 3 AM): screen/tech topics lose (Wi-Fi 41 %, printer 28 %), physical mishaps on HIS body win (ice cream 58 %, brick 55 %, elevator 52 %). Day 23 slot now = Loading Bar Stuck at 99%.",
+      "improvement": "Frame 0 = he SLAPS his own face while the mosquito zips away unharmed (zero text needed). Character bigger (zoom 2.8 vs 1.9 in ep06), bite bumps pile up on his face as visible escalation, eyes track the mosquito constantly so nobody stands still, continuous buzz sound. Explosion 5.56 s. Twist: mosquito flies into his calm flame (ZZT), he grins... a NEW mosquito lands -> SLAP = frame 0 (true loop)."
     }
   ],
-  "next_day_in_calendar": 7,
+  "next_day_in_calendar": 8,
   "calendar_swaps": {
     "5": "Stepping on a Toy Brick (from day 12)",
     "12": "Slow Walkers on the Sidewalk (from day 5)",
     "6": "The Elevator Closes in His Face (from day 16)",
-    "16": "Meet Milo: The Calm Roommate (from day 6)"
+    "16": "Meet Milo: The Calm Roommate (from day 6)",
+    "7": "The Mosquito at 3 AM (from day 23)",
+    "23": "Loading Bar Stuck at 99% (from day 7)"
   }
 }

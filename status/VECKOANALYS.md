@@ -42,3 +42,7 @@ Läs denna INNAN du skriver ett nytt avsnitt. "Stannade" = andel i Shorts-flöde
 ## Tillägg 2026-12-03 (Angry Stickman)
 - Ep05 "Toy Brick" (12,3 s): 1 401 visningar på 5 h – snabbaste starten hittills – och 55,2 % stannade. Fysiska olyckor på hans kropp vinner igen (glass 58 %, tegel 55 %, dropp 53 % mot skrivare 28 %). Fortfarande 0 gilla och 0 prenumeranter.
 - Ep06 bytte därför kalenderdag 6 (Meet Milo, ny figur) mot dag 16 "Elevator closes in his face". Milo/Gremlin-introduktioner skjuts upp tills kanalen har följare.
+
+## Tillägg 2026-12-04 (Angry Stickman)
+- Ep06 "Elevator" (12,3 s): 1 257 visningar på 5,5 h, 52,3 % stannade. Ep05 "Toy Brick" planade ut på ~1 440 efter ett dygn (55,4 %). Mönstret håller: fysiska olyckor på hans kropp ger 52–58 %, men varje avsnitt stannar på ~1,3–1,6 k och har fortfarande 0 gilla och 0 prenumeranter.
+- Ep07 bytte därför kalenderdag 7 (Loading Bar 99 %, skärmämne) mot dag 23 "The Mosquito".
