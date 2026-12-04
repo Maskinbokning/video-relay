@@ -14,3 +14,7 @@ Förbrukade premisser: hittade pengar, lämna tillbaka pengar, muta för att svi
 De gamla avsnitten är privata. MalikRavel_E010_The_Witness (gammalt format) publiceras INTE.
 - 2026-12-04 (kväll, publicerad direkt på användarens begäran) – KATT-BARISTAN (ersatte laserpekaren som användaren tyckte var för händelselös): kund "Can you hurry up? I'm late." → Gordon knuffar ner kaffet, det skvätter över mannens skor, ny kopp → "…Seriously?" → han knuffar igen (loop). 9,9 s. OBS: i klipp B förvandlades katten till en människa efter 2,4 s – kolla alltid efter sånt.
 - (ej publicerad) idé #1 laserpekaren: Gordon (grå British Shorthair, vit skjorta, marinblå slips) presenterar i styrelserum, jagar laserpricken upp på bordet; VD-katten (vit perser i kostym) hoppar med; båda sätter sig rakt och Gordon rättar slipsen. Bildruta 0: Gordon stor i bild med tassen mot laserpricken. 13,6 s. Startbilder sparade i Flow-projektet 6082ccf5 ("Cat distracted by laser pointer").
+
+## LÄRDOMAR (uppdateras automatiskt varje körning – gäller alla kommande filmer)
+- 2026-12-04 Katt-baristan: 375 visningar på 2 h (350 från Shorts-flödet), 44,4 % stannade, ~7 av 10 s sedd. Skämtet håller, öppningen för lugn → REGEL: action i första sekunden (något faller/flyger redan i bildruta 0).
+- 2026-12-04 Laserpekaren: för subtil, inget händer → REGEL: tydligt skämt + stor fysisk händelse + replik.
