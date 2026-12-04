@@ -18,3 +18,5 @@ De gamla avsnitten är privata. MalikRavel_E010_The_Witness (gammalt format) pub
 ## LÄRDOMAR (uppdateras automatiskt varje körning – gäller alla kommande filmer)
 - 2026-12-04 Katt-baristan: 375 visningar på 2 h (350 från Shorts-flödet), 44,4 % stannade, ~7 av 10 s sedd. Skämtet håller, öppningen för lugn → REGEL: action i första sekunden (något faller/flyger redan i bildruta 0).
 - 2026-12-04 Laserpekaren: för subtil, inget händer → REGEL: tydligt skämt + stor fysisk händelse + replik.
+
+- 4 dec 22:07 (katt-baristan, slutläge första vågen): 1 330 visningar (justerat ner från 1 340 = spam rensat), 51,2 % stannade, 249 % snitt visat (folk tittar ~2,5 ggr), 31 gilla, prenumeranter 8→5 (trol. spamrensning). Vågen dog vid ~51 % stannade → behöver 65–70 %. LÄRDOM: innehållet håller (de som stannar tittar klart och om), men bildruta 0 tappar hälften. Nästa video: stor fysisk händelse PÅGÅR i bildruta 0, skämtet begripligt utan ljud på 1 s, max ~10 s.
