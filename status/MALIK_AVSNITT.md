@@ -9,3 +9,7 @@ Förbrukade premisser: hittade pengar, lämna tillbaka pengar, muta för att svi
 - Ep. 7 "He Stole The Wrong Watch…" – Malik jagar en ficktjuv på en regnig nattmarknad; tjuven är ett barn och polisen kommer (andra chans, klocka).
 - Ep. 8 "One Punch From The Belt…" (publ. 2026-12-03) – boxning: Malik kan vinna titeln med ett sista slag mot den nedslagna gamle mästaren men ser något i hans öga och avstår. Öppning: ringen, mästaren i golvet.
 - Ep. 9 "Kincaid's Mother" (klar, publiceras 2026-12-04) – Malik drar undan en gammal kvinna från en rusande sportbil; den rike föraren skriker "Do you know who my father is?" – kvinnan visar sig ha uppfostrat honom. Öppning: räddningen framför bilen.
+
+## ANIMALS AT WORK (nytt format från 2026-12-05, användarens beslut 4 dec)
+De gamla avsnitten är privata. MalikRavel_E010_The_Witness (gammalt format) publiceras INTE.
+- 2026-12-05 – idé #1 laserpekaren: Gordon (grå British Shorthair, vit skjorta, marinblå slips) presenterar i styrelserum, jagar laserpricken upp på bordet; VD-katten (vit perser i kostym) hoppar med; båda sätter sig rakt och Gordon rättar slipsen. Bildruta 0: Gordon stor i bild med tassen mot laserpricken. 13,6 s. Startbilder sparade i Flow-projektet 6082ccf5 ("Cat distracted by laser pointer").
