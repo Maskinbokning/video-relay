@@ -30,3 +30,10 @@ De gamla avsnitten är privata. MalikRavel_E010_The_Witness (gammalt format) pub
 - REGEL: djuret beter sig som en MÄNNISKA: står upprätt, använder händerna, har mänskliga miner och kroppsspråk (suckar, himlar med ögonen, stressar, skryter, tar selfies, slänger sig i soffan), pratar/gestikulerar som en människa i en igenkännbar vuxen situation. Skämtet kommer från den MÄNSKLIGA typen (stressad kontorsarbetare, gymbro, passiv-aggressiv kollega, fredag 16.59) – inte från djurinstinkter (apportera, tugga, jaga ekorrar, knuffa ner saker). Djurdraget får som mest vara en liten detalj.
 
 - 5 dec: "Got a minute?" (Gordon 16:59, 5,6 s) AVVISAD av användaren 18.27 – för kort och inte välproducerad. Publiceras aldrig. Idén räknas som använd.
+
+## 2026-12-06 – "He thought he was on mute" – AVVISAD (ej publicerad)
+Idé: tror att mikrofonen är avstängd på videomöte. Utkast 11,3 s underkändes vid granskning:
+- pixliga "lagg"-effekter (~3 s och ~5,5 s) ser ut som trasig video – använd ALDRIG pixel-/glitch-effekter för att dölja glapp mellan klipp
+- en stor vit människoliknande arm kom in från kanten i slutet – kontrollera kanterna i varje bildruta, klipp bort allt som inte är djuret
+- kaffekoppen försvann mellan klippen – kontinuitet: samma föremål på samma plats i varje klipp (använd sista bildrutan i förra klippet som startbild)
+- körningarna 18:27 och 19:30 tog slut innan leverans – leverera alltid (VANTAR_GODKANNANDE + meddelande) innan körningen avslutas
