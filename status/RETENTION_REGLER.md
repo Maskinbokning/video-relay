@@ -15,3 +15,15 @@ Mål: "Stannade kvar och tittade" ≥ 70 % (toppvideor 70–90 %; under 60 % spr
 
 ## Egen statistik 2026-12-04 (kväll)
 Stick kaffet 61,8 % (1 494) · ZIG mute 60,2 % (1 174) · ZIG parkering 58,1 % (1 684) · Angry hissen 53,9 % (1 572) · Stick bänken 52,4 % (1 382) · Katt-baristan 44,4 % (375 på 2 h) · TRUE SCALE Io 0 visningar · IBT dansplågan 0 visningar.
+
+## ANGRY STICKMAN
+Mätt 2026-12-05 ~14:00 (Studio, sedan publicering):
+| Ep | Titel | Längd | Visningar | Snittvisning | Stannade |
+|---|---|---|---|---|---|
+| 07 | Mosquito | 12,4 s | 1 399 (5,5 h) | ~6,7 s | 56,0 % |
+| 06 | Elevator Doors | 12,3 s | 1 903 (29 h) | ~7,2 s | 53,7 % |
+| 05 | Toy Brick | 12,3 s | 1 464 (53 h) | ~6,4 s | 55,2 % |
+| 04 | Printer Jams | 13,2 s | 1 072 | ~5,0 s | 23,4 % |
+| 03 | Ceiling Drips | 13,4 s | 1 336 | ~8,1 s | 53,4 % |
+Slutsats: kroppsliga olyckor ligger fast på 53–56 % (mål 70 %) oavsett loop. Hissen bröt platån (1 903). Ingen Angry-video har haft regel 9 (förklarande "When you…"-text upptill) – utan ljud ser man bara en figur som slår sig själv. Ep07 hade dessutom ~1,5 s dödtid (lugnet 7,9–9,3 s), bryter mot regel 4.
+Tillämpas i ep08 (6 dec): fast rubrik upptill från bildruta 0 ("When you spill hot coffee on yourself"), ingen stillastående sekvens efter lugnet (vändningen startar direkt), vändningen förebådas (muggen flyger upp i explosionen och man undrar var den landar).
