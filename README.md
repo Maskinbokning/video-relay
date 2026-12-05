@@ -1,3 +1,5 @@
+> **TRUE SCALE ÄR PAUSAD från 2026-12-05 kl 17.59 (användarens beslut).** Publicera inget truescale, varken från ready/ eller från reservfiler (meta_truescale_*.json i Hämtade filer), och starta inte truescale-uppgiften. Det gäller tills användaren säger något annat.
+
 # video-relay
 
 Temporary hand-off for finished videos. Claude pushes a video here, the upload page fetches it, and the file is deleted once it has been uploaded. Nothing in this repository is meant to stay.
