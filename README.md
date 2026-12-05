@@ -1,5 +1,7 @@
 > **BARA STICK OCH ANIMALS AT WORK (malik) ÄR AKTIVA från 2026-12-05 kl 18.17 (användarens beslut: "pausa ALLT på alla kanaler förutom stickman och djuren").** ZIG, Angry Stickman, Impossible But True (ibt) och TRUE SCALE är PAUSADE: publicera inget för dem, varken från ready/ eller från reservfiler i Hämtade filer/Videos, och starta inte deras uppgifter. Animals at Work = YouTube (Malik-kanalen) + Facebook-sidan 61596732092876 + Instagram @impossiblebuttruehq. Stick = YouTube + Facebook + Instagram @sticklifedailyhq.
 
+> **ANIMALS AT WORK (malik) KRÄVER GODKÄNNANDE (användarens beslut 5 dec kl 18.23: "vi vill se videon innan du publicerar dem").** Publicera malik bara om ready/<datum>/malik/KLAR finns. Finns där VANTAR_GODKANNANDE men inte KLAR är videon inte godkänd: publicera den inte, och ta aldrig djurvideor från reservfiler (AWA_*.mp4 i Hämtade filer) utan KLAR i repot.
+
 # video-relay
 
 Temporary hand-off for finished videos. Claude pushes a video here, the upload page fetches it, and the file is deleted once it has been uploaded. Nothing in this repository is meant to stay.
