@@ -12,6 +12,7 @@ Mål: "Stannade kvar och tittade" ≥ 70 % (toppvideor 70–90 %; under 60 % spr
 8. INGEN LOGGA/INTRO/REKLAMKÄNSLA i början.
 9. Text upptill som förklarar situationen i 5–8 ord ("When you …"), läsbar utan ljud.
 10. Mät varje dag och skriv in egen lärdom här.
+11. INGET SOM KAN SE UT SOM BLOD ELLER SKADA I BILDRUTA 0 / MINIATYR. Röd vätska i ansiktet (ketchup, sås, saft, färg), stänk mot huvudet, figur som ligger ner eller blöder-liknande bilder kan av YouTube läsas som våldsamt/stötande och då visas videon inte i Shorts-flödet alls. Bevis 5 dec: Stick "ketchup" fick 8 visningar på 9 h (bara 1 från förslag, 0 från Shorts-flödet) trots 83 % stannade – samma dag fick Stick "fläkten" 1 407 visningar med samma format. Använd hellre ofarliga, tydligt komiska saker (vatten, skum, konfetti, fjädrar, popcorn, vind) och håll ansiktet rent i öppningen.
 
 - 2026-12-05 15:58 (dag 1): seat reclines 1128 visn / 60.8% stannade, 12 likes. 2 min away 1280 visn / 37.1% stannade, 11 likes (svag – öppnade på väntan, inget konflikt i ruta 0).
 - Senaste 5: parking 2088, screw 1413, crosswalk 1251, mute 1204 (60.2%), recline 1143.
