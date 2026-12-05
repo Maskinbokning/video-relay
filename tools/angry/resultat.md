@@ -29,3 +29,10 @@ Ep06 (2026-12-04): Elevator doors (swapped in from day 16), 12.3 s, squeezed bet
 | 2026-12-04 13:45 | 06 | When The Elevator Doors Close On You | 12.3 s | 1 257 (5.5 h) | ~6.9 s (~56 %) | 52.3 % | fastest start yet (1 257 vs ep05 1 401 at 5 h ≈ same); 0 likes, 0 subs |
 | 2026-12-04 13:45 | 05 | When You Step On A Toy Brick | 12.3 s | 1 441 (29 h) | ~6.5 s | 55.4 % | stalled ~1.4–1.5k like ep02/03 |
 Ep07 (2026-12-05): Mosquito (swapped in from day 23), 12.4 s, SLAP on his own face in frame 0, bite bumps pile up, explosion 5.56 s, twist: mosquito zapped by calm flame, new mosquito lands -> SLAP = frame 0 (loop).
+
+| 2026-12-05 14:00 | 07 | When A Mosquito Won't Leave You Alone | 12.4 s | 1 399 (5.5 h) | ~6.7 s (~54 %) | 56.0 % | best stayed-% since ep02; 0 likes, 0 subs |
+| 2026-12-05 14:00 | 06 | When The Elevator Doors Close On You | 12.3 s | 1 903 (29 h) | ~7.2 s | 53.7 % | broke the ~1.5k plateau |
+| 2026-12-05 14:00 | 05 | When You Step On A Toy Brick | 12.3 s | 1 464 | ~6.4 s | 55.2 % | |
+| 2026-12-05 14:00 | 04 | When The Printer Jams | 13.2 s | 1 072 | ~5.0 s | 23.4 % | |
+| 2026-12-05 14:00 | 03 | When The Ceiling Drips On You | 13.4 s | 1 336 | ~8.1 s | 53.4 % | |
+Ep08 (2026-12-06): Hot coffee (swapped in from day 24), 12.0 s, first Angry episode with a top caption bar (rule 9), no dead air after the calm, mug-on-head escalation, loop splash.

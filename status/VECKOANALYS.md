@@ -46,3 +46,8 @@ Läs denna INNAN du skriver ett nytt avsnitt. "Stannade" = andel i Shorts-flöde
 ## Tillägg 2026-12-04 (Angry Stickman)
 - Ep06 "Elevator" (12,3 s): 1 257 visningar på 5,5 h, 52,3 % stannade. Ep05 "Toy Brick" planade ut på ~1 440 efter ett dygn (55,4 %). Mönstret håller: fysiska olyckor på hans kropp ger 52–58 %, men varje avsnitt stannar på ~1,3–1,6 k och har fortfarande 0 gilla och 0 prenumeranter.
 - Ep07 bytte därför kalenderdag 7 (Loading Bar 99 %, skärmämne) mot dag 23 "The Mosquito".
+
+## Tillägg 2026-12-05 (Angry Stickman)
+- Ep07 "Mosquito" (12,4 s): 1 399 visningar på 5,5 h, 56,0 % stannade – bäst sedan ep02. Ep06 "Hissen" bröt platån och nådde 1 903 (53,7 %). Fortfarande 0 gilla och 0 prenumeranter.
+- Kroppsliga olyckor ligger fast på 53–56 %; målet är 70 %. Inget Angry-avsnitt har haft en förklarande text upptill (regel 9) – ep08 testar det, plus ingen dödtid efter lugnet.
+- Ep08 bytte kalenderdag 8 (Gremlin, ny figur) mot dag 24 "Coffee" (kaffet hamnar på hans vita huvud).
