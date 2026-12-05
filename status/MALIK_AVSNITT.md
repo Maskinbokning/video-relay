@@ -28,3 +28,5 @@ De gamla avsnitten är privata. MalikRavel_E010_The_Witness (gammalt format) pub
 "tanken var att djuren skulle bete sig som människor, denna hunden beter sig exakt som en hund, visningarna går inte bra alls heller"
 - IT-hunden: 24 visningar / 37,5 % stannade efter 1,5 h (katt-baristan: 1 330 / 51 % vid samma ålder). Skakade laptopen som en hundleksak = vanligt hundbeteende → floppade.
 - REGEL: djuret beter sig som en MÄNNISKA: står upprätt, använder händerna, har mänskliga miner och kroppsspråk (suckar, himlar med ögonen, stressar, skryter, tar selfies, slänger sig i soffan), pratar/gestikulerar som en människa i en igenkännbar vuxen situation. Skämtet kommer från den MÄNSKLIGA typen (stressad kontorsarbetare, gymbro, passiv-aggressiv kollega, fredag 16.59) – inte från djurinstinkter (apportera, tugga, jaga ekorrar, knuffa ner saker). Djurdraget får som mest vara en liten detalj.
+
+- 5 dec: "Got a minute?" (Gordon 16:59, 5,6 s) AVVISAD av användaren 18.27 – för kort och inte välproducerad. Publiceras aldrig. Idén räknas som använd.
