@@ -13,6 +13,10 @@ Mål: "Stannade kvar och tittade" ≥ 70 % (toppvideor 70–90 %; under 60 % spr
 9. Text upptill som förklarar situationen i 5–8 ord ("When you …"), läsbar utan ljud.
 10. Mät varje dag och skriv in egen lärdom här.
 
+- 2026-12-05 15:58 (dag 1): seat reclines 1128 visn / 60.8% stannade, 12 likes. 2 min away 1280 visn / 37.1% stannade, 11 likes (svag – öppnade på väntan, inget konflikt i ruta 0).
+- Senaste 5: parking 2088, screw 1413, crosswalk 1251, mute 1204 (60.2%), recline 1143.
+- REGEL: konflikten/pinsamheten ska synas i ruta 0 (inte en väntan). Punchline-repliken får inte ligga i ruta 0 – låt den komma ~0.4 s in. Håll 14 s.
+
 ## Egen statistik 2026-12-04 (kväll)
 Stick kaffet 61,8 % (1 494) · ZIG mute 60,2 % (1 174) · ZIG parkering 58,1 % (1 684) · Angry hissen 53,9 % (1 572) · Stick bänken 52,4 % (1 382) · Katt-baristan 44,4 % (375 på 2 h) · TRUE SCALE Io 0 visningar · IBT dansplågan 0 visningar.
 
