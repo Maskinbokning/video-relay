@@ -20,3 +20,4 @@ De gamla avsnitten är privata. MalikRavel_E010_The_Witness (gammalt format) pub
 - 2026-12-04 Laserpekaren: för subtil, inget händer → REGEL: tydligt skämt + stor fysisk händelse + replik.
 
 - 4 dec 22:07 (katt-baristan, slutläge första vågen): 1 330 visningar (justerat ner från 1 340 = spam rensat), 51,2 % stannade, 249 % snitt visat (folk tittar ~2,5 ggr), 31 gilla, prenumeranter 8→5 (trol. spamrensning). Vågen dog vid ~51 % stannade → behöver 65–70 %. LÄRDOM: innehållet håller (de som stannar tittar klart och om), men bildruta 0 tappar hälften. Nästa video: stor fysisk händelse PÅGÅR i bildruta 0, skämtet begripligt utan ljud på 1 s, max ~10 s.
+- 5 dec 07:56 (katt-baristan, efter natten): 2 873 visningar, 57,7 % stannade totalt (nattens nya tittare ~63 %), 193 % snitt visat, 39 gilla, prenumeranter 8 (åter från 5). Andra vågen kom över natten → konceptet bär. Fortsätt samma typ (katt + irriterad kund, igenkännbar vardagssituation), men med action i bildruta 0.
