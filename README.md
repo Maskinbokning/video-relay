@@ -1,4 +1,4 @@
-> **TRUE SCALE ÄR PAUSAD från 2026-12-05 kl 17.59 (användarens beslut).** Publicera inget truescale, varken från ready/ eller från reservfiler (meta_truescale_*.json i Hämtade filer), och starta inte truescale-uppgiften. Det gäller tills användaren säger något annat.
+> **BARA STICK OCH ANIMALS AT WORK (malik) ÄR AKTIVA från 2026-12-05 kl 18.17 (användarens beslut: "pausa ALLT på alla kanaler förutom stickman och djuren").** ZIG, Angry Stickman, Impossible But True (ibt) och TRUE SCALE är PAUSADE: publicera inget för dem, varken från ready/ eller från reservfiler i Hämtade filer/Videos, och starta inte deras uppgifter. Animals at Work = YouTube (Malik-kanalen) + Facebook-sidan 61596732092876 + Instagram @impossiblebuttruehq. Stick = YouTube + Facebook + Instagram @sticklifedailyhq.
 
 # video-relay
 
