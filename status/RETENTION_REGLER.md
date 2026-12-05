@@ -32,3 +32,20 @@ Mätt 2026-12-05 ~14:00 (Studio, sedan publicering):
 | 03 | Ceiling Drips | 13,4 s | 1 336 | ~8,1 s | 53,4 % |
 Slutsats: kroppsliga olyckor ligger fast på 53–56 % (mål 70 %) oavsett loop. Hissen bröt platån (1 903). Ingen Angry-video har haft regel 9 (förklarande "When you…"-text upptill) – utan ljud ser man bara en figur som slår sig själv. Ep07 hade dessutom ~1,5 s dödtid (lugnet 7,9–9,3 s), bryter mot regel 4.
 Tillämpas i ep08 (6 dec): fast rubrik upptill från bildruta 0 ("When you spill hot coffee on yourself"), ingen stillastående sekvens efter lugnet (vändningen startar direkt), vändningen förebådas (muggen flyger upp i explosionen och man undrar var den landar).
+
+## STICK – NYTT FORMAT FRÅN 6 DEC (användarens beslut 5 dec kl 17.20 – GÄLLER FÖRE 22K-MALLEN, BESLUT 3 DEC punkt 2 och titelregeln i Stick-uppgiften)
+Användaren: "1400 är inte bra, vi vill över minst 10.000, de behöver vara något nytt men spännande, alla stickman video är exakt samma sak, speciellt de senaste" och "gör det som forskning visar får flest visningar".
+Diagnos: sedan 2 dec har varje Stick-avsnitt varit samma mall ("only YOU"-föremål → ZIP → HA! → ACTION MODE → hopp → förökar sig → luvfigur på taket → Clue-kort). Bara föremålet byts. Resultat 1–4k visningar. Regnmolnet (22k) och skuggan (15k) var nya när de kom. YouTube 2026 gynnar originalitet; samma mall varje dag = tittaren känner igen den och sveper (svep första 2 s är starkaste negativa signalen), och delningar uteblir.
+Forskning (vidIQ, Metricool, AIR, Virlo stickman-analys dec 2026): rankas på 1) visade vs svepte bort, 2) andel sedd + omtittningar/loop, 3) delningar (starkast) och kommentarer. Format som drar flest visningar: "vänta på det"-avslöjande, förvandling/uppbyggnad som eskalerar (stickman-toppen 75 M), igenkännbar vardagsfrustration som man skickar till en vän, "välj 1, 2 eller 3"/would-you-rather som ger kommentarer, sömlös loop, under 25 s.
+REGLER FÖR VARJE STICK-AVSNITT FRÅN NU:
+1. INGEN FAST MALL. ACTION MODE, luvfiguren, guldnyckeln, Clue-kortet och "only YOU"-titeln är INTE längre obligatoriska. Använd dem högst i vart fjärde avsnitt, aldrig två dagar i rad.
+2. ROTERA FORMAT (två avsnitt samma dag = två olika format; samma format max en gång per 3 dagar):
+   A) VÄNTA PÅ DET / FÖRVANDLING: något växer eller byggs steg för steg och eskalerar till en enorm, oväntad slutbild (t.ex. snöbollen som rullar genom hela stan, tornet av kuddar, ett litet hål som blir en grotta). Titel: "Wait for it… 😳".
+   B) DELA MED EN VÄN: en igenkännbar vardagssituation (grupparbete, sista biten, "5 minuter till", mammas samtal) med en överraskande vändning. Text upptill: "POV: …" eller "Me when …". Mål: att man skickar den till någon.
+   C) VÄLJ 1, 2 ELLER 3: Stick står framför tre val (dörrar, knappar, rutschkanor). Visa alla tre utfallen snabbt och tydligt, det sista bäst eller värst. Titel: "Which one would YOU pick? 1, 2 or 3" + first_comment som frågar. Driver kommentarer.
+   D) PERFEKT LOOP: en kort gag (10–14 s) där sista bilden ÄR första bilden, så man inte märker omstarten.
+   E) STICK + DJUR: ett djur som är smartare än Stick (katt, mås, ekorre, hund) och vinner med en oväntad vändning.
+3. BILDRUTA 0 visar redan konflikten/frågan, begriplig utan ljud på 1 s (regel 1–2 och 9 ovan gäller fortfarande), inget blodliknande (regel 11).
+4. 12–20 s. Sluta direkt efter poängen.
+5. NYHETSTEST före rendering: jämför med de 10 senaste Stick-avsnitten. Delar idén format, struktur ELLER slutbild med något av dem → ny idé. Låt en sub-agent som inte sett arbetet få bildruta 0 + titeln + en mening om de senaste avsnitten och svara: "Känns det nytt? Skulle du sluta scrolla? Skulle du skicka den till någon? Ja/nej + varför." Nej → gör om.
+6. MÄT per format (visningar, stannade %, delningar) i stick_logg.json "format_logg". Efter 6 dagar: gör mer av de två format som ger flest visningar, men upprepa aldrig samma idé.
