@@ -40,12 +40,13 @@ Forskning (vidIQ, Metricool, AIR, Virlo stickman-analys dec 2026): rankas på 1)
 REGLER FÖR VARJE STICK-AVSNITT FRÅN NU:
 1. INGEN FAST MALL. ACTION MODE, luvfiguren, guldnyckeln, Clue-kortet och "only YOU"-titeln är INTE längre obligatoriska. Använd dem högst i vart fjärde avsnitt, aldrig två dagar i rad.
 2. ROTERA FORMAT (två avsnitt samma dag = två olika format; samma format max en gång per 3 dagar):
-   A) VÄNTA PÅ DET / FÖRVANDLING: något växer eller byggs steg för steg och eskalerar till en enorm, oväntad slutbild (t.ex. snöbollen som rullar genom hela stan, tornet av kuddar, ett litet hål som blir en grotta). Titel: "Wait for it… 😳".
+   A) VÄNTA PÅ DET / FÖRVANDLING – ÄNDRAT 6 DEC (användaren: "varför kommer de spännande i slutet? … de handlar om de första sekunderna"; snöbollen fick 39,6 %): det spännande får ALDRIG vänta till slutet. Bildruta 0 visar redan något stort/konstigt som pågår (t.ex. snöbollen är redan större än Stick och rullar mot ett hus), sedan eskalerar det VARJE sekund, och slutet toppar det. Alternativt: visa den enorma slutbilden i bildruta 0 i en halv sekund, sedan "hur hände det?". Aldrig en liten, lugn start som "bygger upp". Titel: "Wait for it… 😳".
    B) DELA MED EN VÄN: en igenkännbar vardagssituation (grupparbete, sista biten, "5 minuter till", mammas samtal) med en överraskande vändning. Text upptill: "POV: …" eller "Me when …". Mål: att man skickar den till någon.
    C) VÄLJ 1, 2 ELLER 3: Stick står framför tre val (dörrar, knappar, rutschkanor). Visa alla tre utfallen snabbt och tydligt, det sista bäst eller värst. Titel: "Which one would YOU pick? 1, 2 or 3" + first_comment som frågar. Driver kommentarer.
    D) PERFEKT LOOP: en kort gag (10–14 s) där sista bilden ÄR första bilden, så man inte märker omstarten.
    E) STICK + DJUR: ett djur som är smartare än Stick (katt, mås, ekorre, hund) och vinner med en oväntad vändning.
-3. BILDRUTA 0 visar redan konflikten/frågan, begriplig utan ljud på 1 s (regel 1–2 och 9 ovan gäller fortfarande), inget blodliknande (regel 11).
+3. GÄLLER ALLA FORMAT: det mest spännande eller konstiga ska synas eller vara på väg redan i sekund 0–1, inte sparas till slutet. Slutet ska bara toppa det som redan är spännande.
+3b. BILDRUTA 0 visar redan konflikten/frågan, begriplig utan ljud på 1 s (regel 1–2 och 9 ovan gäller fortfarande), inget blodliknande (regel 11).
 4. 12–20 s. Sluta direkt efter poängen.
 5. NYHETSTEST före rendering: jämför med de 10 senaste Stick-avsnitten. Delar idén format, struktur ELLER slutbild med något av dem → ny idé. Låt en sub-agent som inte sett arbetet få bildruta 0 + titeln + en mening om de senaste avsnitten och svara: "Känns det nytt? Skulle du sluta scrolla? Skulle du skicka den till någon? Ja/nej + varför." Nej → gör om.
 6. MÄT per format (visningar, stannade %, delningar) i stick_logg.json "format_logg". Efter 6 dagar: gör mer av de två format som ger flest visningar, men upprepa aldrig samma idé.
