@@ -54,3 +54,5 @@ REGLER FÖR VARJE STICK-AVSNITT FRÅN NU:
    - Varje video har ett EGET slut som hör till idén (vändning, loop, fråga till tittarna). Inget fast följ-kort som ser likadant ut varje gång. Ett följ-kort får förekomma högst var tredje video och ska då se annorlunda ut.
    - Beskrivning, bildtexter och first_comment skrivs nya varje gång (inte samma mallmeningar). "Follow for a new episode every day 💥" får finnas kvar som sista rad.
    - Titeltest före leverans: läs titlarna på de 5 senaste Stick-videorna. Skulle dagens titel kunna bytas med någon av dem utan att någon märker det? Ja → skriv om.
+
+- 2026-12-06 11:30 (ca 1,5 h efter publicering): C 'Which door would YOU pick? 1, 2 or 3' 848 visn / 52,1 % stannade / snitt ~7,6 s. A 'tiny snowball… wait for it' 1 080 visn / 39,6 % stannade / snitt ~7,3 s. Tidigt läge – för tidigt att dra slutsats, följ upp efter ett dygn.
