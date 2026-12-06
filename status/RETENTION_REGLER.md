@@ -71,3 +71,6 @@ REGLER FÖR VARJE STICK-AVSNITT FRÅN NU:
 Statistik 6 dec 16:35: snöbollen 2 171 visn / 36 % stannade (6 h), dörrarna 1 146 / 50 %, löven (5 dec) 4 224 / 31 % men snitt ~11 av 16 s.
 Insikt: bred, igenkännbar och gärna säsongsaktuell idé (snö, jul, höstlöv) ger störst spridning, även om procenten sjunker när videon når en bred publik. Låg procent beror på svep i första sekunden.
 REGEL FRÅN NU: välj idéer med BRED igenkänning och gärna säsong (december: snö, jul, julklappar, kyla, mörker) OCH se till att det mest spännande syns i bildruta 0 (spärren överst). Målet är kombinationen: bred idé × stark första sekund. Båda dagens avsnitt ska ha det.
+
+- 2026-12-06 16:55 (Studio, sedan publicering, senaste 5 Stick): snöbollen (A, snö) 2 308 visn / 64,2 % stannade / 90,4 % i snitt visat / rank 1 av 10 efter 7 h · dörrarna (C) 1 150 / 49,7 % · löven (22k-mall, höst) 4 272 / 69,4 % · fläkten 1 549 / 55,6 % · bänken 1 573 / 52,1 %. Kanalen 56 prenumeranter.
+  SLUTSATS: de två säsongsidéerna (löv, snö) ligger klart högst både i visningar och procent – ett årstidsfenomen alla känner igen slår game-show-formatet (dörrarna lägst). Tillämpas 7 dec: båda avsnitten är december-idéer alla känner igen (julbelysningen som trasslar, katten och granen) och det största ögonblicket ligger i bildruta 0.
