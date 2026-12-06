@@ -1,3 +1,11 @@
+## ⛔ SPÄRR FÖRE LEVERANS – GÄLLER ALLA KANALER (användarens krav 6 dec kl 11.30: "denna regler har vi gjort varje dag, jag förstår inte varför den inte följs")
+Ingen video får levereras (ready/, KLAR, publicering) förrän den här kontrollen är gjord och loggad. Den går före alla format, mallar och idéer längre ner – om något nedan säger "bygg upp" eller "avslöja i slutet" gäller INTE det.
+1. Ta ut bildrutor vid 0.0, 1.0, 2.0 s och vid videons största ögonblick (det som titeln lovar).
+2. Ge en sub-agent som inte sett arbetet ENDAST bildrutorna 0.0/1.0/2.0 + titeln. Fråga: "Händer något spännande, konstigt eller roligt redan här? Vad? Skulle du sluta scrolla? Ja/nej."
+3. Ge den sedan bildrutan för det största ögonblicket och fråga: "Är den här bilden MYCKET mer spännande än de första tre? Ja/nej."
+4. UNDERKÄNT om svaret på 2 är nej, ELLER om svaret på 3 är ja och det största ögonblicket ligger efter 3 s. Då: flytta in det spännande i början (börja mitt i det, eller visa slutbilden först) och kör om kontrollen. Leverera aldrig en underkänd video.
+5. Skriv resultatet (frågor, svar, godkänd/underkänd, antal omgångar) i status/<IDAG eller IMORGON>/<kanal>_spärr.txt och pusha den INNAN KLAR skrivs.
+
 # VAD FÅR FOLK ATT STANNA – regler för ALLA kanaler (research 2026-12-04, uppdateras med egen statistik)
 
 Mål: "Stannade kvar och tittade" ≥ 70 % (toppvideor 70–90 %; under 60 % sprids sällan). YouTube testar varje Short på ett litet testpublikum och slutar sprida om många sveper bort.
