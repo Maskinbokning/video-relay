@@ -37,3 +37,9 @@ Idé: tror att mikrofonen är avstängd på videomöte. Utkast 11,3 s underkänd
 - en stor vit människoliknande arm kom in från kanten i slutet – kontrollera kanterna i varje bildruta, klipp bort allt som inte är djuret
 - kaffekoppen försvann mellan klippen – kontinuitet: samma föremål på samma plats i varje klipp (använd sista bildrutan i förra klippet som startbild)
 - körningarna 18:27 och 19:30 tog slut innan leverans – leverera alltid (VANTAR_GODKANNANDE + meddelande) innan körningen avslutas
+
+## 2026-12-06 – "Never sit across from this guy at lunch" (senap + slips) – VÄNTAR GODKÄNNANDE
+Idé: vännen som tar första tuggan och sprutar sås på dig, sedan "hjälper" och gör det värre. Tank (björn) + Gordon (katt) i diner, mobilfilm.
+Gjord i huvudchatten: 2 Veo Lite-klipp à 2 tagningar (40 kr), startbild 2 = redigerad version av startbild 1 för kontinuitet.
+Klipp: punch-in + whoosh över skarven, slow-mo + inzoomning på slips-poängen, slutet med kameran som svänger mot en människa bortklippt. 12,7 s.
+LÄRDOM: Flow-krediter = 50/dag (återställs 13:59), Veo 3.1 Lite = 10 kr/tagning. "Förläng" kräver betalplan. Nedladdningar från den inbyggda webbläsaren fungerar via fetch(currentSrc) + <a download> (inte via Flows nedladdningsknapp).
