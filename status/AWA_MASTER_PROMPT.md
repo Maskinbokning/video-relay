@@ -284,4 +284,9 @@ We want people to laugh, become emotionally invested, replay episodes and eagerl
 **Our standard: If the first second does not capture attention, the joke is not clear, or the visual quality is not excellent, the video is not ready to publish.**
 
 ## KONFLIKTBESLUT
-(fylls i när användaren har svarat)
+Användarens svar 6 dec 16:35:
+1. BILDSTIL: mobilfilm som ser äkta ut ("dubbeltagningen": vardagligt ljus, handhållen mobil eller övervakningskamera). Master-promptens krav på skarp kvalitet, perfekt päls och anatomi och inga förvandlade föremål gäller fullt ut. Ingen "cinematic/Hollywood"-stil.
+2. TAKT: en djurfilm om dagen, alltid (punkt 13 "tre i veckan" gäller inte). Kvalitetskraven gäller ändå.
+3. LÄNGD: 10–20 s som riktlinje, aldrig under 8 s. Kortare om skämtet är klart tidigare.
+4. Användaren godkänner planen (idé, manus, startbilder) INNAN krediterna används, och den färdiga filmen INNAN publicering.
+5. STÖRSTA FOKUS: att folk stannar kvar och att något händer direkt i sekund 0.
