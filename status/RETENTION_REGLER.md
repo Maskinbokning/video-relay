@@ -66,3 +66,8 @@ REGLER FÖR VARJE STICK-AVSNITT FRÅN NU:
    - Titeltest före leverans: läs titlarna på de 5 senaste Stick-videorna. Skulle dagens titel kunna bytas med någon av dem utan att någon märker det? Ja → skriv om.
 
 - 2026-12-06 11:30 (ca 1,5 h efter publicering): C 'Which door would YOU pick? 1, 2 or 3' 848 visn / 52,1 % stannade / snitt ~7,6 s. A 'tiny snowball… wait for it' 1 080 visn / 39,6 % stannade / snitt ~7,3 s. Tidigt läge – för tidigt att dra slutsats, följ upp efter ett dygn.
+
+## STICK – BESLUT 6 DEC 16:36 (användaren: "okej då kör vi på de")
+Statistik 6 dec 16:35: snöbollen 2 171 visn / 36 % stannade (6 h), dörrarna 1 146 / 50 %, löven (5 dec) 4 224 / 31 % men snitt ~11 av 16 s.
+Insikt: bred, igenkännbar och gärna säsongsaktuell idé (snö, jul, höstlöv) ger störst spridning, även om procenten sjunker när videon når en bred publik. Låg procent beror på svep i första sekunden.
+REGEL FRÅN NU: välj idéer med BRED igenkänning och gärna säsong (december: snö, jul, julklappar, kyla, mörker) OCH se till att det mest spännande syns i bildruta 0 (spärren överst). Målet är kombinationen: bred idé × stark första sekund. Båda dagens avsnitt ska ha det.
