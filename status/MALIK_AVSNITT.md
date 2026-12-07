@@ -45,5 +45,5 @@ Klipp: punch-in + whoosh över skarven, slow-mo + inzoomning på slips-poängen,
 LÄRDOM: Flow-krediter = 50/dag (återställs 13:59), Veo 3.1 Lite = 10 kr/tagning. "Förläng" kräver betalplan. Nedladdningar från den inbyggda webbläsaren fungerar via fetch(currentSrc) + <a download> (inte via Flows nedladdningsknapp).
 - 7 dec 11:00 "Never sit across from this guy at lunch" (RYXa4dfCjO0): 45 visningar på 19 h, 52,6 % stannade, 0 gilla, bara 3 från Shorts-flödet senaste timmen. YouTube sprider den knappt. Trolig orsak: lugn öppning (sitter vid bord, inget fysiskt i första sekunden) + gult/sås på kläder. LÄRDOM: rörelse + stor fysisk händelse inom 0,5 s, inga vätskor på kroppen.
 
-## 2026-12-07 – PLAN: glasdörren ("First day. Big first impression.") – väntar godkännande
+## 2026-12-07 – PLAN: glasdörren ("First day. Big first impression.") – PLANEN GODKÄND 11:55 (filmen ska godkännas före publicering)
 Biscuit (ny, NEW HIRE) går rakt in i glasdörren inför Gordon; säger "I meant to do that"; PUSH på en PULL-dörr; Gordon öppnar med ett finger utan att titta. Beprövad viral situation (folk som går in i rena glasdörrar). Startbilder i Flow-projektet (edit 3822f2da).
