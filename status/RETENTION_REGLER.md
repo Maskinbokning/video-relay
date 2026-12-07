@@ -96,3 +96,9 @@ Mät: prenumeranter per video i Studio varje dag.
 - Jämför filmer vid samma ålder (24 h och 48 h).
 - Sortera varje avsnitt efter idétyp: eskalerande omöjligt fenomen / skämt med poäng / övrigt. Utvärdera typerna efter en vecka.
 - Varje dag: 1 Stick-avsnitt av vinnartypen (något omöjligt som växer och blir värre, "wait for it") + 1 av en annan typ som test.
+
+## KVÄLLSMÄTNING 7 dec 20:30 (Studio)
+- Snöboll 9 980 / 72,1 % (18:53: 9 808) – nästan stilla nu. Löv 4 962 / 69,7 %, 3 775 av dem senaste 48 h, nu bara några få/h.
+- Kylskåp 1 706 / 45 %, julbelysning 1 098 / 39 % – stillastående.
+- Kanal: 57 prenumeranter (+56 på 28 d). Inga prenumeranter från snöbollen.
+- Animals at Work: glasdörr 485 / 42,3 %; kattbaristan fick 388 visningar senaste 48 h (totalt >6 400). Kanalen 8 prenumeranter.
