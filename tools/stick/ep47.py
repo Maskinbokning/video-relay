@@ -51,7 +51,7 @@ def snowman(pen, x, have, droop=0.0, plop=0.0, sad=False):
 
 # ------------------------------------------------------------------ the raids
 # (start, item) – the dog comes in from the right, grabs at start+0.45, leaves off-screen right by start+1.3
-RAIDS = [(-0.45, "nose"), (1.1, "hat"), (2.5, "scarf"), (3.9, "arms")]
+RAIDS = [(-0.53, "nose"), (1.1, "hat"), (2.5, "scarf"), (3.9, "arms")]
 GRAB = 0.45
 def taken(t):
     return {it for st, it in RAIDS if t >= st + GRAB}
