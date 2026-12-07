@@ -83,3 +83,10 @@ REGEL (gäller från 8 dec): bildruta 0 = EN tydlig sak i stor RÖRELSE + Sticks
 - 7 dec 15:49 SNÖBOLLEN (8pKmL-AHKJg) efter 30 h: 8 811 visningar (8 684 från Shorts-flödet), 71,5 % stannade, snitt 15 s, 22 gilla, 20 h visningstid. Procenten steg 39 → 64 → 71,5 % när den nådde bredare publik = YouTube fortsätter sprida. Bästa Stick sedan regnmolnet. Bekräftar: bred säsongsidé + något stort i rörelse direkt.
 - 7 dec 17:15: snöbollen 9 249 / 71,7 % (växer fortfarande). Julbelysningen 1 081 / 39,1 % och kylskåpet 1 651 / 45,4 % har nästan slutat växa – YouTube har stoppat dem p.g.a. låg stanna-andel. Glasdörren (djur) 143 / 34,8 %.
 - 7 dec 17:45 (användaren): 8 dec = 1 vardag (bussen + telefonen, ny) + 1 vinter (snögubben). ISFLÄCKEN är färdig men SPARAD: C:\Users\HP EliteBook 640 G9\Videos\Stick-Life-Daily\sparade\ice_patch.mp4 + meta_ice_patch.json. Nästa Stick-körning (7 dec 16:53-körningen för 9 dec är redan klar → använd den när en vinterfilm behövs, t.ex. 9 dec): publicera den som avsnittets vinterfilm i stället för att göra en ny.
+
+## STICK – PRENUMERANTER (användaren 7 dec 18:55: "ja gör de, vi behöver prenumeranter")
+Snöbollen 9 808 visningar / 72 % men 0 nya prenumeranter. REGEL från 8 dec, varje Stick-avsnitt:
+1. De sista 1,8 s: röd banderoll "FOLLOW for a new Stick every day" (vit Poppins-Bold 50, box x=70 y=1400 w=940 h=120, ovanför YouTube-knapparna). Handlingen fortsätter bakom den – loopen bryts inte.
+2. first_comment avslutas med "(Follow – Stick gets a new problem every day 💥)" och FÄSTS.
+3. Beskrivning + bildtexter slutar med "Follow for a new episode every day 💥" (som förut).
+Mät: prenumeranter per video i Studio varje dag.
