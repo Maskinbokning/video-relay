@@ -290,3 +290,12 @@ Användarens svar 6 dec 16:35:
 3. LÄNGD: 10–20 s som riktlinje, aldrig under 8 s. Kortare om skämtet är klart tidigare.
 4. Användaren godkänner planen (idé, manus, startbilder) INNAN krediterna används, och den färdiga filmen INNAN publicering.
 5. STÖRSTA FOKUS: att folk stannar kvar och att något händer direkt i sekund 0.
+
+## KVALITETSBESLUT 7 DEC 19:51 (användaren: "de ska vara bra kvalitet … ser konstigt ut … börja kanske på något roligare ställe än ett kontor" → godkände upplägget med "ja")
+Gäller före allt annat för Animals at Work:
+1. ETT sammanhängande Veo-klipp per film (ingen skarv mellan två klipp – skarvar gav miljö-/figurfel 6 och 7 dec).
+2. 4 tagningar av SAMMA scen (40 krediter, 10 i reserv); användaren får bara se den bästa.
+3. Bara det Veo klarar: kroppsrörelse (halka, ramla, glida, studsa, plaska, dansa). FÖRBJUDET: dörrar/glas som öppnas, föremål som byter hand eller används (servett/slips förvandlades 6 dec, glasdörren 7 dec).
+4. Bild-för-bild-kontroll (10 bilder/s) av varje tagning innan leverans; minsta förvandling/konstighet = tagningen kasseras.
+5. Roligare platser än kontor – gärna vinter, och smällen syns i bildruta 0 med huvudfiguren stor i bild: skridskobana, pulkabacke, studsmattehall, julmarknad, skidbacke, badhus, bröllop, julfest.
+Obs: i Flow finns från 8 dec bara Veo 3.1 Lite (Fast/Quality utgick 7 dec).
