@@ -90,3 +90,9 @@ Snöbollen 9 808 visningar / 72 % men 0 nya prenumeranter. REGEL från 8 dec, va
 2. first_comment avslutas med "(Follow – Stick gets a new problem every day 💥)" och FÄSTS.
 3. Beskrivning + bildtexter slutar med "Follow for a new episode every day 💥" (som förut).
 Mät: prenumeranter per video i Studio varje dag.
+
+## ANALYSMETOD + IDÉMIX (beslut 7 dec 19:56)
+- Visa gärna visningar och procent (stannade/genomsnittlig tittartid) när som helst, men dra INGA slutsatser om procenten förrän efter 24 h (tidiga siffror svänger: snöbollen 36–40 % → 72 %, löven 31 % → 69 %).
+- Jämför filmer vid samma ålder (24 h och 48 h).
+- Sortera varje avsnitt efter idétyp: eskalerande omöjligt fenomen / skämt med poäng / övrigt. Utvärdera typerna efter en vecka.
+- Varje dag: 1 Stick-avsnitt av vinnartypen (något omöjligt som växer och blir värre, "wait for it") + 1 av en annan typ som test.
