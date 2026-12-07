@@ -21,6 +21,8 @@ import ep45
 from ep45 import build_bg, snowfall, hat, carrot, SNOW, RED, WHITE, ORANGE
 
 DUR = 12.4
+# PAYBACK (rules 7 dec: loop + more action): 12.4-16.4 Stick takes everything BACK from Grandma's snowman
+PB0 = 12.4
 TITLE = "The dog vs Stick's snowman"
 ST = stick(K * 1.1); GM = grandma(K * 0.9 * 1.1)
 DS = 1.25
@@ -88,11 +90,11 @@ def speed(pen, x, y, face):
 # ------------------------------------------------------------------ camera
 def cam_at(t):
     keys = [(-1, 1.85, 360), (5.0, 1.85, 360), (5.6, 2.1, 330), (6.6, 2.1, 330), (7.4, 1.85, 820), (8.6, 1.85, 820),
-            (9.2, 1.12, 560), (10.6, 1.12, 560), (11.0, 1.5, 380), (99, 1.5, 380)]
+            (9.2, 1.12, 560), (10.6, 1.12, 560), (11.0, 1.5, 380), (12.9, 1.5, 380), (13.3, 1.7, 760), (14.0, 1.7, 760), (14.5, 1.85, 360), (99, 1.85, 360)]
     for (t0, z0, c0), (t1, z1, c1) in zip(keys, keys[1:]):
         if t0 <= t < t1:
             u = ease(seg(t, t0, t1)); return lerp(z0, z1, u), lerp(c0, c1, u)
-    return 1.5, 380
+    return 1.85, 360
 
 def stick_pose(t):
     if t < 5.1:
@@ -109,6 +111,18 @@ def stick_pose(t):
     if t < 10.6:
         p = ST.standing(STX, GB, 1, expr="surprised"); p.mouth_open = 1.0; p.look = 1
         return p
+    if t >= 12.4:
+        from scene2 import run_pose
+        if t < 12.9:                                     # determined glare at Grandma's snowman
+            p = ST.standing(STX, GB, 1, expr="angry"); p.look = 1; return p
+        if t < 13.3:                                     # sprint right
+            return run_pose(ST, STX, 520 * ease(seg(t, 12.9, 13.3)), 1, expr="angry")
+        if t < 14.0:                                     # inside the dust cloud / coming back
+            if t < 13.75: return ST.standing(STX + 520, GB, 1, expr="angry")
+            return run_pose(ST, STX + 520 - 520 * ease(seg(t, 13.75, 14.05)), 0, -1, expr="happy")
+        p = ST.standing(STX, GB, 1, expr="happy")
+        if t > 14.7: p.hands = [(p.hip[0] - 40, p.hip[1] - 120), (p.hip[0] + 60, p.hip[1] + 30)]   # proud
+        return p
     p = ST.standing(STX, GB, 1, expr="sad")
     if t > 11.1:          # facepalm
         hp = head_pos(ST, p); p.hands = [(p.hip[0] - 20, p.hip[1] + 40), (hp[0] + 18, hp[1] + 4)]
@@ -119,8 +133,9 @@ def frame_core(t):
     im = ep45.BG.copy(); pen = Pen(im); pen._t = t
     fx = []
     # Grandma's perfect snowman + Grandma (right)
-    snowman(pen, SM2, {"nose", "hat", "scarf", "arms"})
-    gp = GM.standing(GX, GB, -1, expr="happy")
+    snowman(pen, SM2, set() if 13.55 <= t < 99 and t >= 0 else {"nose", "hat", "scarf", "arms"}, sad=13.55 <= t)
+    gp = GM.standing(GX, GB, -1, expr="surprised" if t >= 13.55 else "happy")
+    if t >= 13.55: gp.mouth_open = 1.0
     if 7.6 < t < 8.8:
         gp.hands = [(gp.hip[0] + 30, gp.hip[1] + 40), (gp.hip[0] - 110, gp.hip[1] + 60)]
     shadow_for(im, GM, gp); pen = Pen(im); pen._t = t
@@ -128,7 +143,10 @@ def frame_core(t):
     # Stick's snowman
     have = {"nose", "hat", "scarf", "arms"} - taken(t)
     droop = seg(t, 5.4, 6.6); plop = seg(t, 10.7, 11.1)
-    snowman(pen, SM1, have, droop=droop, plop=plop, sad=t > 5.2)
+    if t >= 14.05:                                       # rebuilt: pop, pop, pop
+        plop = 0; droop = 0
+        have = {it for it, tt in (("arms", 14.15), ("scarf", 14.3), ("hat", 14.45), ("nose", 14.6)) if t >= tt}
+    snowman(pen, SM1, have, droop=droop, plop=plop, sad=5.2 < t < 14.05)
     # the dog
     ds = dog_state(t)
     if ds:
@@ -138,7 +156,7 @@ def frame_core(t):
         if it: carried(pen, it, a["mouth"])
         if face == -1 and it is None and kw.get("jump", 0) > 0.85:
             fx.append(("snatch!", x, y - 300, 40, WHITE))
-    elif t >= 5.1:
+    elif 5.1 <= t < 14.2:
         # sitting proudly next to Grandma's snowman
         a = biscuit(pen, 680, GB, 1, t, s=DS, sit=True, wag=1.6, ears_up=1.0)
         if 7.6 < t < 8.8: pen.circ(gp.hip[0] - 120, gp.hip[1] + 50, 14, (190, 130, 70), w=4)   # treat
@@ -147,13 +165,29 @@ def frame_core(t):
     shadow_for(im, ST, sp); pen = Pen(im); pen._t = t
     ST.draw(pen, sp, t)
     hs = head_pos(ST, sp)
-    if t < 1.0: fx.append(("HEY!", hs[0] + 40, hs[1] - 220, 74, (255, 90, 80)))
+    if -0.25 < t < 1.0: fx.append(("HEY!", hs[0] + 40, hs[1] - 220, 74, (255, 90, 80)))
     for st, it in RAIDS[1:]:
         if st + 0.1 < t < st + 0.6: fx.append(("ZIP", 820, GB - 820, 60, WHITE))
     if 5.8 < t < 6.8: fx.append(("…", hs[0] + 30, hs[1] - 200, 80, WHITE))
     if 7.6 < t < 8.8: fx.append(("Good boy!", GX - 120, GB - 640, 50, WHITE))
     if 9.4 < t < 10.6: fx.append(("?!", hs[0] + 30, hs[1] - 220, 90, (255, 90, 80)))
     if 10.8 < t < 11.6: fx.append(("PLOP", SM1 + 160, GB - 300, 66, WHITE))
+    if 12.45 < t < 12.9: fx.append(("…!", hs[0] + 30, hs[1] - 210, 80, (255, 90, 80)))
+    if 13.3 <= t < 13.75:                                # cartoon dust-cloud scramble at Grandma's snowman
+        rnd = random.Random(int(t * 20))
+        for i in range(12):
+            pen.circ(SM2 - 120 + rnd.uniform(-160, 160), GB - 300 + rnd.uniform(-260, 200), rnd.uniform(60, 110), (236, 240, 248), w=5)
+        for i in range(3):
+            a = t * 30 + i * 2
+            hat(pen, SM2 - 120 + math.cos(a) * 140, GB - 420 + math.sin(a) * 120, 0.6)
+        fx.append(("ZIP ZIP ZIP", SM2 - 120, GB - 760, 56, WHITE))
+    if 13.55 < t < 14.6: fx.append(("?!", GX - 20, GB - 700, 70, (255, 90, 80)))
+    if 13.75 <= t < 14.1:                                # carrying it all back
+        hat(pen, hs[0], hs[1] - 70, 0.8); carrot(pen, hs[0] + 40, hs[1] + 120, 1, 0.8)
+        pen.rect(hs[0] - 50, hs[1] + 90, hs[0] + 40, hs[1] + 114, RED, r=8, w=4)
+    for it, tt in (("arms", 14.15), ("scarf", 14.3), ("hat", 14.45), ("nose", 14.6)):
+        if tt < t < tt + 0.15: fx.append(("pop", SM1 + 140, GB - 700 + 40 * ("arms","scarf","hat","nose").index(it), 46, WHITE))
+    if 14.75 < t < 15.6: fx.append(("DONE.", SM1 + 150, GB - 700, 64, (255, 220, 80)))
     snowfall(pen, t)
     for s_, x, y, sz, col in fx: txt(pen, x, y, s_, sz, col, outline=OL)
     z, cx = cam_at(t)
@@ -164,7 +198,7 @@ def frame(t):
     img = frame_core(t); title_band(img, TITLE); return img
 
 def audio():
-    m = Mix(DUR, seed=4747)
+    m = Mix(16.4, seed=4747)
     def zip_(t0): m.add(t0, m.tone(600, 0.22, 8, 1600), 0.14)
     def snatch(t0): m.add(t0, m.tone(1200, 0.08, 30), 0.12); m.add(t0 + 0.05, m.lp(m.noise(0.15, 20), 0.4) * 2, 0.15)
     for st, it in RAIDS:
@@ -178,9 +212,16 @@ def audio():
     m.add(9.45, m.tone(300, 0.6, 3, 150), 0.12)                                                       # ?!
     m.thud(10.8, 0.5, 110); m.add(10.8, m.lp(m.noise(0.4, 8), 0.3) * 3, 0.25)                         # PLOP
     m.add(11.2, m.tone(200, 0.12, 20), 0.12)                                                          # facepalm
+    m.add(12.5, m.tone(220, 0.4, 4, 330), 0.1)                                                        # …!
+    for k in range(3): m.add(12.95 + k * 0.12, m.tone(170, 0.07, 30), 0.12)                          # sprint
+    for k in range(6): m.add(13.3 + k * 0.07, m.lp(m.noise(0.1, 20), 0.4) * 2, 0.18)                # scramble
+    for k in range(3): m.add(13.32 + k * 0.14, m.tone(600, 0.15, 8, 1600), 0.1)                      # ZIP ZIP ZIP
+    m.add(13.6, m.tone(500, 0.3, 6, 900), 0.1)                                                        # Grandma ?!
+    for k, tt in enumerate((14.15, 14.3, 14.45, 14.6)): m.add(tt, m.tone(700 + k * 120, 0.12, 25, 1100 + k * 120), 0.14)  # pop
+    m.ding(14.75, 0.15)                                                                               # DONE.
     tt = 0.0; notes = [262, 330, 392, 330, 294, 349, 440, 349]; i = 0
-    while tt < DUR:
-        if not (5.1 < tt < 7.0) and not (10.6 < tt < 11.4): m.add(tt, m.tone(notes[i % 8], 0.16, 10), 0.06)
+    while tt < 16.4:
+        if not (5.1 < tt < 7.0) and not (10.6 < tt < 11.4) and not (13.3 < tt < 13.75): m.add(tt, m.tone(notes[i % 8], 0.16, 10), 0.06)
         tt += 0.18; i += 1
     m.write()
 
