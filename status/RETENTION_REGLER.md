@@ -74,3 +74,9 @@ REGEL FRÅN NU: välj idéer med BRED igenkänning och gärna säsong (december:
 
 - 2026-12-06 16:55 (Studio, sedan publicering, senaste 5 Stick): snöbollen (A, snö) 2 308 visn / 64,2 % stannade / 90,4 % i snitt visat / rank 1 av 10 efter 7 h · dörrarna (C) 1 150 / 49,7 % · löven (22k-mall, höst) 4 272 / 69,4 % · fläkten 1 549 / 55,6 % · bänken 1 573 / 52,1 %. Kanalen 56 prenumeranter.
   SLUTSATS: de två säsongsidéerna (löv, snö) ligger klart högst både i visningar och procent – ett årstidsfenomen alla känner igen slår game-show-formatet (dörrarna lägst). Tillämpas 7 dec: båda avsnitten är december-idéer alla känner igen (julbelysningen som trasslar, katten och granen) och det största ögonblicket ligger i bildruta 0.
+
+## STICK – MÄTNING 7 DEC 15:27 (ca 7 h efter publicering)
+- Julbelysningen (ajNehesaQR8, 15 s): 1 051 visningar, 39,0 % stannade, snitt 13 s, 5 gilla.
+- Kylskåpet (x5fTRe_Lb3o, 12,3 s): 1 555 visningar, 45,1 % stannade, snitt 13 s (> längden = omtittning), 9 gilla.
+Jämfört: snöbollen 64 %, löven 69 %. SLUTSATS: breda vardags-/säsongsidéer ger spridning (1–1,5 k på 7 h), men bildruta 0 tappar för många. Julbelysningen: bildruta 0 = rörigt slutläge, många små detaljer (lampor, ren, krans) – svårt att läsa på mobil. Kylskåpet: bildruta 0 = Stick står still, skämtet kräver att man läser pratbubblan.
+REGEL (gäller från 8 dec): bildruta 0 = EN tydlig sak i stor RÖRELSE + Sticks ansikte stort med stark reaktion; max 3 element i bild; skämtet ska förstås utan att läsa någon pratbubbla; ingen "slutbild först" om den är rörig.
