@@ -306,3 +306,12 @@ Gå igenom HELA checklistan INNAN första Veo-tagningen, inte efteråt:
 - Loop planeras från början: klipp 2 ska sluta i samma pose/utsnitt som bildruta 0.
 - Ingen seg del: inga sekunder där djuren står still.
 - Flow "Förläng" kräver betalversion – använd inte.
+
+## REGISSÖRSREGEL (användaren 8 dec 21:14) – GÄLLER VARJE DJURFILM
+"Kom ihåg att följa schemat och göra det i bra kvalitet direkt – vi kan inte göra om det. Anta rollen som en regissör som ska skapa ett extremt roligt klipp."
+Före FÖRSTA krediten, som regissör:
+1. Skriv ett beat-för-beat-manus (sekund för sekund) med ETT tydligt skämt, upptrappning och vändning; bildruta 0 = det mest överraskande ögonblicket.
+2. Planera kamera (mobilfilm, avstånd, rörelse), djurets mimik och kroppsspråk, ljud/replik, och slutet som loopar till bildruta 0.
+3. Gå igenom HELA checklistan (1–15 + KVALITETSBESLUT + LÄRDOM 8 DEC) punkt för punkt och skriv ja/nej – ett nej = skriv om manuset innan krediter används.
+4. Startbilderna (gratis) itereras tills de är perfekta: djuret stort, verkligt, redan mitt i det roliga.
+5. Ingen andra chans: allt som kan planeras ska vara planerat innan Veo körs.
