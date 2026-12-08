@@ -299,3 +299,10 @@ Gäller före allt annat för Animals at Work:
 4. Bild-för-bild-kontroll (10 bilder/s) av varje tagning innan leverans; minsta förvandling/konstighet = tagningen kasseras.
 5. Roligare platser än kontor – gärna vinter, och smällen syns i bildruta 0 med huvudfiguren stor i bild: skridskobana, pulkabacke, studsmattehall, julmarknad, skidbacke, badhus, bröllop, julfest.
 Obs: i Flow finns från 8 dec bara Veo 3.1 Lite (Fast/Quality utgick 7 dec).
+
+## LÄRDOM 8 DEC (användaren: "se till att du får med hela schemat första gången")
+Gå igenom HELA checklistan INNAN första Veo-tagningen, inte efteråt:
+- Längd 10–20 s planeras från början: en Veo-tagning är 8 s → planera direkt två klipp där klipp 2 startar från sista bildrutan av klipp 1 (ladda upp sista bildrutan, kör den genom Nano Banana "recreate" först – annars spärrar Veo den som "kända personer"). Budget: 3 tagningar klipp 1 (30 kr) + 2 tagningar klipp 2 (20 kr).
+- Loop planeras från början: klipp 2 ska sluta i samma pose/utsnitt som bildruta 0.
+- Ingen seg del: inga sekunder där djuren står still.
+- Flow "Förläng" kräver betalversion – använd inte.
