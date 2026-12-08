@@ -102,3 +102,13 @@ Mät: prenumeranter per video i Studio varje dag.
 - Kylskåp 1 706 / 45 %, julbelysning 1 098 / 39 % – stillastående.
 - Kanal: 57 prenumeranter (+56 på 28 d). Inga prenumeranter från snöbollen.
 - Animals at Work: glasdörr 485 / 42,3 %; kattbaristan fick 388 visningar senaste 48 h (totalt >6 400). Kanalen 8 prenumeranter.
+
+## 24H-JÄMFÖRELSE 8 dec kväll (Studio-värden 16:00–19:35; webbläsaren kopplades bort 20:30)
+Över 24 h (slutsatser tillåtna):
+- Snöboll (eskalerande): 11 529 / 72 % (+1 549 på ett dygn – ny våg dag 2). Löv (eskalerande): 5 149 / 69 %.
+- Kylskåp (poängskämt): 2 037 / 47 % (liten andra våg). Julbelysning (poängskämt): ~1 100 / 39 % (stilla).
+- Glasdörr (AWA): 493 / 42 % – dog vid ~490.
+Under 24 h (bara siffror): snögubbe 3 455 / 64,7 %; buss 1 044 / 50,4 % (stilla sedan 16:00); bröllopsdans 225 / 32,5 % men 86 % snittvisning bland de som stannar.
+SLUTSATS: eskalerande-typen vinner igen (69–72 % mot 39–50 %). Poängskämt får en kort första omgång och stannar.
+NY REGEL AWA: bildruta 0 måste visa det MEST överraskande ögonblicket (inte en vanlig start som blir galen senare) – dansen tappade 2/3 i början trots att de som stannade såg 86 %.
+Likes: användaren noterade att buss och snögubbe har lika många likes → buss ~3x fler likes per visning; vardagsskämt ger likes, eskalering ger tittartid.
