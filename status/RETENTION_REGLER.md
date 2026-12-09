@@ -117,3 +117,8 @@ Likes: användaren noterade att buss och snögubbe har lika många likes → bus
 1. BÅDA dagliga Stick-avsnitten ska vara av VINNARTYPEN "eskalerande omöjligt fenomen" (något omöjligt som växer/blir värre för varje steg, "wait for it" i titeln, vändning med Grandma på slutet). Skäl: 3 dagar i rad 69–72 % stannade mot 39–50 % för poängskämt. Testtypen utgår tills vidare. Två avsnitt samma dag: olika föremål och olika miljö.
 2. Mål per avsnitt: 75–80 % stannade (regnmolnet 79 %, skuggan 83 % är de enda >15 000). Det omöjliga ska förstås i bildruta 0 utan text; tydlig loop (omtittning >100 %).
 3. VECKOSAMMANSTÄLLNING: varje söndag görs en lång video (>3 min, 16:9) "Stick Life Daily – best of the week" av veckans bästa avsnitt, publiceras på Stick-kanalen, och sätts som "Relaterad video" på veckans Shorts (ger prenumeranter – Shorts ger nästan inga).
+
+## KVÄLLSMÄTNING 9 dec 19:13 (under 24 h – bara siffror)
+- Julgran 4 055 / 64,0 % (264 senaste timmen; 337–376/h kl 17–18). Isfläck 1 994 / 46,5 % (60/h). Snögubbe (8 dec) 6 076 / 66,6 %.
+- Best of v1 (yDtfMi-2yBw, 4:03, publicerad 18:39): 0 visningar efter 35 min. Kanalen 60 prenumeranter (58 i går).
+- YouTube-identiteten på authuser=0 bytt till Stick Life Daily 19:10 (kommentarer hamnar inte längre som @aitoolcoach).
