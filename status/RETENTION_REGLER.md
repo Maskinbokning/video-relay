@@ -112,3 +112,8 @@ Under 24 h (bara siffror): snögubbe 3 455 / 64,7 %; buss 1 044 / 50,4 % (stilla
 SLUTSATS: eskalerande-typen vinner igen (69–72 % mot 39–50 %). Poängskämt får en kort första omgång och stannar.
 NY REGEL AWA: bildruta 0 måste visa det MEST överraskande ögonblicket (inte en vanlig start som blir galen senare) – dansen tappade 2/3 i början trots att de som stannade såg 86 %.
 Likes: användaren noterade att buss och snögubbe har lika många likes → buss ~3x fler likes per visning; vardagsskämt ger likes, eskalering ger tittartid.
+
+## BESLUT 9 DEC 18:30 (användaren: "ja") – GÄLLER FÖRE IDÉMIX 7 DEC OCH FÖRE 22K-MALLEN
+1. BÅDA dagliga Stick-avsnitten ska vara av VINNARTYPEN "eskalerande omöjligt fenomen" (något omöjligt som växer/blir värre för varje steg, "wait for it" i titeln, vändning med Grandma på slutet). Skäl: 3 dagar i rad 69–72 % stannade mot 39–50 % för poängskämt. Testtypen utgår tills vidare. Två avsnitt samma dag: olika föremål och olika miljö.
+2. Mål per avsnitt: 75–80 % stannade (regnmolnet 79 %, skuggan 83 % är de enda >15 000). Det omöjliga ska förstås i bildruta 0 utan text; tydlig loop (omtittning >100 %).
+3. VECKOSAMMANSTÄLLNING: varje söndag görs en lång video (>3 min, 16:9) "Stick Life Daily – best of the week" av veckans bästa avsnitt, publiceras på Stick-kanalen, och sätts som "Relaterad video" på veckans Shorts (ger prenumeranter – Shorts ger nästan inga).
