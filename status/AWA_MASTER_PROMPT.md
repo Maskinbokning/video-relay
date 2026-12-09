@@ -315,3 +315,11 @@ Före FÖRSTA krediten, som regissör:
 3. Gå igenom HELA checklistan (1–15 + KVALITETSBESLUT + LÄRDOM 8 DEC) punkt för punkt och skriv ja/nej – ett nej = skriv om manuset innan krediter används.
 4. Startbilderna (gratis) itereras tills de är perfekta: djuret stort, verkligt, redan mitt i det roliga.
 5. Ingen andra chans: allt som kan planeras ska vara planerat innan Veo körs.
+
+## LÄRDOM 9 DEC (studsmattan underkänd)
+Användaren: "man ser inte de roliga, hon pekar inte ens på honom, inte bra kvalitet".
+- Skämtet måste SYNAS i bild: varje reaktion (pekar, skrattar, tappar något) ska vara riktad MOT djuret och tydlig i bild, inte i bakgrunden eller bortvänd.
+- Varje take ska ha en tydlig komisk payoff (t.ex. misslyckande, oväntad reaktion, något går sönder/flyger iväg) – inte bara "djuret gör en mänsklig sak".
+- Granska varje take som en regissör: "är det här roligt utan text?" Om nej → ny take, klipp aldrig ihop svaga takes.
+- Verklighet: mobilfilm-känsla, naturlig fysik, inget "svävande" i luften.
+- Hellre 1 starkt 8 s-klipp än 12 s ihopklippt med svaga partier.
