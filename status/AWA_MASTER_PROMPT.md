@@ -323,3 +323,13 @@ Användaren: "man ser inte de roliga, hon pekar inte ens på honom, inte bra kva
 - Granska varje take som en regissör: "är det här roligt utan text?" Om nej → ny take, klipp aldrig ihop svaga takes.
 - Verklighet: mobilfilm-känsla, naturlig fysik, inget "svävande" i luften.
 - Hellre 1 starkt 8 s-klipp än 12 s ihopklippt med svaga partier.
+
+## YOUTUBE-REGLER FÖR INTÄKTER (användaren 10 dec 08:28: "extremt viktigt att vi blir godkända att tjäna pengar") – GÄLLER FÖRE ALLT
+Källa: YouTubes policy "Inauthentic content" (förtydligad juli 2026) + "Altered or synthetic content".
+1. INGEN MALL-KÄNSLA: YouTube stänger av intäkter för kanaler med massproducerat/repetitivt innehåll gjort med AI, CGI eller mallar med lite variation mellan videor. Varje video ska ha ny händelse, ny miljö, ny struktur och nytt slut – inte bara nytt föremål i samma beat-ordning. Variera kameravinklar, tempo, vem som gör vändningen och hur den slutar. Samma figurer/serie är OK (det är en serie), samma manus med utbytta saker är INTE OK.
+2. SYNLIG MÄNSKLIG KREATIVITET: eget manus, egen regi, egen klippning, egna repliker/ljuddesign och egen text. Inget som går att göra med en enda prompt utan bearbetning.
+3. INGET OBEHAGLIGT: inga skador, blod, djur som far illa, skrämmande/upprörande eller känslomanipulerande bilder, även om det är "för skämtets skull". Fysisk komik ska vara ofarlig (ingen blir skadad).
+4. INGA RIKTIGA PERSONER: aldrig någon kändis eller verklig persons utseende/röst, inga AI-personor som pratar om känsliga ämnen.
+5. ÄRLIG AI-MÄRKNING: Animals at Work (fotorealistisk AI) = "Ändrat/syntetiskt innehåll: JA" på YouTube + AI-etikett på FB/IG – alltid. Märkningen påverkar inte intäkterna. Stick (tecknad Python-animation, inte realistisk) = NEJ.
+6. INGET ÅTERANVÄNT FRÄMMANDE MATERIAL: ingen upphovsrättsskyddad musik, inga klipp från andra. Veckosammanställningen får bara innehålla våra egna avsnitt och ska tillföra något (nummer, rangordning, fråga till tittarna).
+7. Titlar/miniatyrer får inte vilseleda (ingen "REAL footage" på AI-video).
