@@ -150,3 +150,7 @@ NY REGEL: behåll eskalerande-typen men lägg tillbaka ett FÖLJ-SKÄL i slutet 
   Samma ålder i går: julgran 3 138, isfläck 1 799 → snön ligger ~40 % FÖRE julgranen.
 - I GÅR (~30 h): julgran 14 788 / 67,6 % (fortfarande ~300/h); isfläck 3 451 / 48,2 %.
 - Mönstret håller dag 5: eskalerande ~60–68 %, övriga ~47–48 %.
+
+## MÄTNING 10 dec 17:12
+- Snön 5 436 / 61,2 % (631 senaste h – ökar). Ekorren 1 675 / 47,3 % (64/h). Julgran 15 346 / 67,6 %. Isfläck 3 518 / 48,3 %.
+- AWA Lean back (1,5 h): 186 / 54,4 % (183 senaste h) – bästa AWA-starten (glasdörr 128/37,6 % vid 2 h, bröllop 32,5 %).
