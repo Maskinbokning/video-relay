@@ -54,3 +54,4 @@ LÄRDOM 7 dec: Veo klarar inte dörrar som öppnas (glaset förvandlas). Undvik 
 - 7 dec 18:33 GLASDÖRREN efter 3 h 15 min: 440 visningar (199 senaste timmen – ökar), 42,2 % stannade (upp från 34,8 % kl 17:15), snitt 11 s av 9,1 s (~120 % = omtittning), 11 gilla, 137 aktiva visningar. Redan ~10x lunch-filmen. Trenden går åt rätt håll; YouTube testar den på större grupper.
 
 - 2026-12-08: "Nobody expected THIS at the wedding" – katt + hund dansar synkat på bröllop (användarens idé). 4 tagningar, tagning 2 vald.
+- 2026-12-10 "He leaned back ONE inch too far… 😳🪑" – kontorsstol tippar, Gordon reser sig och lutar sig bakåt IGEN (loop). Idé: lutar sig för långt bak på stol. 2 klipp (fall + "lärde sig inget"), 30 krediter. Tummen upp ströks (Veo gjorde jättetass i förgrunden).
