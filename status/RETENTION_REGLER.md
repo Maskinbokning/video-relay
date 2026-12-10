@@ -154,3 +154,4 @@ NY REGEL: behåll eskalerande-typen men lägg tillbaka ett FÖLJ-SKÄL i slutet 
 ## MÄTNING 10 dec 17:12
 - Snön 5 436 / 61,2 % (631 senaste h – ökar). Ekorren 1 675 / 47,3 % (64/h). Julgran 15 346 / 67,6 %. Isfläck 3 518 / 48,3 %.
 - AWA Lean back (1,5 h): 186 / 54,4 % (183 senaste h) – bästa AWA-starten (glasdörr 128/37,6 % vid 2 h, bröllop 32,5 %).
+- 10 dec 20:27: Snön 5 836 / 61,6 % (90/h, kvällslugn). AWA Lean back (5 h) 1 063 / 63,6 % (222/h) – AWA-rekord i andel stannade; redan 2x glasdörrens totala.
