@@ -138,3 +138,9 @@ Källa: YouTubes policy "Inauthentic content" (förtydligad juli 2026) + "Altere
 - ISFLÄCK (vardagsskämt): 3 184 / 48,5 %.
 - Snögubbe (48 h): 7 442 / 66,6 % – växer fortfarande (~1 400 sedan i går kväll).
 SLUTSATS: 4:e dagen i rad vinner eskalerande-typen klart (67,5 % vs 48,5 %; 4x visningarna). Bekräftar beslutet 9 dec (båda avsnitten eskalerande). Mönstret för >10 000: något som VÄXER för varje steg + "wait for it" + Grandma-vändning + ~65 %+ stannade → YouTube ger en nattvåg. Prenumeranter följer inte med visningarna → veckosammanställning + kanalsida.
+
+## PRENUMERANTKÄLLOR 10 dec (Studio Avancerat läge, senaste 7 d t.o.m. 8 dec – Studio släpar ~2 dygn)
+15 nya pren på 7 d: alarmet 4 (4 528 v), laddsladden 4 (4 749), kaffet 3 (1 959), fläkten 2, bänken 2, löven 2 (5 270), nycklarna 1, matkassen 1, dörrarna 1, snögubben 1 (4 831), kylskåpet 1.
+28 d: regnmolnet 13, skuggan 9 – störst totalt.
+SLUTSATS: avsnitten med MYSTERIET (luvfiguren + "Clue #N" + "FOLLOW to find out"-kortet) ger 2–3x fler prenumeranter per visning (~0,1–0,15 %) än de nya eskalerande avsnitten utan mysterium (snögubben 0,02 %, julgranen 0 hittills). Visningar kommer från eskalering, PRENUMERANTER från ett skäl att följa.
+NY REGEL: behåll eskalerande-typen men lägg tillbaka ett FÖLJ-SKÄL i slutet av varje avsnitt – återkommande mysterium/cliffhanger (t.ex. luvfiguren gömd i bild + slutkort "FOLLOW to find out who's behind it"), varierat utförande varje gång (inte mall – se YouTube-reglerna).
