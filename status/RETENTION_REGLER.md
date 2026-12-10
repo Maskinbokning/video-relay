@@ -132,3 +132,9 @@ Källa: YouTubes policy "Inauthentic content" (förtydligad juli 2026) + "Altere
 5. ÄRLIG AI-MÄRKNING: Animals at Work (fotorealistisk AI) = "Ändrat/syntetiskt innehåll: JA" på YouTube + AI-etikett på FB/IG – alltid. Märkningen påverkar inte intäkterna. Stick (tecknad Python-animation, inte realistisk) = NEJ.
 6. INGET ÅTERANVÄNT FRÄMMANDE MATERIAL: ingen upphovsrättsskyddad musik, inga klipp från andra. Veckosammanställningen får bara innehålla våra egna avsnitt och ska tillföra något (nummer, rangordning, fråga till tittarna).
 7. Titlar/miniatyrer får inte vilseleda (ingen "REAL footage" på AI-video).
+
+## 24H-ANALYS 10 dec 08:31 (julgran + isfläck, publicerade 9 dec ~09:05)
+- JULGRAN (eskalerande): 12 602 visningar / 67,5 % stannade (4 055 kl 19:13 → +8 500 över natten, fortfarande ~370/h). Näst bästa 24h-start någonsin efter regnmolnet. 0 nya pren.
+- ISFLÄCK (vardagsskämt): 3 184 / 48,5 %.
+- Snögubbe (48 h): 7 442 / 66,6 % – växer fortfarande (~1 400 sedan i går kväll).
+SLUTSATS: 4:e dagen i rad vinner eskalerande-typen klart (67,5 % vs 48,5 %; 4x visningarna). Bekräftar beslutet 9 dec (båda avsnitten eskalerande). Mönstret för >10 000: något som VÄXER för varje steg + "wait for it" + Grandma-vändning + ~65 %+ stannade → YouTube ger en nattvåg. Prenumeranter följer inte med visningarna → veckosammanställning + kanalsida.
