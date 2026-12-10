@@ -144,3 +144,9 @@ SLUTSATS: 4:e dagen i rad vinner eskalerande-typen klart (67,5 % vs 48,5 %; 4x v
 28 d: regnmolnet 13, skuggan 9 – störst totalt.
 SLUTSATS: avsnitten med MYSTERIET (luvfiguren + "Clue #N" + "FOLLOW to find out"-kortet) ger 2–3x fler prenumeranter per visning (~0,1–0,15 %) än de nya eskalerande avsnitten utan mysterium (snögubben 0,02 %, julgranen 0 hittills). Visningar kommer från eskalering, PRENUMERANTER från ett skäl att följa.
 NY REGEL: behåll eskalerande-typen men lägg tillbaka ett FÖLJ-SKÄL i slutet av varje avsnitt – återkommande mysterium/cliffhanger (t.ex. luvfiguren gömd i bild + slutkort "FOLLOW to find out who's behind it"), varierat utförande varje gång (inte mall – se YouTube-reglerna).
+
+## MÄTNING 10 dec 15:42
+- I DAG (~7,5 h, bara siffror): SNÖN (eskalerande) 4 360 / 60,4 % (482 senaste h). EKORREN (test, ej eskalerande) 1 575 / 47,4 % (69/h).
+  Samma ålder i går: julgran 3 138, isfläck 1 799 → snön ligger ~40 % FÖRE julgranen.
+- I GÅR (~30 h): julgran 14 788 / 67,6 % (fortfarande ~300/h); isfläck 3 451 / 48,2 %.
+- Mönstret håller dag 5: eskalerande ~60–68 %, övriga ~47–48 %.
