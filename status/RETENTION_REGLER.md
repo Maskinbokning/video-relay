@@ -158,3 +158,16 @@ NY REGEL: behåll eskalerande-typen men lägg tillbaka ett FÖLJ-SKÄL i slutet 
 
 ## 10 dec 20:45 – halsduken (2_scarf_longer) ERSATT av användaren ("vi vill inte chansa": för lik snöbollen). Nytt: 2_tabs_multiply.mp4 "Every tab he closes opens TWO more…" (ep53_tabs.py, hemmakontor, FÖRÖKNING i stället för växande, Grandma stänger locket, luvfigur + FOLLOW-kort). meta.json i ready_2026-12-11 listar bara marshmallow + tabs – publicera ALDRIG 2_scarf_longer.mp4.
 REGEL: två avsnitt samma vecka får inte ha samma mekanik+miljö (t.ex. "växer i snö ute"). Variera: växer / förökar sig / krymper / flyttar sig / byter plats, och inne/ute/kontor/butik/buss.
+
+## STOMME-VARIATION – OBLIGATORISK KONTROLL FÖR VARJE STICK-VIDEO (användaren 10 dec 20:52: "ha koll på detta varje video du gör för de senaste 10 video är rätt lika") – GÄLLER FÖRE 22K-MALLEN OCH ALLA MALLAR
+Skäl: YouTube stänger av intäkter för "template-based content with little variation". De senaste ~10 avsnitten hade samma stomme:
+"…wait for it"-titel → 3 steg som växer → Stick begravd (bara ansiktet) → Grandma löser lugnt → loop.
+REGEL: Innan produktion, skriv i stick_logg.json "stomme" för avsnittet och jämför med de 6 senaste. Två avsnitt i rad får INTE ha samma stomme, och ingen stomme mer än 2 gånger av 6. Variera MINST tre av dessa fem:
+ 1. Vem orsakar problemet: Stick / Grandma / djur / föremålet / luvfiguren / en främling
+ 2. Vem löser det: Stick vinner / Grandma / djuret / ingen (cliffhanger) / det löser sig självt
+ 3. Mekanik: växer / förökar sig / krymper / flyttar sig / byter plats / jagar / kedjereaktion / missförstånd
+ 4. Höjdpunkt: begravd / jakt / flykt / explosion av saker / byte / tyst ögonblick
+ 5. Slut: loop / cliffhanger / poäng / vändning / Stick triumferar
+Titelformeln varieras också (inte alltid "…wait for it": t.ex. "Grandma clicked ONE ad…", "POV: …", "Nobody warned him about…").
+Slutkortet varieras (FOLLOW-skäl: mysterium / tagga någon / del 2 / fråga).
+Loggat 11 dec: ep51 marshmallow = [Stick/Grandma/växer/begravd/loop] (gammal stomme). ep53 Grandma ad = [Grandma orsakar/Stick vinner/förökar sig/jakt+ZAP/cliffhanger] (ny).
