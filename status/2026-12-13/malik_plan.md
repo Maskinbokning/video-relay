@@ -1,5 +1,5 @@
-# AWA 12 dec – VALD AV ANVÄNDAREN: "Katten i kassan"
-Gäller körningen 12 dec 14:31. Filmen är för 12 dec (ready/2026-12-12/malik/ – ta bort UNDERKAND-filen där när ny film läggs). Visa för godkännande, publicera efter "godkänd".
+# AWA 13 dec – VALD AV ANVÄNDAREN: "Katten i kassan"
+Gäller körningen 12 dec 14:31 (M = 2026-12-13, ready/2026-12-13/malik/). Visa för godkännande (VANTAR_GODKANNANDE + SendUserMessage) – användaren valde idén själv 11 dec.
 
 Regissörsmanus (verklighetstroget, ska INTE se AI-aktigt ut, roligt utan text):
 Miljö: vanlig svensk/europeisk mataffär, kassa med rullband, lysrör, kunder i kö. Handhållen dokumentärkänsla, 9:16.

@@ -1,3 +1,5 @@
+**NÄSTA FILM (13 dec): användaren har valt idén själv – följ status/2026-12-13/malik_plan.md ("Katten i kassan") exakt. Läs den först.**
+
 # ANIMALS AT WORK – MASTER PROMPT (användarens dokument 6 dec 16:31)
 Gäller TILLSAMMANS MED VIRAL-CHECKLISTAN (Malik-uppgiften), status/RETENTION_REGLER.md och LÄRDOMAR i status/MALIK_AVSNITT.md. Användaren: "de största fokus är att få folk att stanna kvar och att det händer något direkt". Går något emot varandra: FRÅGA användaren INNAN filmen görs. Beslut om konflikter står under KONFLIKTBESLUT längst ner.
 
