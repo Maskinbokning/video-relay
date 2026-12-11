@@ -55,3 +55,4 @@ LÄRDOM 7 dec: Veo klarar inte dörrar som öppnas (glaset förvandlas). Undvik 
 
 - 2026-12-08: "Nobody expected THIS at the wedding" – katt + hund dansar synkat på bröllop (användarens idé). 4 tagningar, tagning 2 vald.
 - 2026-12-10 "He leaned back ONE inch too far… 😳🪑" – kontorsstol tippar, Gordon reser sig och lutar sig bakåt IGEN (loop). Idé: lutar sig för långt bak på stol. 2 klipp (fall + "lärde sig inget"), 30 krediter. Tummen upp ströks (Veo gjorde jättetass i förgrunden).
+- 2026-12-12 "He HAD to flex one more time… 🐻⛸️" – Tank på skridskobana (julmarknad) flexar, glider på rumpan, reser sig och flexar IGEN, faller igen. Idé: visa upp sig på isen. Producerad av dagliga uppgiften (50 krediter), klippt i huvudchatten.
