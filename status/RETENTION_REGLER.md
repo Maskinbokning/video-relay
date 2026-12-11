@@ -171,3 +171,9 @@ REGEL: Innan produktion, skriv i stick_logg.json "stomme" för avsnittet och jä
 Titelformeln varieras också (inte alltid "…wait for it": t.ex. "Grandma clicked ONE ad…", "POV: …", "Nobody warned him about…").
 Slutkortet varieras (FOLLOW-skäl: mysterium / tagga någon / del 2 / fråga).
 Loggat 11 dec: ep51 marshmallow = [Stick/Grandma/växer/begravd/loop] (gammal stomme). ep53 Grandma ad = [Grandma orsakar/Stick vinner/förökar sig/jakt+ZAP/cliffhanger] (ny).
+
+## 24H-ANALYS 11 dec 08:01 (publicerade 10 dec)
+- SNÖN (eskalerande): 7 754 / 63,0 % (200/h). Ingen stor nattvåg (julgranen: 12 602 / 67,5 % vid 24 h).
+- EKORREN (test): 1 928 / 48,4 %.
+- AWA LEAN BACK (16,5 h): 1 916 / 68,1 % (176/h) – AWA-rekord i andel stannade (kattbaristan 60 %, glasdörr 42 %, bröllop 32,5 %). 0 pren.
+SLUTSATS: (1) eskalerande vinner 6:e dagen men "samma stomme igen" (snön ≈ snöbollen) gav mindre än julgranen → stöder stomme-variationen. (2) AWA: verklighetstroget + tydligt skämt + "lärde sig inget"-loop = rätt recept; använd regissörsmetoden (beat-för-beat, granska varje take, klipp 2 klipp från sista bilden) varje gång.
