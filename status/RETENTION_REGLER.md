@@ -1,5 +1,6 @@
 ## 🎯 MÅLET: ÖVER 10 000 VISNINGAR PER VIDEO (användaren 12 dec kl 21.35: "vi vill inte tappa stinget med att få över 10.000 visningar")
 BÖRJA MED SLUTET/HÖJDPUNKTEN (användaren: "kakan skulle börjat med BUSTED-skylten"): bildruta 0 = videons största ögonblick (krasch, BUSTED, kaoset på topp) i 0,5–1 s, SEDAN "hur hände det?" och resten. Kälken (krasch i bildruta 0) 64 % stannade, kakan (lugnt smyg först) 35 % – samma dag, samma kanal. Inga lugna starter, inget "bygg upp", ingen smygande inledning.
+OCH DET SKA ESKALERA HELA VÄGEN (användaren 12 dec kl 21.39: "kom också ihåg den andra regeln med att det ska växa, det var viktigt"): efter höjdpunkten i bildruta 0 ska varje beat bli värre/större/galnare än det förra ända till slutet – på något av de 8 sätten i "ESKALERA PÅ OLIKA SÄTT" (fler, kedjereaktion, värre lösning, fler inblandade, problemet följer med, mer står på spel, rollerna byts, farten ökar). Aldrig en platå eller ett lugnt mittparti.
 
 ## ⛔ SPÄRR FÖRE LEVERANS – GÄLLER ALLA KANALER (användarens krav 6 dec kl 11.30: "denna regler har vi gjort varje dag, jag förstår inte varför den inte följs")
 Ingen video får levereras (ready/, KLAR, publicering) förrän den här kontrollen är gjord och loggad. Den går före alla format, mallar och idéer längre ner – om något nedan säger "bygg upp" eller "avslöja i slutet" gäller INTE det.
