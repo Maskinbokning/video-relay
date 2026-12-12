@@ -49,6 +49,17 @@ REGLER FÖR VARJE STICK-AVSNITT FRÅN NU:
 1. INGEN FAST MALL. ACTION MODE, luvfiguren, guldnyckeln, Clue-kortet och "only YOU"-titeln är INTE längre obligatoriska. Använd dem högst i vart fjärde avsnitt, aldrig två dagar i rad.
 2. ROTERA FORMAT (två avsnitt samma dag = två olika format; samma format max en gång per 3 dagar):
    A) VÄNTA PÅ DET / FÖRVANDLING – ÄNDRAT 6 DEC (användaren: "varför kommer de spännande i slutet? … de handlar om de första sekunderna"; snöbollen fick 39,6 %): det spännande får ALDRIG vänta till slutet. Bildruta 0 visar redan något stort/konstigt som pågår (t.ex. snöbollen är redan större än Stick och rullar mot ett hus), sedan eskalerar det VARJE sekund, och slutet toppar det. Alternativt: visa den enorma slutbilden i bildruta 0 i en halv sekund, sedan "hur hände det?". Aldrig en liten, lugn start som "bygger upp". Titel: "Wait for it… 😳".
+      ESKALERA PÅ OLIKA SÄTT (användaren 12 dec kl 11.07: "vi ska följa mönstret att något eskalerar men man kan göra det på flera olika sätt, inte bara större och större som med marshmallow, julgranen och snön"). "Blir större" får användas högst EN gång per 4 dagar. Rotera mellan:
+      1. FLER: en sak blir två, fyra, åtta (en duva → hela flocken; en snöflinga på näsan → snöstorm bara på Stick).
+      2. KEDJEREAKTION: varje försök att fixa det orsakar nästa olycka (dominoeffekt genom hela rummet/gatan).
+      3. FEL LÖSNING VARJE GÅNG: varje lösning är mer överdriven än förra (tejp → stol → stege → kran → helikopter).
+      4. FLER INBLANDADE: grannen, Grandma, hunden, brevbäraren dras in en i taget.
+      5. PLATSEN BYTS: problemet följer med Stick från köket → gatan → bussen → jobbet.
+      6. INSATSEN STIGER: liten pinsamhet → hela kvarteret tittar → tv-direktsändning.
+      7. ROLLERNA VÄNDS: den som var problemet blir hjälten / Stick blir själv problemet.
+      8. FARTEN ÖKAR: samma sak upprepas snabbare och snabbare tills det kraschar.
+      Skriv i stick_logg.json vilken eskaleringstyp varje avsnitt har. De två avsnitten samma dag ska ha olika typer.
+      UNDVIK TEMAN SOM YOUTUBE STRYPER: reklam-popups, "gratis"-erbjudanden, bluff/bedrägeri, pengar/vinster (Grandma-reklamen 11 dec: 77 % stannade men bara 65 visningar).
    B) DELA MED EN VÄN: en igenkännbar vardagssituation (grupparbete, sista biten, "5 minuter till", mammas samtal) med en överraskande vändning. Text upptill: "POV: …" eller "Me when …". Mål: att man skickar den till någon.
       PRIORITERA B (användarens önskemål 6 dec kl 11.32: ZIG-kylskåpet "är en bra idé och många känner igen sig i det"): små vardagsvanor alla har, med en överraskande vändning. Idépool (en per dag, aldrig samma som ZIG gjort): kollar mobilen "en sekund" och plötsligt är det natt; "5 min till" på väckarklockan; letar efter glasögonen som sitter på huvudet; säger "jag tar bara en chips"; går in i ett rum och glömmer varför; trycker på hissknappen tio gånger; kollar att dörren är låst tre gånger. Kylskåpet är LEDIGT (ZIG-versionen publicerades aldrig, ZIG är pausad) – men gör en egen Stick-version, inte butlern. Spänningen ska synas från sekund 0 (spärren överst).
    C) VÄLJ 1, 2 ELLER 3: Stick står framför tre val (dörrar, knappar, rutschkanor). Visa alla tre utfallen snabbt och tydligt, det sista bäst eller värst. Titel: "Which one would YOU pick? 1, 2 or 3" + first_comment som frågar. Driver kommentarer.
