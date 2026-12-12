@@ -67,6 +67,8 @@ REGLER FÖR VARJE STICK-AVSNITT FRÅN NU:
 
 - 2026-12-06 11:30 (ca 1,5 h efter publicering): C 'Which door would YOU pick? 1, 2 or 3' 848 visn / 52,1 % stannade / snitt ~7,6 s. A 'tiny snowball… wait for it' 1 080 visn / 39,6 % stannade / snitt ~7,3 s. Tidigt läge – för tidigt att dra slutsats, följ upp efter ett dygn.
 
+- 2026-12-12 11:00 (dag 1 för 11 dec): marshmallow 'keeps GROWING… wait for it' 1 959 visn / 37,6 % stannade / snitt ~7 s av 12 s – svag. 'Grandma clicked ONE ad' bara 65 visn men 77,3 % stannade – YouTube spred den nästan inte alls (möjligen för att den visar en reklam-/popup-bluff; undvik bedrägeri-/reklamtema). Veckans vinnare: julgranen 18 054, hunden/snögubben 12 666, snön 9 487 – alla vinter + tydlig sak från sekund 0.
+
 ## STICK – BESLUT 6 DEC 16:36 (användaren: "okej då kör vi på de")
 Statistik 6 dec 16:35: snöbollen 2 171 visn / 36 % stannade (6 h), dörrarna 1 146 / 50 %, löven (5 dec) 4 224 / 31 % men snitt ~11 av 16 s.
 Insikt: bred, igenkännbar och gärna säsongsaktuell idé (snö, jul, höstlöv) ger störst spridning, även om procenten sjunker när videon når en bred publik. Låg procent beror på svep i första sekunden.
