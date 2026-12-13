@@ -1,3 +1,14 @@
+## 🎯 NY HUVUDREGEL 13 DEC – TYDLIG SPÄNNING I BILDRUTA 0 (ersätter "börja med slutet")
+Statistik 13 dec ~10:50: KAKAN 68 % stannade (3 900+ visn). Presenten 39,6 %, måsen 34,5 %.
+Vad skiljer: kakan visar i bildruta 0 en DIREKT BEGRIPLIG spänning: Stick smyger en kaka OCH Grandma står bredvid. Tittaren frågar sig genast "åker han fast?".
+Presenten började med Stick inne i lådan + "NOT ME!!" och måsen med kaos utan sammanhang (måsen har korven, snöboll i ansiktet). Båda var förvirrande och folk svepte bort.
+REGEL:
+1. Bildruta 0 = Stick gör något förbjudet/riskabelt OCH hotet/den som kan avslöja honom syns i SAMMA bild. Situationen ska förstås på under 1 s utan text.
+2. Visa ALDRIG slutet/kaoset först. "Börja med höjdpunkten" betyder: börja i den mest spända SITUATIONEN, inte i efterspelet.
+3. Därefter eskalering (de 8 typerna) och sist avslöjande/poäng + gärna replik-humor (fråga/svar som "Did you take a cookie?" / "Mm-mm.").
+4. Bästa formatet just nu: smyga/fuska och åka fast hos en familjemedlem (Grandma), med igenkännbar vardagssituation.
+5. Spärren (sub-agenten) ska fråga: "Förstår en ny tittare på 1 sekund vad som händer och vad som kan gå fel?" Om nej, underkänn.
+
 ## ⚠️ RÄTTELSE 13 DEC – ALLA PROCENT FÖRE 13 DEC ÄR OMVÄNDA
 I Studio står siffran OVANFÖR sin etikett: "27,1 %" över "Stannade kvar och tittade", "72,9 %" över "Svepte bort".
 Före 13 dec lästes siffrorna ihop med fel etikett. För alla procent loggade före 13 dec gäller: verkligt "stannade" = 100 − loggat värde.
