@@ -1,3 +1,9 @@
+## ⚠️ LÄRDOMAR 13 DEC (läs först)
+- Kassörskan (K9Xhz2CDHkQ) publicerades 12 dec 22:12 → bara 2 visningar efter 15 h. Publicera ALDRIG djurvideor på kvällen. Godkänd video läggs med KLAR i ready/<datum>/malik/ och går ut med morgonpubliceringen kl 08.
+- Stick-statistiken 13 dec (gäller även djuren): bildruta 0 ska visa en DIREKT BEGRIPLIG spänning, alltså djuret mitt i det mänskliga misstaget med orsaken synlig i samma bild. Inget lugnt läge, inget kaos utan sammanhang.
+- Bäst hittills: katt-baristan 6 433 visningar, stolen ("He leaned back ONE inch too far") 3 120. Båda är en kort, tydlig vardagsmiss som syns direkt. Gör mer sådant.
+- Procent i Studio: siffran står OVANFÖR etiketten. Första procenten efter "Vad tittarna gjorde" = STANNADE.
+
 ## ⚠️ KVALITETSKRAV FÖRST (användaren 12 dec kl 12.01: "måste göra den i bra kvalitet, vi ser hur bra du kan göra med bl.a. Tiny… men djurfilmerna ser hemska ut, vi vet att du kan göra bra filmer")
 Djurfilmen ska hålla SAMMA bildkvalitet som Tiny/TRUE SCALE: skarp, ren, inga suddiga eller blockiga partier, inga morfande tassar/ansikten.
 1. ALDRIG canvas/MediaRecorder-vägen för slutfilen – den kodar om i webbläsaren med låg bithastighet och gör bilden suddig/blockig. Hämta originalklippen som mp4 (fetch(video.currentSrc) → <a download> → Hämtade filer, eller Flows nedladdningsknapp i högsta upplösning), staga dem och klipp i ffmpeg i sandlådan.
