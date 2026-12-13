@@ -1,3 +1,5 @@
+## 📌 14 DEC: FÖLJ status/2026-12-14/stick_plan.md (två färdiga koncept enligt kak-receptet)
+
 ## 🎯 NY HUVUDREGEL 13 DEC – TYDLIG SPÄNNING I BILDRUTA 0 (ersätter "börja med slutet")
 Statistik 13 dec ~10:50: KAKAN 68 % stannade (3 900+ visn). Presenten 39,6 %, måsen 34,5 %.
 Vad skiljer: kakan visar i bildruta 0 en DIREKT BEGRIPLIG spänning: Stick smyger en kaka OCH Grandma står bredvid. Tittaren frågar sig genast "åker han fast?".
