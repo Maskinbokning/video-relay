@@ -1,5 +1,12 @@
+## ⚠️ RÄTTELSE 13 DEC – ALLA PROCENT FÖRE 13 DEC ÄR OMVÄNDA
+I Studio står siffran OVANFÖR sin etikett: "27,1 %" över "Stannade kvar och tittade", "72,9 %" över "Svepte bort".
+Före 13 dec lästes siffrorna ihop med fel etikett. För alla procent loggade före 13 dec gäller: verkligt "stannade" = 100 − loggat värde.
+Läs alltid: första procenten efter rubriken "Vad tittarna gjorde" = STANNADE.
+Rättade värden: kakan 68,1 % stannade (3 920 visn), kälken 35,6 % (983), Grandma-annonsen 27,1 % (89), marshmallow ≈62 %, dörrarna ≈48 %, snöbollen ≈60 %.
+Mönstret stämmer nu: fler stannar = fler visningar.
+
 ## 🎯 MÅLET: ÖVER 10 000 VISNINGAR PER VIDEO (användaren 12 dec kl 21.35: "vi vill inte tappa stinget med att få över 10.000 visningar")
-BÖRJA MED SLUTET/HÖJDPUNKTEN (användaren: "kakan skulle börjat med BUSTED-skylten"): bildruta 0 = videons största ögonblick (krasch, BUSTED, kaoset på topp) i 0,5–1 s, SEDAN "hur hände det?" och resten. Kälken (krasch i bildruta 0) 64 % stannade, kakan (lugnt smyg först) 35 % – samma dag, samma kanal. Inga lugna starter, inget "bygg upp", ingen smygande inledning.
+BÖRJA MED SLUTET/HÖJDPUNKTEN (användaren: "kakan skulle börjat med BUSTED-skylten"): bildruta 0 = videons största ögonblick (krasch, BUSTED, kaoset på topp) i 0,5–1 s, SEDAN "hur hände det?" och resten. (RÄTTAT 13 dec: kakan med POP i bildruta 0 har 68 % stannade och 3 920 visningar, kälken bara 36 % och 983 visningar.) Inga lugna starter, inget "bygg upp", ingen smygande inledning.
 OCH DET SKA ESKALERA HELA VÄGEN (användaren 12 dec kl 21.39: "kom också ihåg den andra regeln med att det ska växa, det var viktigt"): efter höjdpunkten i bildruta 0 ska varje beat bli värre/större/galnare än det förra ända till slutet – på något av de 8 sätten i "ESKALERA PÅ OLIKA SÄTT" (fler, kedjereaktion, värre lösning, fler inblandade, problemet följer med, mer står på spel, rollerna byts, farten ökar). Aldrig en platå eller ett lugnt mittparti.
 
 ## ⛔ SPÄRR FÖRE LEVERANS – GÄLLER ALLA KANALER (användarens krav 6 dec kl 11.30: "denna regler har vi gjort varje dag, jag förstår inte varför den inte följs")
@@ -196,3 +203,6 @@ Loggat 11 dec: ep51 marshmallow = [Stick/Grandma/växer/begravd/loop] (gammal st
 - EKORREN (test): 1 928 / 48,4 %.
 - AWA LEAN BACK (16,5 h): 1 916 / 68,1 % (176/h) – AWA-rekord i andel stannade (kattbaristan 60 %, glasdörr 42 %, bröllop 32,5 %). 0 pren.
 SLUTSATS: (1) eskalerande vinner 6:e dagen men "samma stomme igen" (snön ≈ snöbollen) gav mindre än julgranen → stöder stomme-variationen. (2) AWA: verklighetstroget + tydligt skämt + "lärde sig inget"-loop = rätt recept; använd regissörsmetoden (beat-för-beat, granska varje take, klipp 2 klipp från sista bilden) varje gång.
+
+- 2026-12-13 09:22 (RÄTTAD AVLÄSNING): KAKAN 3 920 visn / 68,1 % stannade = vinnare. Den startar med POP-kaka i bildruta 0, sedan Grandma BUSTED, tydlig fråga/svar-humor och loopen "…maybe 50?". KÄLKEN 983 visn / 35,6 % stannade. Lärdom: igenkännbar vardagssituation (smyga kakor och åka fast) + en tydlig karaktärskonflikt (Grandma) + replik-humor slår ren action (krasch). Använd mer av "åka fast"/konfrontationsformatet med familjemedlem.
+- AWA kassörskan (K9Xhz2CDHkQ, publ. 12 dec 22:12): bara 2 visn efter 11 h. Den publicerades sent på kvällen – ny kontroll i eftermiddag.
