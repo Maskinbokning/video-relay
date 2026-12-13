@@ -1,3 +1,14 @@
+# 📘 STILGUIDE STICK LIFE DAILY – "STICK & GRANDMA" (användarens beslut 13 dec 19:41, gäller FÖRE allt annat)
+Bakgrund: förebilder som Pencilmation (fast ensemble, enkla figurer) och mönstret för korta format som slår igenom: EN igenkännbar situation, EN känd figurdynamik, EN snabb upptrappning, ETT tydligt slut som loopar. Kakan (Stick mot Grandma) 69 % stannade och växer; videor utan fast motspelare fastnar runt 1 000.
+
+1. FAST DUO I VARJE VIDEO: Stick försöker komma undan med något och Grandma genomskådar honom alltid. Ny situation varje gång (aldrig samma premiss två gånger), samma figurer och samma utseende.
+2. STIL: stora figurer i bild (ansikten och reaktioner tydliga på mobil), EN plats per video med enkel ljus bakgrund, pratbubblor max 5 ord (förstås utan ljud), 10–13 s, loop. Inget viktigt i nedersta 20 %.
+3. MALL: sekund 0 = Stick gör något förbjudet OCH Grandma syns redan i bild. Sekund 1–8: tre steg där det blir värre (använd olika eskaleringstyper). Sekund 8–11: Grandma säger en kort replik och vänder på situationen. Slutet leder tillbaka till början.
+4. SITUATIONSPOOL (bocka av när använd): smyga godis ✔(kakan), midnattsmellanmål ✔(14 dec), gaming kl 2 ✔(14 dec), gömma dåligt betyg, låtsas sova, ge maten till hunden under bordet, mobilen vid matbordet, "jag har borstat tänderna", fuska i sällskapsspel, gömma julklappar, smyga ut, äta upp sista biten, "jag har städat rummet", låtsas vara sjuk för att slippa skolan.
+5. KVALITETSSPÄRR: gör 4 videor per körning och välj de 2 bästa. En sub-agent som inte sett arbetet får bara bildruta 0 och svarar: "Förstår du på 1 sekund vad som händer och vad som kan gå fel? Skulle du sluta scrolla?" Bara videor med JA på båda får levereras. Skriv resultatet i status/<datum>/stick_spärr.txt.
+6. LÅNGT FORMAT: veckans sammanställning heter "Stick vs Grandma – Best of" och bygger tittartimmar (Shorts-flödets timmar räknas inte för intäktskravet).
+7. UPPFÖLJNING: läs "Stannade kvar" 2 h efter publicering. Under 50 %: skriv orsaken här och ändra nästa dags videor samma kväll.
+
 ## 📌 14 DEC: FÖLJ status/2026-12-14/stick_plan.md (två färdiga koncept enligt kak-receptet)
 
 ## 🎯 NY HUVUDREGEL 13 DEC – TYDLIG SPÄNNING I BILDRUTA 0 (ersätter "börja med slutet")
