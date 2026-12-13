@@ -1,3 +1,8 @@
+# 🚀 OMSTART 13 DEC 20:00 (användaren: "agera som en erfaren YouTube-skapare, gör om allt om det behövs")
+- Egenkodad animation + Piper-röster = för stelt och robotaktigt för 100 000+. NY PRODUKTION: Google Flow (Veo 3.1 Lite) i tecknad 2D-stil, naturliga röster och rörelser. Djurproduktionen är PAUSAD, alla Flow-krediter (50/dag, 10 per 8-s-klipp) går till Stick & Grandma.
+- Format: pratade skämt, poängen i sista repliken (förebilder: domarskämtet 640 000, whiskyskämtet 125 000 på 1 dag). Stor fet ordvis text mitt i bild.
+- Första Veo-testet görs 14 dec efter kl 14 när krediterna fyllts på. Tills testet är godkänt fortsätter den vanliga Stick-produktionen.
+
 # 📘 STILGUIDE STICK LIFE DAILY – "STICK & GRANDMA" (användarens beslut 13 dec 19:41, gäller FÖRE allt annat)
 Bakgrund: förebilder som Pencilmation (fast ensemble, enkla figurer) och mönstret för korta format som slår igenom: EN igenkännbar situation, EN känd figurdynamik, EN snabb upptrappning, ETT tydligt slut som loopar. Kakan (Stick mot Grandma) 69 % stannade och växer; videor utan fast motspelare fastnar runt 1 000.
 
