@@ -14,3 +14,11 @@ Recept från kakan (69 % stannade, 4 700+ visn): tittaren ser HOTET som Stick in
 - Slut/vändning: Grandma tar kontrollen, sätter sig och spelar själv: "Move over." Loop: Stick sitter nu utanför dörren och kikar in.
 
 ## Spärrfråga (sub-agent, måste bli JA för båda): "Förstår en ny tittare på 1 sekund vad som händer och vad som kan gå fel?"
+
+## GRATIS VIDEOVERKTYG (research 13 dec 21:00) – använd i denna ordning, bara befintliga Google/Meta-konton
+1. Google Flow – 50 krediter/dag = 5 st Veo 3.1 Lite (8 s, ljud/röst). Huvudverktyg.
+2. Google Flow på konto 2 (authuser=1) – egna 50 krediter/dag → totalt ~10 klipp/dag. Testa 14 dec.
+3. Google Vids (vids.new, desktop) – 3 gratis Omni 1.2 Flash-videor/månad, upp till 15 s = hel sketch i ett klipp. Spara till bästa idéerna.
+4. Google AI Studio – ev. några gratis Veo-generationer/dag (varierar). Testa 14 dec; kräver ev. godkännande av villkor → fråga användaren först.
+5. YouTube-appen (mobil) Veo 3 Fast – gratis, med ljud, men bara 480p och bara i telefonen. Reserv.
+EJ: Kling/Hailuo/Pika (nya konton), Sora (nedlagt apr 2026).
