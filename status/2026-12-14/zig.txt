@@ -2,3 +2,4 @@
 A "Will the ball escape? 😱 It grows every bounce..." https://youtube.com/shorts/zs7dxVg3dtk (31 s, seed 294, flyr vid 27,7 s, boll 140 vs lucka 158)
 B "Will it fill the WHOLE circle? 🔴 Wait for 100%..." https://youtube.com/shorts/FHsYsWkt3_g (27 s, fylls vid 23,7 s)
 Kod: tools/physics/ (common.py, simA.py, renderA.py, simB.py, renderB.py). Ljud: varje studs = nästa ton i Hall of the Mountain King (PD).
+14 dec 17:33: 2h-kontroll kunde inte göras – webbläsaren (YouTube Studio) var inte nåbar från sessionen och YouTube-sidorna krävde godkännande. Görs om när användaren är tillbaka.
