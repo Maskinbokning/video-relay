@@ -1,0 +1,4 @@
+14 dec ~15:55: ZIG nytt format = kodade fysiksimuleringar (ingen AI, AI-märkning NEJ). Mål 200k+/video.
+A "Will the ball escape? 😱 It grows every bounce..." https://youtube.com/shorts/zs7dxVg3dtk (31 s, seed 294, flyr vid 27,7 s, boll 140 vs lucka 158)
+B "Will it fill the WHOLE circle? 🔴 Wait for 100%..." https://youtube.com/shorts/FHsYsWkt3_g (27 s, fylls vid 23,7 s)
+Kod: tools/physics/ (common.py, simA.py, renderA.py, simB.py, renderB.py). Ljud: varje studs = nästa ton i Hall of the Mountain King (PD).
