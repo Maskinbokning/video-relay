@@ -237,3 +237,10 @@ SLUTSATS: (1) eskalerande vinner 6:e dagen men "samma stomme igen" (snön ≈ sn
 - AWA kassörskan (K9Xhz2CDHkQ, publ. 12 dec 22:12): bara 2 visn efter 11 h. Den publicerades sent på kvällen – ny kontroll i eftermiddag.
 - 2026-12-13 14:00: KAKAN 4 683 visn / 69,2 % stannade / snitt 7,8 s av 12,5 s, växer fortfarande (~100/h). MÅSEN 1 149 / 35,4 % / 5,3 s, PRESENTEN 1 039 / 46,7 % / 5,9 s – båda stannade av efter ~2 h (under 10 visn senaste timmen). KÄLKEN 982, stilla. Bekräftar huvudregeln: under ~50 % stannade slutar YouTube sprida efter första testvågen; ~70 % ger fortsatt spridning dygnet efter.
 - 2026-12-13 17:35: KAKAN 5 349 visn / 69,5 % (växer fortfarande, ~200/h). MÅSEN 1 158, PRESENTEN 1 054, KÄLKEN 984 – alla tre stilla.
+
+### Stats 14 dec ~17:50
+- Stick Life Daily gaming 2AM (hdnDXiPlHvQ): 5 497 visn, 72,9 % stannade (87 % Shorts-flöde) – dagens bästa
+- Stick Life Daily midnattsmacka (DHKTQDnXHrA): 2 770 visn, 56,1 % stannade
+- Flow-garderoben på Stick Life Daily (LiHDQj7qoGk, AI-märkt JA): 7 visn på 5 h
+- ZIG fysik A escape (zs7dxVg3dtk): 1 258 visn på 2 h, 56,0 % stannade, 95 % Shorts-flöde
+- ZIG fysik B fill (FHsYsWkt3_g): 1 305 visn på 2 h, 52,1 % stannade, 96 % Shorts-flöde
