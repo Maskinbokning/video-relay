@@ -1,3 +1,8 @@
+## 💬 14 DEC 18:30 – KOMMENTARSREGEL (alla kanaler)
+- Varje video slutar med en enkel FRÅGA tittaren kan svara på (sista bildrutan + första raden i beskrivningen), t.ex. "Would YOU blame the cat? 👇", "Which color did you pick? 👇", "Did you think it would make it? YES/NO 👇".
+- Svara vänligt på varje kommentar inom några timmar (kort, gärna med följdfråga) – fler kommentarer = mer spridning.
+- Mål för Shorts: >70 % stannade kvar + kommentarer.
+
 ## 🧪 14 DEC 17:50 – NYA REGLER
 - FLOW-VIDEOR (tecknade): publiceras UTAN AI-märkning (ALTERED_CONTENT_NO) som test – tillåtet eftersom tydligt tecknat/orealistiskt innehåll inte kräver märkning. Realistiska AI-videor (djur m.m.) MÅSTE fortfarande märkas JA.
 - ZIG FYSIK: 15–20 s, spänning från bildruta 0, mål >70 % stannade. Publicera morgon (schemalägg ~08:00), aldrig kväll.
