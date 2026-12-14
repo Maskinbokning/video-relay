@@ -1,0 +1,28 @@
+import os; os.environ['DUR']='17.5'
+exec(open('sfxlib.py').read())
+exec(open('sfx2.py').read())
+exec(open('audio14.py').read().split("add(lp_fast(noise(17.5)")[0].split("exec(open('sfx2.py').read())")[1])
+add(lp_fast(noise(17.5),80)*2.5*0.04,0.0,0.5)
+music(0.0,2.6,mel1,0.14,False)
+# muffled "pitch" mumble (nobody hears it)
+for i,k in enumerate(np.arange(0.1,2.6,0.16)): add(lp_fast(tone(180+40*(i%3),0.12,'saw'),6)*0.6,k,0.35)
+add(sting(),2.7,0.35); add(tone(900,0.08)*0.12,2.75,1.0)
+add(click(),3.95,0.9); add(beep(0.12,1500),4.0,0.3)
+add(buzz(0.5),4.15,0.35)
+add(roar(3.0,0.8),4.6,0.6); add(fwoosh(1.0),4.6,0.9); add(whoosh(1.0),4.65,0.7)
+for i,k in enumerate(np.arange(4.6,7.4,0.13)): add(bloop(500+120*(i%5)),k,0.35)
+add(squeak(0.6),4.7,0.4); add(thud(),5.6,0.6)
+add(wind(1.2),7.5,0.25)
+music(9.0,11.2,mel2,0.16,False); add(chime_gliss(9.0) if False else tone(1,0.01),9.0,0)
+chime_gliss(9.1)
+add(bloop(900),12.4,0.4); add(whoosh(0.5),12.5,0.35); add(bonk(),13.2,1.0); add(boing(500,0.25),13.25,0.5)
+add(trombone(185,0.6),13.6,0.35)
+add(beep(0.25,800),14.1,0.3)
+add(ding(),15.15,0.6); add(boing(700,0.2),15.4,0.5)
+jingle(15.4)
+mix=np.tanh(mix*1.4)/np.tanh(1.4)
+fade=np.ones(N); fade[-int(SR*0.4):]=np.linspace(1,0,int(SR*0.4)); mix*=fade
+mix=mix/np.max(np.abs(mix))*0.89
+with wave.open('out/ep20s.wav','w') as w:
+    w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix*32767).astype(np.int16).tobytes())
+print('ok')

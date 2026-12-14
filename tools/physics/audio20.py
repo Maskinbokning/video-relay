@@ -1,0 +1,33 @@
+import os; os.environ['DUR']='17.5'
+exec(open('sfxlib.py').read())
+exec(open('sfx2.py').read())
+exec(open('audio14.py').read().split("add(lp_fast(noise(17.5)")[0].split("exec(open('sfx2.py').read())")[1])
+def paper(t0): add(lp_fast(noise(0.25),2)*np.exp(-T(0.25)*10)*0.5,t0,1.0)
+def buzz2(t0):
+    for k in range(3): add(lp_fast(np.sign(np.sin(2*np.pi*150*T(0.12))),2)*0.15,t0+k*0.16,1.0)
+add(lp_fast(noise(17.5),80)*2.5*0.05,0.0,0.5)
+music(0.0,5.4,mel1,0.22,False)
+add(tone(660,0.12)*0.15,1.6,1.0); add(tone(520,0.2)*0.15,1.75,1.0)
+yawn_t=T(0.9); add(np.sin(2*np.pi*(220-80*yawn_t/0.9)*yawn_t)*0.15*np.sin(np.pi*yawn_t/0.9),2.9,1.0)
+for k in np.arange(4.0,5.4,0.36): add(step(),k,0.6); add(boing(500,0.15),k+0.05,0.25)
+add(tone(1800,0.05)*0.15,4.3,1.0); add(tone(1800,0.05)*0.15,4.8,1.0)
+add(sting(),5.5,0.6); paper(5.5); add(thud(),5.55,0.4)
+add(whoosh(0.5),7.0,0.5); add(click(),7.3,0.6); add(clunk(),7.5,0.5)
+music(8.6,10.6,mel2,0.26,True)
+add(whoosh(0.8),8.8,0.6); chime_gliss(8.85)
+for k in np.arange(8.9,10.2,0.3): add(step(),k,0.4)
+add(tone(400,0.08)*0.2,9.5,1.0); add(tone(400,0.08)*0.2,9.62,1.0)
+add(creak(0.8),9.9,0.5); add(slam(0.6),10.75,0.5)
+cricket(10.8,1.0)
+buzz2(11.9); add(ding(),12.05,0.5)
+add(tone(880,0.1)*0.15,12.3,1.0); add(tone(1100,0.15)*0.15,12.42,1.0)
+add(sting(),13.4,0.35); add(boing(300,0.3),13.6,0.5)
+add(trombone(185,0.25),14.1,0.4); add(trombone(155,0.5,0.05,True),14.35,0.4)
+add(ding(),15.15,0.6); add(boing(700,0.2),15.4,0.5)
+jingle(15.4)
+mix=np.tanh(mix*1.4)/np.tanh(1.4)
+fade=np.ones(N); fade[-int(SR*0.4):]=np.linspace(1,0,int(SR*0.4)); mix*=fade
+mix=mix/np.max(np.abs(mix))*0.89
+with wave.open('out/ep14s.wav','w') as w:
+    w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix*32767).astype(np.int16).tobytes())
+print('ok')
