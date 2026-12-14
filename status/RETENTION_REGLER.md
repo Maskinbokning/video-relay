@@ -253,3 +253,9 @@ SLUTSATS: (1) eskalerande vinner 6:e dagen men "samma stomme igen" (snön ≈ sn
 - Flow-garderoben på Stick Life Daily (LiHDQj7qoGk, AI-märkt JA): 7 visn på 5 h
 - ZIG fysik A escape (zs7dxVg3dtk): 1 258 visn på 2 h, 56,0 % stannade, 95 % Shorts-flöde
 - ZIG fysik B fill (FHsYsWkt3_g): 1 305 visn på 2 h, 52,1 % stannade, 96 % Shorts-flöde
+
+### Kvällsstatus 14 dec 20:05
+- Gaming 2AM 6 184 visn, 73,2 % stannade, 22 gillningar (~0,36 %), snitt ~6,3 av 9,8 s
+- Midnattsmacka 2 860, 56 %
+- ZIG A 1 273 (57 %), ZIG B 1 302 (52 %) – har stannat
+- Flow-test bXof0giu1uQ (ny fil, AI JA): 0 visningar efter 35 min – inga från Shorts-flödet
