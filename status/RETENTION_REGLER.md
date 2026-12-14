@@ -1,3 +1,7 @@
+## 🧪 14 DEC 17:50 – NYA REGLER
+- FLOW-VIDEOR (tecknade): publiceras UTAN AI-märkning (ALTERED_CONTENT_NO) som test – tillåtet eftersom tydligt tecknat/orealistiskt innehåll inte kräver märkning. Realistiska AI-videor (djur m.m.) MÅSTE fortfarande märkas JA.
+- ZIG FYSIK: 15–20 s, spänning från bildruta 0, mål >70 % stannade. Publicera morgon (schemalägg ~08:00), aldrig kväll.
+
 # 🚀 OMSTART 13 DEC 20:00 (användaren: "agera som en erfaren YouTube-skapare, gör om allt om det behövs")
 - Egenkodad animation + Piper-röster = för stelt och robotaktigt för 100 000+. NY PRODUKTION: Google Flow (Veo 3.1 Lite) i tecknad 2D-stil, naturliga röster och rörelser. Djurproduktionen är PAUSAD, alla Flow-krediter (50/dag, 10 per 8-s-klipp) går till Stick & Grandma.
 - Format: pratade skämt, poängen i sista repliken (förebilder: domarskämtet 640 000, whiskyskämtet 125 000 på 1 dag). Stor fet ordvis text mitt i bild.
