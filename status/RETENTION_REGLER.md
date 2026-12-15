@@ -1,3 +1,7 @@
+## 15 dec 08:12 — REGEL: Tecknade videor (Stick/Grandma, även med Flow-stillbilder) = INGEN AI-märkning
+Användaren har bestämt detta. YouTube kräver märkning bara för realistiskt innehåll. Välj ALTERED_CONTENT_NO.
+(Hybrid-testet wG7COVTaj-Q publicerades först med JA av misstag, ändrat till NEJ 08:12.)
+
 ## 💬 14 DEC 18:30 – KOMMENTARSREGEL (alla kanaler)
 - Varje video slutar med en enkel FRÅGA tittaren kan svara på (sista bildrutan + första raden i beskrivningen), t.ex. "Would YOU blame the cat? 👇", "Which color did you pick? 👇", "Did you think it would make it? YES/NO 👇".
 - Svara vänligt på varje kommentar inom några timmar (kort, gärna med följdfråga) – fler kommentarer = mer spridning.

@@ -1,5 +1,5 @@
 08:09 HYBRID-TEST publicerad på Stick Life Daily: "He faked a fever with a lamp 🤒 Grandma wasn't fooled #shorts"
-  https://youtube.com/shorts/wG7COVTaj-Q  (AI-märkt JA, offentlig direkt)
+  https://youtube.com/shorts/wG7COVTaj-Q  (AI-märkt JA av misstag -> ändrat till NEJ 08:12, offentlig)
   Teknik: Flow Nano Banana-stillbilder (0 krediter) + egen kod (Ken Burns, munrörelse via munbyte-mask, Kokoro-röster, SFX, ord-för-ord-text). 11.8 s, 1080x1920.
   Byggskript: tools/hybrid/build.py + tts.py
   Frågan: får den Shorts-flöde (till skillnad från rena Veo-klipp som fick 0)? Kolla trafikkällor efter 2-3 h.
