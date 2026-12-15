@@ -1,3 +1,8 @@
+## 15 dec 08:30 — Wan 2.2 testat: FUNKAR INTE gratis
+- Wan-2.2-5B (text/bild->video) Space borttagen (404).
+- Wan2.2-S2V Space: ger "Fel" direkt, även på Wans egna exempel. Andra användare rapporterar samma ("error always").
+- Lokalt omöjligt (ingen GPU). wan.video kräver konto. Lägg ingen mer tid här om inte en ny fungerande gratis-Space dyker upp.
+
 ## 15 dec 08:12 — REGEL: Tecknade videor (Stick/Grandma, även med Flow-stillbilder) = INGEN AI-märkning
 Användaren har bestämt detta. YouTube kräver märkning bara för realistiskt innehåll. Välj ALTERED_CONTENT_NO.
 (Hybrid-testet wG7COVTaj-Q publicerades först med JA av misstag, ändrat till NEJ 08:12.)
