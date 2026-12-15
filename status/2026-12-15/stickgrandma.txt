@@ -4,3 +4,9 @@
   Byggskript: tools/hybrid/build.py + tts.py
   Frågan: får den Shorts-flöde (till skillnad från rena Veo-klipp som fick 0)? Kolla trafikkällor efter 2-3 h.
 09:40 Hybrid wG7COVTaj-Q: 1 visn (kanalsidor 100%). Kodade 08:07: sneak out 301, broccoli 436. => Flow-bilder räcker för 0 i flödet.
+10:35 Förmiddagskoll Stick Life Daily:
+  sneak out 2Rd6A4CvMLI 845 visn, 97% Shorts-flöde, 55,4% stannade
+  broccoli viC4VdOEBbo 887 visn, 97% Shorts-flöde, 60,5% stannade
+  hybrid faking sick wG7COVTaj-Q 4 visn (ingen flödestrafik)
+  gaming hdnDXiPlHvQ 7 107 (planat ut)
+  Inga nya obesvarade kommentarer i inkorgen.
