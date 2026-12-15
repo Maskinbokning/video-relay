@@ -1,3 +1,7 @@
+## 15 dec 18:50 — BESLUT (användaren): inga fler AI-test på YouTube
+- Flow-bilder (Faking sick, Stick Life Daily) och Meta AI-bilder (cookies, Stick & Grandma) fick båda ~0 visningar / 0 från flödet.
+- YouTube = ENDAST egen kod-grafik. Inga AI-bilder/-video alls (Flow, Veo, Meta AI, Wan). Inga fler test.
+
 ## 15 dec 17:15 — Varför gaming stannade på ~7 500 trots 73,9 % stannade
 - Snitt sett ~65 % av videon (6,4/9,8 s), likes 0,3 %, nästan inga delningar/kommentarer, 0 prenumeranter -> klarar inte de större testgrupperna.
 - NYA REGLER (alla kanaler):
