@@ -1,3 +1,12 @@
+## 15 dec 17:10 — Dagens lärdom: "stannade kvar" avgör om videon får våg 2
+- Gaming 2AM (73,9 % stannade) -> 7 100. Dagens videor 46–61 % stannade -> fastnar på 1 300–1 800.
+- Stick: broccoli 61,2 % (1 612), sneak out 53,4 % (1 480). ZIG C 53,6 % (1 840), ZIG D 46,6 % (1 294, stannat).
+- REGLER framåt (gäller alla kanaler, utan att fråga):
+  1. Första sekunden = konflikten syns direkt (Grandma redan i dörren / bollen redan på väg ut). Inget lugnt intro.
+  2. Max ~9 s för Stick, max ~12 s för ZIG.
+  3. Ett enda tydligt skämt/slut, inga extra steg (broccoli hade hund->kaka-steg; gaming hade en rak rad av försök).
+  4. ZIG: ingen "race" med långsam start; bollen ska vara nära målet inom 2 s.
+
 ## 15 dec 09:40 — SLUTSATS: ALLT med Flow-material får 0 i Shorts-flödet på YouTube
 - Hybrid-testet (Flow-STILLBILDER + egen kod-animation, Kokoro-röster) wG7COVTaj-Q: 1 visning efter 1,5 h, 100 % kanalsidor.
 - Samma kanal, samma morgon (08:07), helt kodade Stick-videor: 301 och 436 visningar.
