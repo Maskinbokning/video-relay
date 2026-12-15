@@ -1,3 +1,10 @@
+## 15 dec 09:40 — SLUTSATS: ALLT med Flow-material får 0 i Shorts-flödet på YouTube
+- Hybrid-testet (Flow-STILLBILDER + egen kod-animation, Kokoro-röster) wG7COVTaj-Q: 1 visning efter 1,5 h, 100 % kanalsidor.
+- Samma kanal, samma morgon (08:07), helt kodade Stick-videor: 301 och 436 visningar.
+- Alltså: inte Veo-rörelsen som stoppas – det räcker med Flow-bilder. Trolig orsak: Googles osynliga SynthID-vattenstämpel i allt Flow/Nano Banana/Veo gör.
+- REGEL: Inget Flow-material (video ELLER bild) i YouTube-videor. Flow får användas för Instagram/Facebook (där har Flow-videor fått tusentals visningar).
+- YouTube = endast egen kod-grafik (Stick Life Daily-stilen, ZIG-fysik).
+
 ## 15 dec 08:30 — Wan 2.2 testat: FUNKAR INTE gratis
 - Wan-2.2-5B (text/bild->video) Space borttagen (404).
 - Wan2.2-S2V Space: ger "Fel" direkt, även på Wans egna exempel. Andra användare rapporterar samma ("error always").

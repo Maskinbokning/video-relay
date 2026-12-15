@@ -3,3 +3,4 @@
   Teknik: Flow Nano Banana-stillbilder (0 krediter) + egen kod (Ken Burns, munrörelse via munbyte-mask, Kokoro-röster, SFX, ord-för-ord-text). 11.8 s, 1080x1920.
   Byggskript: tools/hybrid/build.py + tts.py
   Frågan: får den Shorts-flöde (till skillnad från rena Veo-klipp som fick 0)? Kolla trafikkällor efter 2-3 h.
+09:40 Hybrid wG7COVTaj-Q: 1 visn (kanalsidor 100%). Kodade 08:07: sneak out 301, broccoli 436. => Flow-bilder räcker för 0 i flödet.
