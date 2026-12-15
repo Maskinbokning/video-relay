@@ -4,6 +4,7 @@
   5. LOOP-slut: sista bildrutan ska gå sömlöst över i första -> sikta på >100 % genomsnittlig visningsprocent.
   6. Delnings-trigger i slutet: "Tag someone who…" + en sista poäng värd att skicka vidare.
   7. Slutfråga = enkelt val (A eller B?) i stället för öppen fråga -> fler kommentarer.
+  6b. Delnings-triggern ska ALLTID synas I BILD de sista ~2 s (två rader, vit + gul, y~1420–1500), inte bara i beskrivningen.
 
 ## 15 dec 17:10 — Dagens lärdom: "stannade kvar" avgör om videon får våg 2
 - Gaming 2AM (73,9 % stannade) -> 7 100. Dagens videor 46–61 % stannade -> fastnar på 1 300–1 800.
