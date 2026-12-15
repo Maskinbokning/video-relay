@@ -1,3 +1,10 @@
+## 15 dec 17:15 — Varför gaming stannade på ~7 500 trots 73,9 % stannade
+- Snitt sett ~65 % av videon (6,4/9,8 s), likes 0,3 %, nästan inga delningar/kommentarer, 0 prenumeranter -> klarar inte de större testgrupperna.
+- NYA REGLER (alla kanaler):
+  5. LOOP-slut: sista bildrutan ska gå sömlöst över i första -> sikta på >100 % genomsnittlig visningsprocent.
+  6. Delnings-trigger i slutet: "Tag someone who…" + en sista poäng värd att skicka vidare.
+  7. Slutfråga = enkelt val (A eller B?) i stället för öppen fråga -> fler kommentarer.
+
 ## 15 dec 17:10 — Dagens lärdom: "stannade kvar" avgör om videon får våg 2
 - Gaming 2AM (73,9 % stannade) -> 7 100. Dagens videor 46–61 % stannade -> fastnar på 1 300–1 800.
 - Stick: broccoli 61,2 % (1 612), sneak out 53,4 % (1 480). ZIG C 53,6 % (1 840), ZIG D 46,6 % (1 294, stannat).
