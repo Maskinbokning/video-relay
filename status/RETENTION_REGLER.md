@@ -1,3 +1,9 @@
+## 16 dec 15:35 — "He hid his F" växer i en ANDRA VÅG (161 visn/h) tack vare OMTITTNINGAR
+- Snitt ~17,6 s på en 10,6 s-video (~166 %) – folk tittar om för vändningen (Grandmas eget F från 1962).
+- De andra tre (60–68 % snitt) har stannat på 1 200–1 400.
+- REGEL 8: varje video ska ha en VÄNDNING i sista sekunden som får tittaren att vilja se om från början (dold ledtråd i början som slutet avslöjar). Det slår "stannade kvar" i betydelse när första vågen är över.
+- ZIG: fysik-simuleringar utan vändning stannar på ~1 400. Lägg in en överraskning i slutet (t.ex. kulan som "vunnit" blir fast igen / en dold extra kula).
+
 ## 16 dec 11:05 — Regel 5–7 (loop, delning, A/B) ändrade INTE "stannade kvar"
 - Dagens 4 videor: 47–54 % stannade (igår 46–61 %). Alla når flödet (95–98 %).
 - Regel 5–7 påverkar slutet. "Stannade kvar" avgörs av FÖRSTA sekunden – där tappar vi ~half.
