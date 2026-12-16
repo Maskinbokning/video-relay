@@ -1,3 +1,21 @@
+## 16 dec 20:05 — ANVÄNDARENS BESLUT: GÅ TILLBAKA TILL DET VINNANDE STICK-RECEPTET (gäller FÖRE regel 2 och alla 15–16 dec-ändringar för Stick)
+Användaren: "glöm inte mönstret som funkade … snögubbarna och julgranen som fick över 10 000 visningar, ändra nu inte systemet helt … du hittade ett fungerande sätt."
+Stick-toppar (alla 6–12 dec):
+- Every ornament makes his tree BIGGER… wait for it — 18 081 visn, 67,7 % stannade, 13 s
+- The dog vs Stick's snowman — 12 695, 15 s
+- His tiny snowball won't stop… wait for it — 12 455, 15 s
+- The snow keeps coming BACK… wait for it — 9 686, 13 s
+- He stole ONE cookie… — 7 724, 13 s
+- (POV: 2 AM gaming — 7 641, 10 s)
+Senaste "POV: you …" 9–10 s-avsnitten (15–16 dec): 1 750–2 650. De nedkortade 9 s-reglerna gjorde det SÄMRE.
+DET VINNANDE RECEPTET (Stick, från 18 dec):
+1. EN vardaglig sak som hela tiden BLIR STÖRRE / FÖRÖKAR SIG / KOMMER TILLBAKA (trappas upp i tydliga steg) – julgranen, snöbollen, snön, kakan.
+2. Titel "… wait for it" eller "Every X makes Y BIGGER…" / "He stole ONE …" – lovar en upptrappning.
+3. Längd 13–15 s (INTE 9 s). Lugna, tydliga steg, varje steg ~1,5–2 s (regel 9).
+4. Vinter/jul och Grandma som lugn kontrast.
+5. Behåll: konflikten syns i bildruta 0, vändning/slutpoäng som ger omtittning (regel 8), loop, ingen stress.
+Regel 2 ("max ~9 s") gäller INTE längre för Stick. ZIG får ha 10–12 s.
+
 ## 16 dec 17:50 — ANVÄNDAREN: Stick får INTE kännas stressig (gäller före "kortare"-reglerna)
 - Användaren: de som går bra är TYDLIGA men det händer ändå saker (som julgranen) – man ser tydligt vad som händer, inte tråkigt.
 - 17 dec-avsnitten var för täta (advent: ~8 händelser på 6,9 s = 0,85 s/händelse). Saktades ned 1,2–1,35x (10,1 s / 9,3 s).
