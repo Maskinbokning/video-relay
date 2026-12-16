@@ -1,3 +1,9 @@
+## 16 dec 17:50 — ANVÄNDAREN: Stick får INTE kännas stressig (gäller före "kortare"-reglerna)
+- Användaren: de som går bra är TYDLIGA men det händer ändå saker (som julgranen) – man ser tydligt vad som händer, inte tråkigt.
+- 17 dec-avsnitten var för täta (advent: ~8 händelser på 6,9 s = 0,85 s/händelse). Saktades ned 1,2–1,35x (10,1 s / 9,3 s).
+- REGEL 9: minst ~1,2–1,5 s per händelse, max ~6 händelser per avsnitt, en text åt gången. Längd 9–12 s är OK.
+  Klara aldrig "action inom 2 s"-testet genom att trycka ihop handlingen – gör i stället första bilden starkare (rörelse + konflikt direkt).
+
 ## 16 dec 15:35 — "He hid his F" växer i en ANDRA VÅG (161 visn/h) tack vare OMTITTNINGAR
 - Snitt ~17,6 s på en 10,6 s-video (~166 %) – folk tittar om för vändningen (Grandmas eget F från 1962).
 - De andra tre (60–68 % snitt) har stannat på 1 200–1 400.
