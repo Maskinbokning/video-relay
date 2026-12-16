@@ -1,3 +1,9 @@
+## 16 dec 11:05 — Regel 5–7 (loop, delning, A/B) ändrade INTE "stannade kvar"
+- Dagens 4 videor: 47–54 % stannade (igår 46–61 %). Alla når flödet (95–98 %).
+- Regel 5–7 påverkar slutet. "Stannade kvar" avgörs av FÖRSTA sekunden – där tappar vi ~half.
+- Gaming (74 %) skilde sig: bildruta 0 = Grandma i dörren + Stick med handkontroll, POV-titel, mörkt rum. Konflikt + igenkänning direkt.
+- Nästa steg: testa bildruta 0 hårdare (sub-agent-test + jämför med gaming-ruta 0).
+
 ## 15 dec 18:50 — BESLUT (användaren): inga fler AI-test på YouTube
 - Flow-bilder (Faking sick, Stick Life Daily) och Meta AI-bilder (cookies, Stick & Grandma) fick båda ~0 visningar / 0 från flödet.
 - YouTube = ENDAST egen kod-grafik. Inga AI-bilder/-video alls (Flow, Veo, Meta AI, Wan). Inga fler test.
