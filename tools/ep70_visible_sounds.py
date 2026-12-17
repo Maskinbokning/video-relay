@@ -203,7 +203,12 @@ def frame_core(t):
 
 def frame(t):
     tt = t - LOOP if t >= LOOP - 0.4 else t
-    img = frame_core(tt); title_band(img, TITLE); return img
+    img = frame_core(tt); title_band(img, TITLE)
+    if LOOP - 2.2 < t < LOOP - 0.35:
+        pen = Pen(img)
+        txt(pen, W / 2 / S, 1420 / S, "Tag the LOUDEST", 64 / S, (255, 255, 255), outline=OL)
+        txt(pen, W / 2 / S, 1500 / S, "snacker you know 👇".replace(" 👇", ""), 64 / S, (255, 214, 60), outline=OL)
+    return img
 
 def audio():
     m = Mix(DUR, seed=7070)
