@@ -1,5 +1,11 @@
 ## 16 dec 20:05 — ANVÄNDARENS BESLUT: GÅ TILLBAKA TILL DET VINNANDE STICK-RECEPTET (gäller FÖRE regel 2 och alla 15–16 dec-ändringar för Stick)
 Användaren: "glöm inte mönstret som funkade … snögubbarna och julgranen som fick över 10 000 visningar, ändra nu inte systemet helt … du hittade ett fungerande sätt."
+
+## 17 dec 14:35 – REGEL 10: BILDRUTA 0 MÅSTE VISA DET ABSURDA, INTE STARTEN
+Data kl 14:30 (6 h efter publicering): istappar 25 visn, 25 % stannade; tröja 8 visn, 12,5 % stannade (gårdagens: 53–57 %). YouTube testade på ~10–30 tittare, nästan alla svepte, flödet stoppade.
+Orsak: bildruta 0 visade bara STARTEN (Stick når upp mot EN istapp / står i en vanlig tröja) – inget konstigt syns, ingen anledning att stanna.
+Julgranen/snögubbarna öppnade med något som REDAN var fel och syntes direkt.
+REGEL: första 0,5 s ska visa en tydlig, konstig bild + rörelse: t.ex. Stick inburad bakom istappar ELLER hunden i hans tröja, + text-krok i bild ("HOW did this happen? 😳") – sedan spola tillbaka/bygg upp. Receptet (upptrappning i tydliga steg, Grandma, vändning, loop, 13–15 s) gäller fortfarande. Stort ansikte + det absurda objektet ska fylla bilden från första rutan.
 Stick-toppar (alla 6–12 dec):
 - Every ornament makes his tree BIGGER… wait for it — 18 081 visn, 67,7 % stannade, 13 s
 - The dog vs Stick's snowman — 12 695, 15 s
