@@ -1,7 +1,7 @@
 ## 16 dec 20:05 — ANVÄNDARENS BESLUT: GÅ TILLBAKA TILL DET VINNANDE STICK-RECEPTET (gäller FÖRE regel 2 och alla 15–16 dec-ändringar för Stick)
 Användaren: "glöm inte mönstret som funkade … snögubbarna och julgranen som fick över 10 000 visningar, ändra nu inte systemet helt … du hittade ett fungerande sätt."
 
-## 17 dec 14:35 – REGEL 10: BILDRUTA 0 MÅSTE VISA DET ABSURDA, INTE STARTEN
+## 17 dec 14:35 – REGEL 10 (OBEKRÄFTAD – användaren: 8–25 visningar är för få för att dra slutsatser; YouTube gav dem ingen normal start alls, vanligtvis får vi minst 1000. Behåll receptet, ändra inte bara pga 17 dec.) BILDRUTA 0 KAN gärna visa det absurda
 Data kl 14:30 (6 h efter publicering): istappar 25 visn, 25 % stannade; tröja 8 visn, 12,5 % stannade (gårdagens: 53–57 %). YouTube testade på ~10–30 tittare, nästan alla svepte, flödet stoppade.
 Orsak: bildruta 0 visade bara STARTEN (Stick når upp mot EN istapp / står i en vanlig tröja) – inget konstigt syns, ingen anledning att stanna.
 Julgranen/snögubbarna öppnade med något som REDAN var fel och syntes direkt.
