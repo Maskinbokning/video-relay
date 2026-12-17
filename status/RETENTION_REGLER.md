@@ -1,6 +1,11 @@
 ## 16 dec 20:05 — ANVÄNDARENS BESLUT: GÅ TILLBAKA TILL DET VINNANDE STICK-RECEPTET (gäller FÖRE regel 2 och alla 15–16 dec-ändringar för Stick)
 Användaren: "glöm inte mönstret som funkade … snögubbarna och julgranen som fick över 10 000 visningar, ändra nu inte systemet helt … du hittade ett fungerande sätt."
 
+## 17 dec 22:00 – ANVÄNDARENS BESLUT: UNIKT, INTE MALL
+Pepparkakshuset var EXAKT julgranen med annat föremål – användaren vill INTE ha det. FÖRBJUDET: fler 'Every X makes Y BIGGER / grows / multiplies… wait for it'-varianter och återanvända titelmallar ('… wait for it').
+Data 17 dec: istappar 25 %, tröja 12,5 %, pepparkakshus 27 % (915 visn), änder 14 % stannade – alla 13–15 s med lugn start. 16 dec (10–11 s, pinsam situation direkt): 54–57 %.
+KRAV per avsnitt: (1) en idé som INTE redan finns överallt på YouTube – helst något bara en tecknad Stick kan göra (ljud blir fysiska bokstäver, spola-tillbaka-linje på golvet, osv.), (2) relaterbar vardagssituation, (3) något konstigt syns i bildruta 0, (4) 10–11 s, (5) Grandma + vändning + loop, (6) unik titel varje dag.
+
 ## 17 dec 14:35 – REGEL 10 (OBEKRÄFTAD – användaren: 8–25 visningar är för få för att dra slutsatser; YouTube gav dem ingen normal start alls, vanligtvis får vi minst 1000. Behåll receptet, ändra inte bara pga 17 dec.) BILDRUTA 0 KAN gärna visa det absurda
 Data kl 14:30 (6 h efter publicering): istappar 25 visn, 25 % stannade; tröja 8 visn, 12,5 % stannade (gårdagens: 53–57 %). YouTube testade på ~10–30 tittare, nästan alla svepte, flödet stoppade.
 Orsak: bildruta 0 visade bara STARTEN (Stick når upp mot EN istapp / står i en vanlig tröja) – inget konstigt syns, ingen anledning att stanna.

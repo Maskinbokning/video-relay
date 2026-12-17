@@ -8,3 +8,5 @@ ZIG 17 dec: publicering stoppad av auto-läget (ZIG pausad i README). 1_trapped_
 08:36 Stick FB (icicles + sweater) och IG (icicles + sweater) publicerade. Allt för 17 dec klart.
 
 17:35 Användaren: radera dagens Stick (0 push) och lägg upp morgondagens nu. Raderat permanent: cvTxggFdza8 (icicles), d0D91x_dmm4 (sweater). Publicerat: gingerbread YTV_DZwOOIE, ducks hoPvzehS6mg. PC ready_2026-12-18 tömd (meta=[]). Nya Stick 18 dec ska göras ikväll.
+
+22:00 Stick 18 dec: ep70 visible sounds + ep71 rewind bar (unika koncept, 10,6 s). ready/2026-12-18/stick + PC ready_2026-12-18.
