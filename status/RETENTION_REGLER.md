@@ -1,6 +1,11 @@
 ## 16 dec 20:05 — ANVÄNDARENS BESLUT: GÅ TILLBAKA TILL DET VINNANDE STICK-RECEPTET (gäller FÖRE regel 2 och alla 15–16 dec-ändringar för Stick)
 Användaren: "glöm inte mönstret som funkade … snögubbarna och julgranen som fick över 10 000 visningar, ändra nu inte systemet helt … du hittade ett fungerande sätt."
 
+## 18 dec 17:15 – Data unika koncept (9 h efter publicering)
+REWIND bar: 1 079 visn, 51,4 % stannade, snitt ~6,3 s av 10,6 s. VISIBLE sounds: 435 visn, 27,1 % stannade, snitt ~5,8 s.
+Skillnad i bildruta 0: rewind = en olycka man känner igen direkt (muggen tippar) -> folk stannar. Visible sounds = bara bokstäver i luften, situationen (smyga med chips) förstås först efter ~2 s -> folk sveper.
+REGEL: bildruta 0 ska visa den RELATERBARA olyckan/situationen i rörelse (spill, något går sönder, någon blir påkommen). Det unika greppet (rewind-linjen osv.) kommer som LÖSNINGEN efter 1–2 s, inte som öppningen.
+
 ## 17 dec 22:00 – ANVÄNDARENS BESLUT: UNIKT, INTE MALL
 Pepparkakshuset var EXAKT julgranen med annat föremål – användaren vill INTE ha det. FÖRBJUDET: fler 'Every X makes Y BIGGER / grows / multiplies… wait for it'-varianter och återanvända titelmallar ('… wait for it').
 Data 17 dec: istappar 25 %, tröja 12,5 %, pepparkakshus 27 % (915 visn), änder 14 % stannade – alla 13–15 s med lugn start. 16 dec (10–11 s, pinsam situation direkt): 54–57 %.
