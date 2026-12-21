@@ -1,6 +1,14 @@
 ## 16 dec 20:05 — ANVÄNDARENS BESLUT: GÅ TILLBAKA TILL DET VINNANDE STICK-RECEPTET (gäller FÖRE regel 2 och alla 15–16 dec-ändringar för Stick)
 Användaren: "glöm inte mönstret som funkade … snögubbarna och julgranen som fick över 10 000 visningar, ändra nu inte systemet helt … du hittade ett fungerande sätt."
 
+## 21 dec 17:30 – ANVÄNDAREN: DAGENS TVÅ VAR FÖR LIKA – INTE SAMMA MALL
+21 dec: 'snuck a bite of the Christmas ham' och 'ate Santa's cookies' = båda 'äter något förbjudet + Grandma kommer'. Användaren: 'bara du inte gör från samma mall, dagens video är för lika'. (Data: skinkan 5 310 / 72 %, kakorna 1 352 / 66 % – den andra lika videon fick ingen våg.)
+REGLER:
+1. De två avsnitten samma dag ska vara HELT olika: olika handling (inte båda mat, inte båda 'förstör något'), olika miljö, olika typ av slut. Max ETT 'blir påkommen av Grandma'-avsnitt per dag.
+2. Inte samma handling som de senaste 7 dagarna heller: förbjudet ätande (skinka, kakor, chips), något går sönder (julgranskula), gömma något (betyg F) är använda – nästa gång 'påkommen'-typen används ska situationen vara en annan sorts vardagsmiss (t.ex. fel person i videosamtal, skickade sms till fel person, glömde nycklar, tvättade något rött med vitt).
+3. Andra avsnittet: en annan relaterbar vardagssituation utan Grandma-påkommen-vinkel (frustration/otur, som telefonen i slow motion eller fjärrkontrollen).
+4. Variera titelformen: inte 'He <verb>ed …' två gånger samma dag.
+
 ## 18 dec 17:15 – Data unika koncept (9 h efter publicering)
 REWIND bar: 1 079 visn, 51,4 % stannade, snitt ~6,3 s av 10,6 s. VISIBLE sounds: 435 visn, 27,1 % stannade, snitt ~5,8 s.
 Skillnad i bildruta 0: rewind = en olycka man känner igen direkt (muggen tippar) -> folk stannar. Visible sounds = bara bokstäver i luften, situationen (smyga med chips) förstås först efter ~2 s -> folk sveper.
