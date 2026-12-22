@@ -1,6 +1,11 @@
 ## 16 dec 20:05 — ANVÄNDARENS BESLUT: GÅ TILLBAKA TILL DET VINNANDE STICK-RECEPTET (gäller FÖRE regel 2 och alla 15–16 dec-ändringar för Stick)
 Användaren: "glöm inte mönstret som funkade … snögubbarna och julgranen som fick över 10 000 visningar, ändra nu inte systemet helt … du hittade ett fungerande sätt."
 
+## 22 dec 21:15 – SÄSONG = FÖRSTÄRKARE (användaren: "ja precis")
+Data: jul + igenkännbar miss = 5 000–20 000 (skinkan 20 154, julgranen 18 081, kulan 16 221, snögubben 12 697, självutlösaren 5 131). Jul utan igenkännbar miss = flopp (pepparkakshuset ~1 100, tomtekakorna ~1 460, tröjan/istapparna ~0). Ej säsong = 1 300–2 300.
+REGEL: knyt avsnittet till det alla håller på med JUST NU + en miss man själv varit med om. Säsongen ensam räcker inte.
+Kalender: t.o.m. 25 dec = jul (julafton, klappar, julmat, granen). 26–30 dec = mellandagar (rean, returer, rester, tröttheten, presentkort). 31 dec–1 jan = nyår (raketer, nedräkning, tolvslaget, dagen efter). 2–15 jan = nyårslöften som spricker (gymmet, dieten, väckarklockan), snö/kyla, tillbaka till jobbet/skolan. Fortfarande: ny unik idé varje gång, två helt olika avsnitt per dag.
+
 ## 21 dec 17:30 – ANVÄNDAREN: DAGENS TVÅ VAR FÖR LIKA – INTE SAMMA MALL
 21 dec: 'snuck a bite of the Christmas ham' och 'ate Santa's cookies' = båda 'äter något förbjudet + Grandma kommer'. Användaren: 'bara du inte gör från samma mall, dagens video är för lika'. (Data: skinkan 5 310 / 72 %, kakorna 1 352 / 66 % – den andra lika videon fick ingen våg.)
 REGLER:
