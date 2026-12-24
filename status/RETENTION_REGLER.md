@@ -1,3 +1,8 @@
+## 2026-12-23 LÄRDOM (data t.o.m. 23/12)
+- ≥ ~68 % "stannade kvar" = videon fortsätter växa (Ham 73,6 %, Ornament 67,9 %, Selfie 76 %). 50–57 % = en våg på 1–3k, sedan stopp.
+- Ruta 0: Stick-ansiktet STORT mitt i situationen, olyckan begriplig utan text inom 1 s.
+- Jul/säsong förstärker bara ihop med en vardagsmiss alla känner igen.
+
 ## 16 dec 20:05 — ANVÄNDARENS BESLUT: GÅ TILLBAKA TILL DET VINNANDE STICK-RECEPTET (gäller FÖRE regel 2 och alla 15–16 dec-ändringar för Stick)
 Användaren: "glöm inte mönstret som funkade … snögubbarna och julgranen som fick över 10 000 visningar, ändra nu inte systemet helt … du hittade ett fungerande sätt."
 
