@@ -1,3 +1,8 @@
+## 2026-12-25 LÄRDOM (plastic_packaging 51–55 %, wrong_car 52 % vs doorway_milk 69 %)
+- Situationen ska kännas igen i RUTA 0 utan förklaring (milk: Stick i dörröppning + tankebubbla = "glömt varför" direkt).
+- Första lilla poängen/"huh?" inom 2–3 s – inte bara i slutet (wrong_car: vändningen först ~5–6 s → halva publiken borta).
+- Undvik öppningar som bara visar ilska/kamp ("GRRR!") utan att PROBLEMET syns tydligt.
+
 ## 2026-12-23 LÄRDOM (data t.o.m. 23/12)
 - ≥ ~68 % "stannade kvar" = videon fortsätter växa (Ham 73,6 %, Ornament 67,9 %, Selfie 76 %). 50–57 % = en våg på 1–3k, sedan stopp.
 - Ruta 0: Stick-ansiktet STORT mitt i situationen, olyckan begriplig utan text inom 1 s.
