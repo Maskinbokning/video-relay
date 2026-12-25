@@ -1,3 +1,8 @@
+## 2026-12-25 22:20 – EN ENKEL SITUATION (användaren godkände)
+- De bästa (mjölken 69 %, selfien 76 %) = EN situation, ett ansikte, en känsla. Inga kedjor av händelser (byten, flera vändningar) på 11 s.
+- Max 3–4 beats: problem syns direkt -> det blir värre -> en vändning -> loop.
+- Det som gör poängen begriplig (vems sak det är, vad som är fel) ska synas STORT i ruta 0 (t.ex. Grandma i samma tröja + stor lapp).
+
 ## 2026-12-25 kväll – fridge_after_christmas 33,7 % (1 089 visn efter 3 h) = SÄMST på länge
 - 12,8 s och långsammare tempo HJÄLPTE INTE – håll 10–11 s (som mjölken/selfien).
 - Ruta 0 var en vid bild av en full kyl med många små föremål: för plottrig, Sticks ansikte litet, skålen som faller syns knappt. Igenkänning kräver EN tydlig sak + stort ansikte, inte en hel hylla detaljer.
