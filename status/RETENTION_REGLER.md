@@ -1,3 +1,8 @@
+## 2026-12-25 kväll – fridge_after_christmas 33,7 % (1 089 visn efter 3 h) = SÄMST på länge
+- 12,8 s och långsammare tempo HJÄLPTE INTE – håll 10–11 s (som mjölken/selfien).
+- Ruta 0 var en vid bild av en full kyl med många små föremål: för plottrig, Sticks ansikte litet, skålen som faller syns knappt. Igenkänning kräver EN tydlig sak + stort ansikte, inte en hel hylla detaljer.
+- Mjölken funkade för att bilden var enkel: en dörr, en tankebubbla, ett ansikte.
+
 ## 2026-12-25 LÄRDOM (plastic_packaging 51–55 %, wrong_car 52 % vs doorway_milk 69 %)
 - Situationen ska kännas igen i RUTA 0 utan förklaring (milk: Stick i dörröppning + tankebubbla = "glömt varför" direkt).
 - Första lilla poängen/"huh?" inom 2–3 s – inte bara i slutet (wrong_car: vändningen först ~5–6 s → halva publiken borta).
