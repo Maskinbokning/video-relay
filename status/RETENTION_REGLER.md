@@ -1,3 +1,14 @@
+## ★ GO/NO-GO-SPÄRR FÖRE RENDERING (användarens krav 26 dec 13:35: "skapa bara filmer du vet kommer lyckas") ★
+Varje idé MÅSTE få JA på alla 6 innan den renderas. Ett enda NEJ eller "kanske" = byt idé (gör inte en svagare idé bara för att fylla kvoten).
+1. Har NÄSTAN ALLA människor (alla åldrar, alla länder) varit med om exakt detta? (sova, glömma, tappa, laddare, väckarklocka, vänta, kyla, hunger…) – inte något specifikt (returer, viss högtid, viss butik).
+2. Förstår man situationen på 1 sekund i ruta 0 UTAN text och ljud? (en sak, ett stort ansikte)
+3. Max 2 personer i bild, enkel miljö (ett rum, en säng, en dörr).
+4. Händer något redan i ruta 0, och första poängen inom 2 s?
+5. Max 3–4 beats, ingen kedja av byten/flera vändningar.
+6. "Det där är ju jag!" – skulle någon skicka den till en vän?
+Skriv i slutmeddelandet varför varje idé fick JA på alla 6. Om man ärligt är osäker på någon idé: byt den mot en tydligare innan rendering.
+Referens: foten 68,5 % (JA på alla 6), mjölken 69 %, selfien 76 % | returkön 35 %, kylskåpet 34 % (NEJ på 1 och 3).
+
 ## 2026-12-26 10:45 – foot_monster 63 % (1 243 visn/1 h) vs returns 33 % (978 visn/1 h)
 - Samma regler, stor skillnad. Vinnaren: EN person, ett universellt problem alla haft (foten under täcket), enkel bild.
 - Förloraren: flera personer i en butik/kö-miljö + en mer specifik situation (lämna tillbaka present) -> scrollas förbi.
