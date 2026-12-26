@@ -1,3 +1,8 @@
+## 2026-12-26 10:45 – foot_monster 63 % (1 243 visn/1 h) vs returns 33 % (978 visn/1 h)
+- Samma regler, stor skillnad. Vinnaren: EN person, ett universellt problem alla haft (foten under täcket), enkel bild.
+- Förloraren: flera personer i en butik/kö-miljö + en mer specifik situation (lämna tillbaka present) -> scrollas förbi.
+- Välj den MEST universella vardagssituationen (sova, glömma, tappa, vänta, laddare, väckarklocka…), max 2 personer i bild, enkel miljö.
+
 ## 2026-12-25 22:20 – EN ENKEL SITUATION (användaren godkände)
 - De bästa (mjölken 69 %, selfien 76 %) = EN situation, ett ansikte, en känsla. Inga kedjor av händelser (byten, flera vändningar) på 11 s.
 - Max 3–4 beats: problem syns direkt -> det blir värre -> en vändning -> loop.
