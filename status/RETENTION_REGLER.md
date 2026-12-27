@@ -9,6 +9,11 @@ Varje idé MÅSTE få JA på alla 6 innan den renderas. Ett enda NEJ eller "kans
 Skriv i slutmeddelandet varför varje idé fick JA på alla 6. Om man ärligt är osäker på någon idé: byt den mot en tydligare innan rendering.
 Referens: foten 68,5 % (JA på alla 6), mjölken 69 %, selfien 76 % | returkön 35 %, kylskåpet 34 % (NEJ på 1 och 3).
 
+## 2026-12-27 17:20 – bus_v2 66 % (3 694 visn, +418/h) vs hiccups 59 % (1 527, stannat)
+- Bussen (där slutet gjordes om: närbild + poängen i STOR text "It waited for… HER?!") slår hickan med 2,4x.
+- REGEL: sista 2–3 s = NÄRBILD på poängen + poängen i stor text (2 rader, vit + gul). Tittaren ska inte behöva tolka vem/vad – det ska stå och synas.
+- Hickans slut (Grandma säger BOO, får själv hicka) var för otydligt i vid bild.
+
 ## 2026-12-26 10:45 – foot_monster 63 % (1 243 visn/1 h) vs returns 33 % (978 visn/1 h)
 - Samma regler, stor skillnad. Vinnaren: EN person, ett universellt problem alla haft (foten under täcket), enkel bild.
 - Förloraren: flera personer i en butik/kö-miljö + en mer specifik situation (lämna tillbaka present) -> scrollas förbi.
