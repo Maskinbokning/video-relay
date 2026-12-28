@@ -408,3 +408,16 @@ SLUTSATS: (1) eskalerande vinner 6:e dagen men "samma stomme igen" (snön ≈ sn
 - Poängen måste synas i bild, inte bara i text (påslakanet ut-och-in syntes inte -> ersatt).
 - Månen 28 dec: högst gilla-andel (1,5 %) men 48–56 % stannade -> stark poäng, svag start. Ruta 0 ska visa problemet direkt.
 - Fråga i ruta 0 som bara slutet besvarar ("vad är det oväntade föremålet?").
+
+## ★ 28 dec kväll – MARKNADSANALYS (stickman-Shorts, data från YouTube)
+Jämförbara kanaler (BIXUDIE, Zero Budget Stickman, Grit in Motion, STICK TO IT) får oftast 500–30 000 per video – och ibland en jättehit (0,6–14 milj.). Shorts är hit-drivet. Vårt läge (1,5–9k, mjölken 27k) är normalt för vår storlek. Vägen framåt = fler chanser till hits + kommentarer + prenumeranter.
+Det jättehitsen har gemensamt:
+- Titeln talar till TITTAREN ("Turn Your Volume Up. No, Not THAT Much!" 2 milj., "Can you relate?" 14 milj.) – inte "Stick gör X".
+- Titeln/videon ställer en fråga tittaren VILL svara på ("Which one are you?" 14 milj., "Who really wins?" 723k på ett dygn) -> kommentarer -> spridning. Våra videor har ~0 kommentarer = största svagheten.
+- Längd 11–48 s. LÄNGDEN ÄR INTE PROBLEMET – stryk idén om 6–8 s. Håll 10–15 s.
+- "Part 1/2/3"-serier gav INTE fler visningar hos Zero Budget Stickman – serier i sig räcker inte.
+NYA REGLER från 29 dec:
+1. Titel i du-form eller som en fråga till tittaren (t.ex. "You at the self checkout…", "Which one are YOU?").
+2. Varje video slutar med/beskrivningen har en enkel A-eller-B-fråga som går att svara på med ett ord; första kommentaren (first_comment) ställer samma fråga.
+3. Varannan dag: en "Which one are you?"-video – två stickmen som gör samma vardagssak på olika sätt (t.ex. packar inför resa, vaknar av väckarklockan). Rolig, inte motivationsfilosofi.
+4. Fortsätt med vardagskomik som har fråga i ruta 0 + poäng i bild + närbild/stor text (gav 66–69 %).
