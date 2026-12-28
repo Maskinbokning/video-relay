@@ -402,3 +402,9 @@ SLUTSATS: (1) eskalerande vinner 6:e dagen men "samma stomme igen" (snön ≈ sn
 - Midnattsmacka 2 860, 56 %
 - ZIG A 1 273 (57 %), ZIG B 1 302 (52 %) – har stannat
 - Flow-test bXof0giu1uQ (ny fil, AI JA): 0 visningar efter 35 min – inga från Shorts-flödet
+
+## 28 dec kväll – kritisk granskning
+- Huvudpersonen måste synas stort (hela överkroppen), aldrig bara ett litet huvud bakom något. Kameran ska slå in (punch-in + skak) på varje vändning – statisk bild = tråkigt.
+- Poängen måste synas i bild, inte bara i text (påslakanet ut-och-in syntes inte -> ersatt).
+- Månen 28 dec: högst gilla-andel (1,5 %) men 48–56 % stannade -> stark poäng, svag start. Ruta 0 ska visa problemet direkt.
+- Fråga i ruta 0 som bara slutet besvarar ("vad är det oväntade föremålet?").
