@@ -421,3 +421,8 @@ NYA REGLER från 29 dec:
 2. Varje video slutar med/beskrivningen har en enkel A-eller-B-fråga som går att svara på med ett ord; första kommentaren (first_comment) ställer samma fråga.
 3. Varannan dag: en "Which one are you?"-video – två stickmen som gör samma vardagssak på olika sätt (t.ex. packar inför resa, vaknar av väckarklockan). Rolig, inte motivationsfilosofi.
 4. Fortsätt med vardagskomik som har fråga i ruta 0 + poäng i bild + närbild/stor text (gav 66–69 %).
+
+## 29 dec 11:30 – första timmen
+- Kassan (UNEXPECTED ITEM): 28,4 % stannade på ~520 visningar = sämst hittills. Ruta 0 var en STILLA bild med mycket TEXT att läsa (skärmen + titeln sa samma sak). Ingen rörelse, ingen fysisk händelse.
+- Mobilen (phone vs face): 56,5 % – BONK efter 1 s (fysisk händelse) håller bättre.
+- REGEL: ruta 0 får aldrig kräva att man läser. Något FYSISKT ska hända inom 1 s (fall, smäll, krock, sprut). Text i bild max 2–3 ord tills poängen.
