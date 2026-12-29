@@ -426,3 +426,6 @@ NYA REGLER från 29 dec:
 - Kassan (UNEXPECTED ITEM): 28,4 % stannade på ~520 visningar = sämst hittills. Ruta 0 var en STILLA bild med mycket TEXT att läsa (skärmen + titeln sa samma sak). Ingen rörelse, ingen fysisk händelse.
 - Mobilen (phone vs face): 56,5 % – BONK efter 1 s (fysisk händelse) håller bättre.
 - REGEL: ruta 0 får aldrig kräva att man läser. Något FYSISKT ska hända inom 1 s (fall, smäll, krock, sprut). Text i bild max 2–3 ord tills poängen.
+
+## 29 dec kväll – granskningsregel
+- Granska varje video som rörelse (2 bilder/s över HELA videon), inte bara början. Leta efter stillastående partier över ~1 s utan ny händelse – korta dem (retime.py i verktyg kan snabba upp/klippa delar av en färdig episod, ljudet följer med).
