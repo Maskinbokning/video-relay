@@ -429,3 +429,12 @@ NYA REGLER från 29 dec:
 
 ## 29 dec kväll – granskningsregel
 - Granska varje video som rörelse (2 bilder/s över HELA videon), inte bara början. Leta efter stillastående partier över ~1 s utan ny händelse – korta dem (retime.py i verktyg kan snabba upp/klippa delar av en färdig episod, ljudet följer med).
+
+## ★ 30 dec kväll – KANALDATA 28 dagar (Studio > Tittare)
+- 96 500 tittare/mån, +67 prenumeranter. 93,5 % nya tittare, 0 % regelbundna.
+- Våra 15–28k-videor: mjölken 27,6k, julskinkan 20,3k, julgranen BIGGER 18k, julkulan 16,3k, självutlösaren 15k. -> HÖGTIDS-/säsongsämnen (jul) + universella hjärnglitchar gav de stora siffrorna.
+- "Videor som ger återkommande tittare": Part 1-avsnitt (regnet, skuggan) = MYCKET HÖG. -> Del 1/Del 2 med cliffhanger bygger återkommande tittare/prenumeranter hos OSS (även om det inte syntes hos Zero Budget Stickman). Varje del måste vara en egen ny händelse – ingen mall.
+- Publik: Indonesien, Filippinerna, Indien, USA, Vietnam (global). 26 % tittar på TV. Ålder 25–44 störst.
+REGLER från 31 dec:
+1. Minst en video i veckan kopplad till kalendern (nyår, nyårslöften/gym, första jobbdagen, alla hjärtans dag…).
+2. Ungefär en gång i veckan ett "Part 1" med tydlig cliffhanger + "Part 2" nästa dag.
