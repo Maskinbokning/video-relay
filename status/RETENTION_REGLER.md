@@ -438,3 +438,11 @@ NYA REGLER från 29 dec:
 REGLER från 31 dec:
 1. Minst en video i veckan kopplad till kalendern (nyår, nyårslöften/gym, första jobbdagen, alla hjärtans dag…).
 2. Ungefär en gång i veckan ett "Part 1" med tydlig cliffhanger + "Part 2" nästa dag.
+
+## 2027-01-01 – NY GRANSKNINGSPROCESS (obligatorisk, gäller all produktion)
+Bakgrund: filmer har godkänts mot checklistan men ändå tappat tittare (nyårslöftet 43 % efter 35 min, självkassan 28 %). Felen hittades först EFTER dåliga siffror. Checklistan mäter teknik, inte om en främling stannar.
+1. IDÉKOLL FÖRE BYGGE: sök premissen på YouTube. Finns den redan i mängder (t.ex. "nyårslöfte dag 1", "duschtemperatur") → kräver en tydlig egen twist, annars byt idé.
+2. KALL GRANSKNING: en separat granskare som INTE sett manus/produktion får bara den färdiga mp4:an (2 fps-ark + första bilden i mobilstorlek). Den ska leta fel, inte godkänna, och svara: (a) vad ser man i frame 0 på en mobil – förstår man det på 0,5 s? (b) poängen på en mening (c) var och varför sveper folk bort? (d) betyg 1–10 mot kanalens bästa (kassarna/foten 65–70 %).
+3. JÄMFÖRELSEKRAV: kan man inte konkret säga varför filmen håller kvar lika bra som kanalens bästa → publiceras inte; gör om eller byt idé.
+4. Osäkerheter ska skrivas i status-filen och sägas till användaren INNAN uppladdning, aldrig efteråt.
+5. Att användaren gillar en idé ändrar inte granskningen.
