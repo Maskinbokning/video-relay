@@ -446,3 +446,20 @@ Bakgrund: filmer har godkänts mot checklistan men ändå tappat tittare (nyårs
 3. JÄMFÖRELSEKRAV: kan man inte konkret säga varför filmen håller kvar lika bra som kanalens bästa → publiceras inte; gör om eller byt idé.
 4. Osäkerheter ska skrivas i status-filen och sägas till användaren INNAN uppladdning, aldrig efteråt.
 5. Att användaren gillar en idé ändrar inte granskningen.
+
+## 2027-01-02 – ANALYS AV VINNARNA (stickman-Shorts, visningar hämtade 2 jan)
+Mest visade senaste 2 veckorna (sökning 'stickman'):
+- The Box Only Opens From the Inside (Stick To It) 7,7 M på 7 dagar, 48 s
+- His Battery Died Just in Time (Stick Strive) 3,1 M, 43 s
+- Everyone Was Smiling… Until One Mask Broke (Silent Stickman) 3,1 M, 59 s
+- He realized mistake LATE (stickious) 2,8 M, 39 s
+- My Mom Held Me Up To The Sun. Then I Looked Down. 2,3 M, 34 s
+- Hard Work vs Instant Results 🥕 1,9 M, 34 s / Just an Old Door 1,7 M, 40 s
+- Komik: He Laughed at His Umbrella… 779 k, 10 s; Mosquito camping 673 k, 11 s; vår typ (ATM, potatis, glass) 40–60 k.
+Mönster:
+1. Livsläxa/karma/metafor slår ren vardagskomik (samhälle, mobilberoende, föräldrar, flit vs lathet, vänlighet som kommer tillbaka).
+2. Två kontrasterande figurer från frame 0 (smart vs dum, flit vs genväg) → tittaren vill veta 'vem vinner?'.
+3. Filmisk bild: mörk bakgrund + glödande huvudfigur, folkmassor, djup, ljus. Rikare bakgrunder än våra.
+4. Episk/trendig musik (phonk, slowed), ingen dialog, max en kort citatrad åt gången (serif, som en dikt).
+5. Längd: megahits 34–59 s med en hel berättelse; komik-hits 10–14 s.
+6. Titlar är berättelse-krokar i fullständiga meningar ('My Mom Held Me Up To The Sun. Then I Looked Down.').
