@@ -463,3 +463,9 @@ Mönster:
 4. Episk/trendig musik (phonk, slowed), ingen dialog, max en kort citatrad åt gången (serif, som en dikt).
 5. Längd: megahits 34–59 s med en hel berättelse; komik-hits 10–14 s.
 6. Titlar är berättelse-krokar i fullständiga meningar ('My Mom Held Me Up To The Sun. Then I Looked Down.').
+
+## 2027-01-02 kl 14:53 – första testet av det nya formatet (karma + livsläxa)
+- Krokodil/bron dPq1NNmOqvU (9,8 s, karma): 1 213 visn, 61,5 % stannade, snitt ~8,6 s (~88 % av längden). Granskarna trodde 65–70 → överskattat.
+- Paraply wlvhs8l-lo8 (31,9 s, livsläxa, piano): 1 046 visn, 50,3 % stannade, snitt ~9,6 s (30 %). Granskarna trodde 64–74 → kraftigt överskattat. MEN: 365 visn senaste timmen (krokodil 88) – YouTube sprider den mer just nu.
+- Slutsats: hälften sveper på paraplyets första sekund. Start med mörk titelrad + lugn text ("I never wondered…") är för långsamt för bildruta 0. REGEL: livsläxa-filmer ska börja med den starkaste bilden (t.ex. den genomblöta pappan) som krok i bildruta 0, och sedan backa i tid. Aldrig lugn textstart.
+- Karma-formatet gav samma nivå som vår bästa vardagskomik (~60–65 %), inget genombrott. Granskarna överskattar fortfarande med 5–20 punkter → dra av ~10 från deras siffra.
